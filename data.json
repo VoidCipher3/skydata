@@ -1,78 +1,69 @@
 {
-    "updated_at": "2026-11-29 15:30:57 (GMT+8)",
+    "updated_at": "2026-11-29 16:00:58 (GMT+8)",
     "tw": {
         "title": "繁體中文",
-        "date_today": "2026-11-28",
-        "date_tomorrow": "2026-11-29",
+        "date_today": "2026-11-29",
+        "date_tomorrow": "2026-11-30",
         "quests_today": [
-            "對其他玩家使用表情",
-            "欣賞一下禁閣小樹苗",
-            "向一位玩家鞠躬",
-            "在知識庫避難所捕捉四散的光"
-        ],
-        "quests_tomorrow": [
             "重溫一位雲野先靈的記憶",
             "向一位玩家揮手",
             "找到雲野的彩虹蠟燭",
             "在雲野神廟外的錦鯉池旁冥想"
         ],
-        "candles_today": [
-            "禁閣季蠟a組-2",
-            "雲野大蠟燭-3"
+        "quests_tomorrow": [
+            "透過光菇重新恢復能量",
+            "用燭光凝聚成一根蠟燭",
+            "在雨林小溪捕捉四散的光",
+            "重溫隨性拓荒者在雨林的記憶"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "雨林大蠟燭-3",
             "雲野季蠟a組-1"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "cn": {
         "title": "简体中文",
-        "date_today": "2026-11-28",
-        "date_tomorrow": "2026-11-29",
+        "date_today": "2026-11-29",
+        "date_tomorrow": "2026-11-30",
         "quests_today": [
-            "对玩家使用表情",
-            "坐赏禁阁小树苗",
-            "向一位玩家鞠躬",
-            "在禁阁的知识库避难所捕捉四散的光"
-        ],
-        "quests_tomorrow": [
             "在云野中重温一位先灵的记忆",
             "向一位玩家挥手",
             "在云野找到彩虹蜡烛",
             "在云野神庙外的锦鲤池旁冥想"
         ],
-        "candles_today": [
-            "禁阁季蜡a组-2",
-            "云野大蜡烛-3"
+        "quests_tomorrow": [
+            "用光菇重新恢复能量",
+            "用烛光凝聚成一根蜡烛",
+            "在雨林小溪捕捉四散的光",
+            "在雨林重温随性拓荒者的记忆"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "雨林大蜡烛-3",
             "云野季蜡a组-1"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "en": {
         "title": "English",
-        "date_today": "2026-11-28",
-        "date_tomorrow": "2026-11-29",
+        "date_today": "2026-11-29",
+        "date_tomorrow": "2026-11-30",
         "quests_today": [
-            "Use expressions with players",
-            "Admire the sapling in the Vault of Knowledge for a short while",
-            "Bow at a player",
-            "Catch the wandering lights in the Vault's Repository"
-        ],
-        "quests_tomorrow": [
             "Relive a Spirit's memories in Daylight Prairie",
             "Wave to a player",
             "Find the candles at the end of the rainbow in Daylight Prairie",
             "Meditate by the koi pond outside the Temple of the Prairie"
         ],
-        "candles_today": [
-            "Vault of Knowledge Season Candle group:a-2",
-            "Daylight Prairie Treasure Candle-3"
+        "quests_tomorrow": [
+            "Recharge your light from a light bloom",
+            "Forge a candle",
+            "Catch the wandering lights in the Forest Brook",
+            "Relive Laidback Pioneer's memory from Hidden Forest"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "Hidden Forest Treasure Candle-3",
             "Daylight Prairie Season Candle group:a-1"
-        ]
+        ],
+        "candles_tomorrow": []
     }
 }
