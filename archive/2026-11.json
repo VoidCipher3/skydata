@@ -190,5 +190,37 @@
             "Hidden Forest Treasure Candle-3",
             "Daylight Prairie Season Candle group:a-1"
         ]
+    },
+    "2026-11-30": {
+        "tw": [
+            "透過光菇重新恢復能量",
+            "用燭光凝聚成一根蠟燭",
+            "在雨林小溪捕捉四散的光",
+            "重溫隨性拓荒者在雨林的記憶"
+        ],
+        "candles_tw": [
+            "雨林季蠟a組-1",
+            "霞谷大蠟燭-2"
+        ],
+        "cn": [
+            "用光菇重新恢复能量",
+            "用烛光凝聚成一根蜡烛",
+            "在雨林小溪捕捉四散的光",
+            "在雨林重温随性拓荒者的记忆"
+        ],
+        "candles_cn": [
+            "雨林季蜡a组-1",
+            "霞谷大蜡烛-2"
+        ],
+        "en": [
+            "Recharge your light from a light bloom",
+            "Forge a candle",
+            "Catch the wandering lights in the Forest Brook",
+            "Relive Laidback Pioneer's memory from Hidden Forest"
+        ],
+        "candles_en": [
+            "Hidden Forest Season Candle group:a-1",
+            "Valley of Triumph Treasure Candle-2"
+        ]
     }
 }
