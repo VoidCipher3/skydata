@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-11-30 16:00:59 (GMT+8)",
+    "updated_at": "2026-12-01 15:30:59 (GMT+8)",
     "tw": {
         "title": "繁體中文",
         "date_today": "2026-11-30",
@@ -20,7 +20,11 @@
             "雨林季蠟a組-1",
             "霞谷大蠟燭-2"
         ],
-        "candles_tomorrow": []
+        "candles_tomorrow": [
+            "禁閣大蠟燭-1",
+            "禁閣大蠟燭-2",
+            "霞谷季蠟a組-1"
+        ]
     },
     "cn": {
         "title": "简体中文",
@@ -42,7 +46,11 @@
             "雨林季蜡a组-1",
             "霞谷大蜡烛-2"
         ],
-        "candles_tomorrow": []
+        "candles_tomorrow": [
+            "禁阁大蜡烛-1",
+            "禁阁大蜡烛-2",
+            "霞谷季蜡a组-1"
+        ]
     },
     "en": {
         "title": "English",
@@ -64,6 +72,10 @@
             "Hidden Forest Season Candle group:a-1",
             "Valley of Triumph Treasure Candle-2"
         ],
-        "candles_tomorrow": []
+        "candles_tomorrow": [
+            "Vault of Knowledge Treasure Candle-1",
+            "Vault of Knowledge Treasure Candle-2",
+            "Valley of Triumph Season Candle group:a-1"
+        ]
     }
 }
