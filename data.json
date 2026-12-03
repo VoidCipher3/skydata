@@ -1,78 +1,69 @@
 {
-    "updated_at": "2026-12-03 15:30:59 (GMT+8)",
+    "updated_at": "2026-12-03 16:01:00 (GMT+8)",
     "tw": {
         "title": "繁體中文",
-        "date_today": "2026-12-02",
-        "date_tomorrow": "2026-12-03",
+        "date_today": "2026-12-03",
+        "date_tomorrow": "2026-12-04",
         "quests_today": [
-            "重溫一位暮土先靈的記憶",
-            "抱起一隻暗蟹",
-            "欣賞一下暮土小樹苗",
-            "找到暮土的彩虹蠟燭"
-        ],
-        "quests_tomorrow": [
             "在禁閣的入口處進行冥想。",
             "對 5 位不同玩家發出叫聲",
             "收集 紫色光芒",
             "收集 30 道燭光"
         ],
-        "candles_today": [
-            "禁閣大蠟燭-1",
-            "暮土季蠟a組-1"
+        "quests_tomorrow": [
+            "點亮 20 根蠟燭",
+            "欣賞一下雲野小樹苗",
+            "重溫彩紙表親在雲野的記憶",
+            "點亮一位陌生玩家"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "禁閣季蠟a組-1",
             "雲野大蠟燭-1"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "cn": {
         "title": "简体中文",
-        "date_today": "2026-12-02",
-        "date_tomorrow": "2026-12-03",
+        "date_today": "2026-12-03",
+        "date_tomorrow": "2026-12-04",
         "quests_today": [
-            "在暮土中重温一位先灵的记忆",
-            "抱起一只暗蟹",
-            "坐赏暮土小树苗",
-            "在暮土找到彩虹蜡烛"
-        ],
-        "quests_tomorrow": [
             "在禁阁的入口冥想。",
             "呼唤5位不同玩家",
             "收集 紫色光芒",
             "收集 30 道烛光"
         ],
-        "candles_today": [
-            "禁阁大蜡烛-1",
-            "暮土季蜡a组-1"
+        "quests_tomorrow": [
+            "点亮 20 根蜡烛",
+            "坐赏云野小树苗",
+            "在云野重温彩纸表亲的记忆",
+            "交一个新朋友"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "禁阁季蜡a组-1",
             "云野大蜡烛-1"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "en": {
         "title": "English",
-        "date_today": "2026-12-02",
-        "date_tomorrow": "2026-12-03",
+        "date_today": "2026-12-03",
+        "date_tomorrow": "2026-12-04",
         "quests_today": [
-            "Relive a Spirit's memories in Golden Wasteland",
-            "Pick up a Crab",
-            "Admire the sapling in Golden Wasteland for a short while",
-            "Find the candles at the end of the rainbow in the Golden Wasteland"
-        ],
-        "quests_tomorrow": [
             "Meditate at the Vault's entrance",
             "Call to 5 different players",
             "Collect Purple Light",
             "Collect 30 pieces of light"
         ],
-        "candles_today": [
-            "Vault of Knowledge Treasure Candle-1",
-            "Golden Wasteland Season Candle group:a-1"
+        "quests_tomorrow": [
+            "Light 20 candles",
+            "Admire the sapling in Daylight Prairie for a short while",
+            "Relive Confetti Cousin's memory from Daylight Prairie",
+            "Make a new acquaintance"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "Vault of Knowledge Season Candle group:a-1",
             "Daylight Prairie Treasure Candle-1"
-        ]
+        ],
+        "candles_tomorrow": []
     }
 }

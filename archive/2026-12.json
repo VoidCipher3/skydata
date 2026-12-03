@@ -65,5 +65,37 @@
             "Vault of Knowledge Treasure Candle-1",
             "Golden Wasteland Season Candle group:a-1"
         ]
+    },
+    "2026-12-03": {
+        "tw": [
+            "在禁閣的入口處進行冥想。",
+            "對 5 位不同玩家發出叫聲",
+            "收集 紫色光芒",
+            "收集 30 道燭光"
+        ],
+        "candles_tw": [
+            "禁閣季蠟a組-1",
+            "雲野大蠟燭-1"
+        ],
+        "cn": [
+            "在禁阁的入口冥想。",
+            "呼唤5位不同玩家",
+            "收集 紫色光芒",
+            "收集 30 道烛光"
+        ],
+        "candles_cn": [
+            "禁阁季蜡a组-1",
+            "云野大蜡烛-1"
+        ],
+        "en": [
+            "Meditate at the Vault's entrance",
+            "Call to 5 different players",
+            "Collect Purple Light",
+            "Collect 30 pieces of light"
+        ],
+        "candles_en": [
+            "Vault of Knowledge Season Candle group:a-1",
+            "Daylight Prairie Treasure Candle-1"
+        ]
     }
 }
