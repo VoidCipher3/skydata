@@ -1,8 +1,8 @@
 {
  "meta": {
-  "fetchedAt": 1796198450,
-  "builtAt": 1796198459,
-  "validUntil": 1796200252,
+  "fetchedAt": 1796283061,
+  "builtAt": 1796283059,
+  "validUntil": 1796284851,
   "baseTime": 1587366000
  },
  "items": [
@@ -5873,33 +5873,6 @@
    },
    "eventName": null,
    "platforms": "nx",
-   "giftable": true
-  },
-  {
-   "id": "SNC226",
-   "oldId": null,
-   "nameKey": "commerce_item_name_prop_slot_01",
-   "descKey": "commerce_item_desc_prop_slot_01",
-   "type": "Non-Consumable",
-   "tier": 20,
-   "prices": {
-    "USD": 20,
-    "TWD": 600,
-    "CNY": 120
-   },
-   "bonus": [],
-   "unlocks": [
-    {
-     "name": "prop_slot_iap_01",
-     "url": null
-    }
-   ],
-   "image": {
-    "name": "prop_slot_iap_01",
-    "url": null
-   },
-   "eventName": "global_prop_slots",
-   "platforms": "*",
    "giftable": true
   },
   {
