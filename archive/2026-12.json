@@ -97,5 +97,43 @@
             "Vault of Knowledge Season Candle group:a-1",
             "Daylight Prairie Treasure Candle-1"
         ]
+    },
+    "2026-12-04": {
+        "tw": [
+            "點亮 20 根蠟燭",
+            "欣賞一下雲野小樹苗",
+            "重溫彩紙表親在雲野的記憶",
+            "點亮一位陌生玩家"
+        ],
+        "candles_tw": [
+            "雲野季蠟a組-2",
+            "雨林大蠟燭-2",
+            "雲野季蠟a組-1",
+            "雨林大蠟燭-1"
+        ],
+        "cn": [
+            "点亮 20 根蜡烛",
+            "坐赏云野小树苗",
+            "在云野重温彩纸表亲的记忆",
+            "交一个新朋友"
+        ],
+        "candles_cn": [
+            "云野季蜡a组-2",
+            "雨林大蜡烛-2",
+            "云野季蜡a组-1",
+            "雨林大蜡烛-1"
+        ],
+        "en": [
+            "Light 20 candles",
+            "Admire the sapling in Daylight Prairie for a short while",
+            "Relive Confetti Cousin's memory from Daylight Prairie",
+            "Make a new acquaintance"
+        ],
+        "candles_en": [
+            "Daylight Prairie Season Candle group:a-2",
+            "Hidden Forest Treasure Candle-2",
+            "Daylight Prairie Season Candle group:a-1",
+            "Hidden Forest Treasure Candle-1"
+        ]
     }
 }
