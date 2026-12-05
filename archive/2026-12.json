@@ -135,5 +135,43 @@
             "Daylight Prairie Season Candle group:a-1",
             "Hidden Forest Treasure Candle-1"
         ]
+    },
+    "2026-12-05": {
+        "tw": [
+            "抓住雨林之光",
+            "淨化 10 處黑暗腐植",
+            "對其他玩家使用表情",
+            "在雨林小溪上方冥想"
+        ],
+        "candles_tw": [
+            "雨林季蠟a組-1",
+            "霞谷大蠟燭-1",
+            "霞谷大蠟燭-2",
+            "雨林季蠟a組-2"
+        ],
+        "cn": [
+            "抓住雨林之光",
+            "净化 10 处黑暗腐植",
+            "对玩家使用表情",
+            "在雨林小溪上方冥想"
+        ],
+        "candles_cn": [
+            "雨林季蜡a组-1",
+            "霞谷大蜡烛-1",
+            "霞谷大蜡烛-2",
+            "雨林季蜡a组-2"
+        ],
+        "en": [
+            "Catch the light in Hidden Forest",
+            "Melt 10 darkness",
+            "Use expressions with players",
+            "Meditate above the Forest Brook"
+        ],
+        "candles_en": [
+            "Hidden Forest Season Candle group:a-1",
+            "Valley of Triumph Treasure Candle-1",
+            "Valley of Triumph Treasure Candle-2",
+            "Hidden Forest Season Candle group:a-2"
+        ]
     }
 }
