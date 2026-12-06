@@ -173,5 +173,43 @@
             "Valley of Triumph Treasure Candle-2",
             "Hidden Forest Season Candle group:a-2"
         ]
+    },
+    "2026-12-06": {
+        "tw": [
+            "向一位玩家揮手",
+            "在霞谷城堡捕捉四散的光",
+            "找到霞谷的彩虹蠟燭",
+            "用燭光凝聚成一根蠟燭"
+        ],
+        "candles_tw": [
+            "暮土大蠟燭-2",
+            "霞谷季蠟a組-2",
+            "霞谷季蠟a組-1",
+            "暮土大蠟燭-1"
+        ],
+        "cn": [
+            "向一位玩家挥手",
+            "在霞谷城堡捕捉四散的光",
+            "在霞谷找到彩虹蜡烛",
+            "用烛光凝聚成一根蜡烛"
+        ],
+        "candles_cn": [
+            "暮土大蜡烛-2",
+            "霞谷季蜡a组-2",
+            "霞谷季蜡a组-1",
+            "暮土大蜡烛-1"
+        ],
+        "en": [
+            "Wave to a player",
+            "Catch the wandering lights in The Citadel",
+            "Find the candles at the end of the rainbow in the Valley of Triumph",
+            "Forge a candle"
+        ],
+        "candles_en": [
+            "Golden Wasteland Treasure Candle-2",
+            "Valley of Triumph Season Candle group:a-2",
+            "Valley of Triumph Season Candle group:a-1",
+            "Golden Wasteland Treasure Candle-1"
+        ]
     }
 }
