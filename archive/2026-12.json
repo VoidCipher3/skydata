@@ -211,5 +211,43 @@
             "Valley of Triumph Season Candle group:a-1",
             "Golden Wasteland Treasure Candle-1"
         ]
+    },
+    "2026-12-07": {
+        "tw": [
+            "和朋友擊掌",
+            "在寶礁中欣賞一下彩虹",
+            "與笨拙的水手長欣賞共享空間",
+            "在寶礁海底捕捉四散的光"
+        ],
+        "candles_tw": [
+            "禁閣大蠟燭-1",
+            "禁閣大蠟燭-2",
+            "暮土季蠟a組-1",
+            "暮土季蠟a組-2"
+        ],
+        "cn": [
+            "和朋友击掌",
+            "在宝藏暗礁欣赏一下彩虹",
+            "与笨拙水手一起欣赏共享空间",
+            "在宝礁海底捕捉四散的光"
+        ],
+        "candles_cn": [
+            "禁阁大蜡烛-1",
+            "禁阁大蜡烛-2",
+            "暮土季蜡a组-1",
+            "暮土季蜡a组-2"
+        ],
+        "en": [
+            "High-Five a friend",
+            "Admire the rainbow in Treasure Reef for a short while",
+            "Admire Shared Spaces with Bumbling Boatswain",
+            "Catch the wandering lights under the sea in Treasure Reef"
+        ],
+        "candles_en": [
+            "Vault of Knowledge Treasure Candle-1",
+            "Vault of Knowledge Treasure Candle-2",
+            "Golden Wasteland Season Candle group:a-1",
+            "Golden Wasteland Season Candle group:a-2"
+        ]
     }
 }
