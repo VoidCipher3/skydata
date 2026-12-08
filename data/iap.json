@@ -1,8 +1,8 @@
 {
  "meta": {
-  "fetchedAt": 1796630451,
-  "builtAt": 1796630465,
-  "validUntil": 1796632258,
+  "fetchedAt": 1796715039,
+  "builtAt": 1796715058,
+  "validUntil": 1796716849,
   "baseTime": 1587366000
  },
  "items": [
@@ -1479,33 +1479,6 @@
     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_KizunaAi.png"
    },
    "eventName": "global_twinribbon",
-   "platforms": "*",
-   "giftable": true
-  },
-  {
-   "id": "SNC225",
-   "oldId": null,
-   "nameKey": "commerce_item_name_evergreenrobe",
-   "descKey": "commerce_item_desc_evergreenrobe",
-   "type": "Non-Consumable",
-   "tier": 7,
-   "prices": {
-    "USD": 7,
-    "TWD": 210,
-    "CNY": 42
-   },
-   "bonus": [],
-   "unlocks": [
-    {
-     "name": "CharSkyKid_Body_EvergreenRobe",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_EvergreenRobe.png"
-    }
-   ],
-   "image": {
-    "name": "CharSkyKid_Body_EvergreenRobe",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_EvergreenRobe.png"
-   },
-   "eventName": "global_newyears_shop",
    "platforms": "*",
    "giftable": true
   },
