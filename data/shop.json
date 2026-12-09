@@ -1,8 +1,8 @@
 {
  "meta": {
-  "fetchedAt": 1796716866,
-  "builtAt": 1796716865,
-  "validUntil": 1796718657,
+  "fetchedAt": 1796801443,
+  "builtAt": 1796801457,
+  "validUntil": 1796803249,
   "baseTime": 1587366000
  },
  "items": [
@@ -3215,6 +3215,27 @@
    "eventName": "global_halloween"
   },
   {
+   "id": 2703595700,
+   "name": "AnniversaryDyeWhite",
+   "itemName": "color_white",
+   "itemType": "currency",
+   "itemCount": 1,
+   "shopName": "SpellShop_Sky_Spell",
+   "cost": 10,
+   "currency": "event_candle_days_of_sky",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "color_white",
+    "url": null
+   },
+   "imageCandidates": [
+    "color_white"
+   ],
+   "eventName": "global_skyfest"
+  },
+  {
    "id": 539528783,
    "name": "MischiefPuzzleBox",
    "itemName": "CharSkyKid_Prop_PuzzleBox",
@@ -3974,7 +3995,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "outfit_hat_feastsnowflake",
@@ -3995,7 +4016,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "outfit_wing_feastattirecape",
@@ -4016,7 +4037,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "outfit_body_feastattiretrousers",
@@ -4037,7 +4058,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "outfit_wing_feastfurshawl",
@@ -4058,7 +4079,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "outfit_horn_yetiearmuffs",
@@ -4079,7 +4100,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "outfit_neck_feastwreath",
@@ -4100,7 +4121,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitCapeFeastScarf",
@@ -4122,7 +4143,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitHatFeastFurHat",
@@ -4144,7 +4165,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitCapeFeastFluffyShawl",
@@ -4166,7 +4187,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitBodyFeastCoat",
@@ -4188,7 +4209,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitFeetFeastLegWarmers",
@@ -4210,7 +4231,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitHatFeastSnowman",
@@ -4232,7 +4253,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitBodyYellowPinafore",
@@ -4254,7 +4275,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitHairFrantic",
@@ -4276,7 +4297,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitHairBlueHare",
@@ -4298,7 +4319,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitHatBlueBow",
@@ -4320,7 +4341,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitHatStackedHat",
@@ -4342,7 +4363,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropTeaBath",
@@ -4364,7 +4385,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropCrabbitPortal",
@@ -4386,7 +4407,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropDOW22Snowman",
@@ -4408,7 +4429,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitMaskDOW22YetiGoggles",
@@ -4430,7 +4451,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitCapeDOW22YetiFur",
@@ -4452,7 +4473,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropDOW22SkyBallGoals",
@@ -4474,7 +4495,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitFeetYetiBoots",
@@ -4496,7 +4517,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropSnowboard",
@@ -4518,7 +4539,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitCapeWinterPuffer",
@@ -4540,7 +4561,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitHornPinecone",
@@ -4562,7 +4583,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitHairWinterHat",
@@ -4584,7 +4605,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitNeckWinterScarf",
@@ -4606,7 +4627,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitCapeWinterElder",
@@ -4628,7 +4649,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropSnowGlobe",
@@ -4650,7 +4671,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitHornSnowflake",
@@ -4672,7 +4693,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitHornElk",
@@ -4694,7 +4715,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitNeckXmas",
@@ -4716,7 +4737,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitHairSantaHat",
@@ -4738,7 +4759,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitCapeSanta",
@@ -4760,7 +4781,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropChairXmas",
@@ -4782,7 +4803,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitCapeSnowflake",
@@ -4804,7 +4825,7 @@
    "cost": 4,
    "currency": "event_candle_days_of_feast",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "color_blue",
@@ -4825,7 +4846,7 @@
    "cost": 4,
    "currency": "event_candle_days_of_feast",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "color_magenta",
@@ -4846,7 +4867,7 @@
    "cost": 10,
    "currency": "event_candle_days_of_feast",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "color_white",
@@ -4867,7 +4888,7 @@
    "cost": 10,
    "currency": "event_candle_days_of_feast",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "color_black",
@@ -4888,7 +4909,7 @@
    "cost": 10,
    "currency": "event_candle_days_of_feast",
    "maxPerCycle": 3,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiMenuLootBoxDye",
@@ -5857,6 +5878,153 @@
    "eventName": "global_feast"
   },
   {
+   "id": 2744297529,
+   "name": "FortuneBodySheepSpellFree",
+   "itemName": "outfit_body_fortunesheep",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_FortuneSunset_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_body_fortunesheep",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_body_fortunesheep"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 1170725228,
+   "name": "FortuneWingSheepSpellFree",
+   "itemName": "outfit_wing_fortunesheep",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_FortuneSunset_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_wing_fortunesheep",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_wing_fortunesheep"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 3162765317,
+   "name": "FortuneFeetSheepSpellFree",
+   "itemName": "outfit_feet_fortunesheep",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_FortuneSunset_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_feet_fortunesheep",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_feet_fortunesheep"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 1897858821,
+   "name": "FortuneHairSheepSpellFree",
+   "itemName": "outfit_hair_fortunesheep",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_FortuneSunset_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_hair_fortunesheep",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_hair_fortunesheep"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 780002973,
+   "name": "FortuneMaskSheepSpellFree",
+   "itemName": "outfit_mask_fortunesheep",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_FortuneSunset_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_mask_fortunesheep",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_mask_fortunesheep"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 105063927,
+   "name": "FortunePropGoldBathtubSpellFree",
+   "itemName": "outfit_prop_goldbathtub",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_FortuneSunset_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_prop_goldbathtub",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_prop_goldbathtub"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 27372623,
+   "name": "FortunePropCoupletActionSpellFree",
+   "itemName": "outfit_prop_fortunecouplet",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_FortuneSunset_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_prop_fortunecouplet",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_prop_fortunecouplet"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
    "id": 1624865858,
    "name": "FortuneHornFortuneGlassesFree",
    "itemName": "outfit_horn_fortuneglasses",
@@ -5985,204 +6153,6 @@
    "imageCandidates": [
     "outfit_mask_fortunehorse",
     "UiOutfitMaskFortuneHorse"
-   ],
-   "eventName": "global_daysoffortune"
-  },
-  {
-   "id": 3735952005,
-   "name": "FortunePlant",
-   "itemName": "CharSkyKid_Prop_FortunePlant",
-   "itemType": "inventory_unlock",
-   "itemCount": 1,
-   "shopName": "ItemShop_Fortune",
-   "cost": 20,
-   "currency": "candles",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_daily_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "CharSkyKid_Prop_FortunePlant",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortunePlant.png"
-   },
-   "imageCandidates": [
-    "CharSkyKid_Prop_FortunePlant",
-    "UiOutfitPropFortunePlant"
-   ],
-   "eventName": "global_daysoffortune"
-  },
-  {
-   "id": 1809751053,
-   "name": "FortuneCoupletPoster",
-   "itemName": "CharSkyKid_Prop_FortuneCoupletPoster",
-   "itemType": "inventory_unlock",
-   "itemCount": 1,
-   "shopName": "ItemShop_Fortune",
-   "cost": 5,
-   "currency": "candles",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_daily_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "CharSkyKid_Prop_FortuneCoupletPoster",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortuneCoupletPoster.png"
-   },
-   "imageCandidates": [
-    "CharSkyKid_Prop_FortuneCoupletPoster",
-    "UiOutfitPropFortuneCoupletPoster"
-   ],
-   "eventName": "global_daysoffortune"
-  },
-  {
-   "id": 642895684,
-   "name": "FortuneCandleFlags",
-   "itemName": "CharSkyKid_Prop_FortuneCandleFlags",
-   "itemType": "inventory_unlock",
-   "itemCount": 1,
-   "shopName": "ItemShop_Fortune",
-   "cost": 10,
-   "currency": "candles",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_daily_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "CharSkyKid_Prop_FortuneCandleFlags",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortuneCandleFlags.png"
-   },
-   "imageCandidates": [
-    "CharSkyKid_Prop_FortuneCandleFlags",
-    "UiOutfitPropFortuneCandleFlags"
-   ],
-   "eventName": "global_daysoffortune"
-  },
-  {
-   "id": 2415117915,
-   "name": "FortuneMaskDragon",
-   "itemName": "CharSkyKid_Mask_Dragon",
-   "itemType": "inventory_unlock",
-   "itemCount": 1,
-   "shopName": "ItemShop_Fortune",
-   "cost": 57,
-   "currency": "candles",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_daily_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "CharSkyKid_Mask_Dragon",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_Dragon.png"
-   },
-   "imageCandidates": [
-    "CharSkyKid_Mask_Dragon",
-    "UiOutfitMaskDragon"
-   ],
-   "eventName": "global_daysoffortune"
-  },
-  {
-   "id": 4018866830,
-   "name": "FortunePropFortuneDrum",
-   "itemName": "CharSkyKid_Prop_FortuneDrum",
-   "itemType": "inventory_unlock",
-   "itemCount": 1,
-   "shopName": "ItemShop_Fortune",
-   "cost": 36,
-   "currency": "heart",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_daily_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "CharSkyKid_Prop_FortuneDrum",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortuneDrum.png"
-   },
-   "imageCandidates": [
-    "CharSkyKid_Prop_FortuneDrum",
-    "UiOutfitPropFortuneDrum"
-   ],
-   "eventName": "global_daysoffortune"
-  },
-  {
-   "id": 3288708953,
-   "name": "FortuneMaskFortuneRabbit",
-   "itemName": "CharSkyKid_Mask_FortuneRabbit",
-   "itemType": "inventory_unlock",
-   "itemCount": 1,
-   "shopName": "ItemShop_Fortune",
-   "cost": 62,
-   "currency": "candles",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_daily_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "CharSkyKid_Mask_FortuneRabbit",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_FortuneRabbit.png"
-   },
-   "imageCandidates": [
-    "CharSkyKid_Mask_FortuneRabbit",
-    "UiOutfitMaskDOF23Rabbit"
-   ],
-   "eventName": "global_daysoffortune"
-  },
-  {
-   "id": 3771377755,
-   "name": "FortuneMaskTiger",
-   "itemName": "CharSkyKid_Mask_Tiger_01",
-   "itemType": "inventory_unlock",
-   "itemCount": 1,
-   "shopName": "ItemShop_Fortune",
-   "cost": 58,
-   "currency": "candles",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_daily_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "CharSkyKid_Mask_Tiger_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_Tiger_01.png"
-   },
-   "imageCandidates": [
-    "CharSkyKid_Mask_Tiger_01",
-    "UiOutfitMaskTiger"
-   ],
-   "eventName": "global_daysoffortune"
-  },
-  {
-   "id": 2829406427,
-   "name": "FortuneMaskOx",
-   "itemName": "CharSkyKid_Mask_Ox",
-   "itemType": "inventory_unlock",
-   "itemCount": 1,
-   "shopName": "ItemShop_Fortune",
-   "cost": 56,
-   "currency": "candles",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_daily_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "CharSkyKid_Mask_Ox",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_Ox.png"
-   },
-   "imageCandidates": [
-    "CharSkyKid_Mask_Ox",
-    "UiOutfitMaskOx"
-   ],
-   "eventName": "global_daysoffortune"
-  },
-  {
-   "id": 1358732073,
-   "name": "FortuneHairLionDance",
-   "itemName": "CharSkyKid_Hair_LionDance",
-   "itemType": "inventory_unlock",
-   "itemCount": 1,
-   "shopName": "ItemShop_Fortune",
-   "cost": 66,
-   "currency": "candles",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_daily_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "CharSkyKid_Hair_LionDance",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_LionDance.png"
-   },
-   "imageCandidates": [
-    "CharSkyKid_Hair_LionDance",
-    "UiOutfitHairLionDance"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6799,6 +6769,288 @@
    "imageCandidates": [
     "outfit_prop_fortunedrum",
     "UiOutfitPropFortuneDrum"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 2431669144,
+   "name": "BodyFortuneSnake",
+   "itemName": "CharSkyKid_Body_FortuneSnake",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 65,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Body_FortuneSnake",
+    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_FortuneSnake.png"
+   },
+   "imageCandidates": [
+    "CharSkyKid_Body_FortuneSnake"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 2514973340,
+   "name": "MaskFortuneSnake",
+   "itemName": "CharSkyKid_Mask_FortuneSnake",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 56,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Mask_FortuneSnake",
+    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_FortuneSnake.png"
+   },
+   "imageCandidates": [
+    "CharSkyKid_Mask_FortuneSnake"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 3735952005,
+   "name": "FortunePlant",
+   "itemName": "CharSkyKid_Prop_FortunePlant",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 20,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_daily_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Prop_FortunePlant",
+    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortunePlant.png"
+   },
+   "imageCandidates": [
+    "CharSkyKid_Prop_FortunePlant",
+    "UiOutfitPropFortunePlant"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 1809751053,
+   "name": "FortuneCoupletPoster",
+   "itemName": "CharSkyKid_Prop_FortuneCoupletPoster",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 5,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_daily_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Prop_FortuneCoupletPoster",
+    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortuneCoupletPoster.png"
+   },
+   "imageCandidates": [
+    "CharSkyKid_Prop_FortuneCoupletPoster",
+    "UiOutfitPropFortuneCoupletPoster"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 642895684,
+   "name": "FortuneCandleFlags",
+   "itemName": "CharSkyKid_Prop_FortuneCandleFlags",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 10,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_daily_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Prop_FortuneCandleFlags",
+    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortuneCandleFlags.png"
+   },
+   "imageCandidates": [
+    "CharSkyKid_Prop_FortuneCandleFlags",
+    "UiOutfitPropFortuneCandleFlags"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 2415117915,
+   "name": "FortuneMaskDragon",
+   "itemName": "CharSkyKid_Mask_Dragon",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 57,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_daily_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Mask_Dragon",
+    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_Dragon.png"
+   },
+   "imageCandidates": [
+    "CharSkyKid_Mask_Dragon",
+    "UiOutfitMaskDragon"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 4018866830,
+   "name": "FortunePropFortuneDrum",
+   "itemName": "CharSkyKid_Prop_FortuneDrum",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 36,
+   "currency": "heart",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_daily_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Prop_FortuneDrum",
+    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortuneDrum.png"
+   },
+   "imageCandidates": [
+    "CharSkyKid_Prop_FortuneDrum",
+    "UiOutfitPropFortuneDrum"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 3288708953,
+   "name": "FortuneMaskFortuneRabbit",
+   "itemName": "CharSkyKid_Mask_FortuneRabbit",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 62,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_daily_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Mask_FortuneRabbit",
+    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_FortuneRabbit.png"
+   },
+   "imageCandidates": [
+    "CharSkyKid_Mask_FortuneRabbit",
+    "UiOutfitMaskDOF23Rabbit"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 3771377755,
+   "name": "FortuneMaskTiger",
+   "itemName": "CharSkyKid_Mask_Tiger_01",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 58,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_daily_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Mask_Tiger_01",
+    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_Tiger_01.png"
+   },
+   "imageCandidates": [
+    "CharSkyKid_Mask_Tiger_01",
+    "UiOutfitMaskTiger"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 2829406427,
+   "name": "FortuneMaskOx",
+   "itemName": "CharSkyKid_Mask_Ox",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 56,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_daily_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Mask_Ox",
+    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_Ox.png"
+   },
+   "imageCandidates": [
+    "CharSkyKid_Mask_Ox",
+    "UiOutfitMaskOx"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 1358732073,
+   "name": "FortuneHairLionDance",
+   "itemName": "CharSkyKid_Hair_LionDance",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 66,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_daily_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Hair_LionDance",
+    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_LionDance.png"
+   },
+   "imageCandidates": [
+    "CharSkyKid_Hair_LionDance",
+    "UiOutfitHairLionDance"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 3382339577,
+   "name": "FortuneDyeRed",
+   "itemName": "color_red",
+   "itemType": "currency",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 4,
+   "currency": "event_candle_days_of_fortune",
+   "maxPerCycle": 3,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "color_red",
+    "url": null
+   },
+   "imageCandidates": [
+    "color_red"
+   ],
+   "eventName": "global_daysoffortune"
+  },
+  {
+   "id": 414227785,
+   "name": "FortuneDyeRandom",
+   "itemName": "color_random",
+   "itemType": "lootbox",
+   "itemCount": 1,
+   "shopName": "ItemShop_Fortune",
+   "cost": 10,
+   "currency": "event_candle_days_of_fortune",
+   "maxPerCycle": 3,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "color_random",
+    "url": null
+   },
+   "imageCandidates": [
+    "color_random"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -11305,27 +11557,6 @@
    "eventName": "global_skyfest"
   },
   {
-   "id": 2703595700,
-   "name": "AnniversaryDyeWhite",
-   "itemName": "color_white",
-   "itemType": "currency",
-   "itemCount": 1,
-   "shopName": "SpellShop_Sky_Spell",
-   "cost": 10,
-   "currency": "event_candle_days_of_sky",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "color_white",
-    "url": null
-   },
-   "imageCandidates": [
-    "color_white"
-   ],
-   "eventName": "global_skyfest"
-  },
-  {
    "id": 599105836,
    "name": "AnniversaryBlackHoodieFree",
    "itemName": "outfit_wing_blackhoodie",
@@ -15461,6 +15692,279 @@
     "UiMenuEventCurrencyTwinRibbon"
    ],
    "eventName": "global_twinribbon"
+  },
+  {
+   "id": 3553130137,
+   "name": "PersonalityTriangleRuler",
+   "itemName": "CharSkyKid_Horn_PersonalityTriangleRuler",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "SpellShop_Personality",
+   "cost": 35,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Horn_PersonalityTriangleRuler",
+    "url": null
+   },
+   "imageCandidates": [
+    "CharSkyKid_Horn_PersonalityTriangleRuler"
+   ],
+   "eventName": "global_personality"
+  },
+  {
+   "id": 2275839340,
+   "name": "PersonalityLightBulb",
+   "itemName": "CharSkyKid_Horn_PersonalityLightBulb",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "SpellShop_Personality",
+   "cost": 35,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Horn_PersonalityLightBulb",
+    "url": null
+   },
+   "imageCandidates": [
+    "CharSkyKid_Horn_PersonalityLightBulb"
+   ],
+   "eventName": "global_personality"
+  },
+  {
+   "id": 4036311026,
+   "name": "PersonalitySunnyBowTie",
+   "itemName": "CharSkyKid_Neck_PersonalitySunnyBowTie",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "SpellShop_Personality",
+   "cost": 35,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Neck_PersonalitySunnyBowTie",
+    "url": null
+   },
+   "imageCandidates": [
+    "CharSkyKid_Neck_PersonalitySunnyBowTie"
+   ],
+   "eventName": "global_personality"
+  },
+  {
+   "id": 766831330,
+   "name": "PersonalityMoonBowTie",
+   "itemName": "CharSkyKid_Neck_PersonalityMoonBowTie",
+   "itemType": "inventory_unlock",
+   "itemCount": 1,
+   "shopName": "SpellShop_Personality",
+   "cost": 35,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "CharSkyKid_Neck_PersonalityMoonBowTie",
+    "url": null
+   },
+   "imageCandidates": [
+    "CharSkyKid_Neck_PersonalityMoonBowTie"
+   ],
+   "eventName": "global_personality"
+  },
+  {
+   "id": 3363611850,
+   "name": "PersonalityTriangleRulerFree",
+   "itemName": "outfit_horn_personalitytriangleruler",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Personality_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_horn_personalitytriangleruler",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_horn_personalitytriangleruler"
+   ],
+   "eventName": "global_personality"
+  },
+  {
+   "id": 1466027027,
+   "name": "PersonalityLightBulbFree",
+   "itemName": "outfit_horn_personalitylightbulb",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Personality_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_horn_personalitylightbulb",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_horn_personalitylightbulb"
+   ],
+   "eventName": "global_personality"
+  },
+  {
+   "id": 2887174065,
+   "name": "PersonalitySunnyBowTieFree",
+   "itemName": "outfit_neck_personalitysunnybowtie",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Personality_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_neck_personalitysunnybowtie",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_neck_personalitysunnybowtie"
+   ],
+   "eventName": "global_personality"
+  },
+  {
+   "id": 2830333985,
+   "name": "PersonalityMoonBowTieFree",
+   "itemName": "outfit_neck_personalitymoonbowtie",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Personality_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_neck_personalitymoonbowtie",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_neck_personalitymoonbowtie"
+   ],
+   "eventName": "global_personality"
+  },
+  {
+   "id": 4167615324,
+   "name": "PersonalityButterflyEarsFree",
+   "itemName": "outfit_horn_personalitybutterflyears",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Personality_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_horn_personalitybutterflyears",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_horn_personalitybutterflyears"
+   ],
+   "eventName": "global_personality"
+  },
+  {
+   "id": 190062328,
+   "name": "PersonalityBlueTieFree",
+   "itemName": "outfit_neck_personalitybluetie",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Personality_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_neck_personalitybluetie",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_neck_personalitybluetie"
+   ],
+   "eventName": "global_personality"
+  },
+  {
+   "id": 2636886764,
+   "name": "PersonalityPurpleMustacheFree",
+   "itemName": "outfit_face_personalitypurplemustache",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Personality_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_face_personalitypurplemustache",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_face_personalitypurplemustache"
+   ],
+   "eventName": "global_personality"
+  },
+  {
+   "id": 376849983,
+   "name": "PersonalityYellowFeatherFree",
+   "itemName": "outfit_mask_personalityyellowfeather",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Personality_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_mask_personalityyellowfeather",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_mask_personalityyellowfeather"
+   ],
+   "eventName": "global_personality"
+  },
+  {
+   "id": 844651145,
+   "name": "PersonalitySofaFree",
+   "itemName": "outfit_prop_personalitysofa",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Personality_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "outfit_prop_personalitysofa",
+    "url": null
+   },
+   "imageCandidates": [
+    "outfit_prop_personalitysofa"
+   ],
+   "eventName": "global_personality"
   },
   {
    "id": 2081379659,
@@ -19860,6 +20364,33 @@
    },
    "imageCandidates": [
     "CharSkyKid_Prop_RugLargeCircle",
+    "UiMiscDiamond"
+   ],
+   "eventName": null
+  },
+  {
+   "id": 2386512829,
+   "name": "GoldBathtub_UpgradeCount",
+   "itemName": "CharSkyKid_Prop_GoldBathtub",
+   "itemType": "inventory_unlock_upgrade",
+   "itemCount": 1,
+   "shopName": "NoShop",
+   "cost": 36,
+   "currency": "candles",
+   "maxPerCycle": 2,
+   "resetEvent": "gen_shop_daily_reset",
+   "unlockRequires": [
+    {
+     "name": "CharSkyKid_Prop_GoldBathtub",
+     "url": null
+    }
+   ],
+   "image": {
+    "name": "UiMiscDiamond",
+    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMiscDiamond.png"
+   },
+   "imageCandidates": [
+    "CharSkyKid_Prop_GoldBathtub",
     "UiMiscDiamond"
    ],
    "eventName": null
