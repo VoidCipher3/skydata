@@ -5,7 +5,7 @@
     generic.json         generic_shop_defs
     event_schedule.json  get_event_schedule
     consumable_defs.json get_consumable_defs
-    manifest.json        Skyinfo 圖庫索引（另外抓，見 --manifest-url）
+    manifest.json        圖片站索引（Sky_UI CI 產生，workflow 另外 curl）
 
 輸出（data/）：
     iap.json      禮包
@@ -51,7 +51,18 @@ from shop_common import (  # noqa: E402
 # 得在 SCRIPT 開頭 sleep 一個隨機秒數。
 FETCHED_AT_JITTER = 10
 
-DEFAULT_IMAGE_BASE = "https://skyinfoweb.pages.dev/image/"
+# 圖片網址前綴的決定順序：--image-base > manifest.json 的 base 欄位 > 這個預設值。
+# 2026-12 起圖片從 skyinfoweb 搬到獨立的圖片站（Sky_UI CI 部署），manifest 會自帶 base。
+DEFAULT_IMAGE_BASE = "https://skyinfo-image.pages.dev/image/"
+
+
+def _resolve_image_base(cli_base: str | None, manifest_path: str) -> str:
+    base = cli_base
+    if not base and os.path.exists(manifest_path):
+        base = (load_json(manifest_path).get("base") or "").strip()
+    base = base or DEFAULT_IMAGE_BASE
+    # build_manifest.py 寫進去的 base 沒有結尾斜線，這裡統一補上
+    return base if base.endswith("/") else base + "/"
 
 
 def _price_table(path: str) -> dict:
@@ -132,7 +143,8 @@ def main() -> None:
     p.add_argument("--raw", default="raw")
     p.add_argument("--outdir", default="data")
     p.add_argument("--tiers", default="config/tier_price.json")
-    p.add_argument("--image-base", default=DEFAULT_IMAGE_BASE)
+    p.add_argument("--image-base", default=None,
+                   help="圖片網址前綴；不給就用 manifest.json 的 base，再沒有才用預設值")
     args = p.parse_args()
 
     def raw(name):
@@ -153,7 +165,9 @@ def main() -> None:
         print("提醒：找不到 consumable_defs.json，generic 的 consumable 那批會沒有圖")
     icon_map = consumable_icon_map(cdefs)
 
-    mf = Manifest.load(raw("manifest.json"), base=args.image_base)
+    image_base = _resolve_image_base(args.image_base, raw("manifest.json"))
+    print(f"圖片網址前綴：{image_base}")
+    mf = Manifest.load(raw("manifest.json"), base=image_base)
     if not mf:
         print("提醒：找不到 manifest.json，所有圖片都會是 null（前端退回顯示原文）")
     else:

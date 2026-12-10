@@ -46,7 +46,7 @@ jobs:
           timeout_minutes: 3
           max_attempts: 3
           retry_wait_seconds: 15
-          command: "curl -fsS --max-time 60 -o raw/manifest.json https://skyinfoweb.pages.dev/image/manifest.json"
+          command: "curl -fsS --max-time 60 -o raw/manifest.json https://skyinfo-image.pages.dev/image/manifest.json"
       
       # 任務文字改讀 repo 裡的 i18n/quests.{tw,cn,en}.json，不再需要 QUEST_TW / QUEST_EN_1 / QUEST_EN_2 / QUEST_CN 四個 secret。
       - name: Build quest data
