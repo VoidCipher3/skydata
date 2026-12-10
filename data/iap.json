@@ -1,8 +1,8 @@
 {
  "meta": {
-  "fetchedAt": 1796889647,
-  "builtAt": 1796889661,
-  "validUntil": 1796891452,
+  "fetchedAt": 1796893161,
+  "builtAt": 1796893163,
+  "validUntil": 1796894954,
   "baseTime": 1587366000
  },
  "items": [
@@ -200,12 +200,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_SunflowerHeadband",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_SunflowerHeadband.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_SunflowerHeadband.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_SunflowerHeadband",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_SunflowerHeadband.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_SunflowerHeadband.png"
    },
    "eventName": "global_webshop_start",
    "platforms": "xsolla",
@@ -223,12 +223,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_Sprout",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_Sprout.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_Sprout.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_Sprout",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_Sprout.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_Sprout.png"
    },
    "eventName": "global_webshop_start",
    "platforms": "xsolla",
@@ -246,12 +246,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Neck_SunflowerTie",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_SunflowerTie.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_SunflowerTie.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Neck_SunflowerTie",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_SunflowerTie.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_SunflowerTie.png"
    },
    "eventName": "global_webshop_start",
    "platforms": "xsolla",
@@ -269,12 +269,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_SunflowerSkirt",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_SunflowerSkirt.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_SunflowerSkirt.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_SunflowerSkirt",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_SunflowerSkirt.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_SunflowerSkirt.png"
    },
    "eventName": "global_webshop_start",
    "platforms": "xsolla",
@@ -296,16 +296,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_FlowerPS",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_FlowerPS.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_FlowerPS.png"
     },
     {
      "name": "CharSkyKid_Wing_Flow",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Flow.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Flow.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_FlowerPS",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_FlowerPS.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_FlowerPS.png"
    },
    "eventName": "global_flowflowerpack_launch",
    "platforms": "*",
@@ -327,20 +327,20 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_Traveler_02",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_Traveler_02.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Traveler_02.png"
     },
     {
      "name": "CharSkyKid_Wing_Traveler_02",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Traveler_02.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Traveler_02.png"
     },
     {
      "name": "CharSkyKid_Mask_Traveler_02",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_Traveler_02.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_Traveler_02.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_Traveler_02",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_Traveler_02.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Traveler_02.png"
    },
    "eventName": "global_transcendent_traveler",
    "platforms": "*,-xsolla",
@@ -362,20 +362,20 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_Traveler_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_Traveler_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Traveler_01.png"
     },
     {
      "name": "CharSkyKid_Wing_Traveler_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Traveler_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Traveler_01.png"
     },
     {
      "name": "CharSkyKid_Mask_Traveler_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_Traveler_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_Traveler_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_Traveler_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_Traveler_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Traveler_01.png"
    },
    "eventName": "global_pc_launch",
    "platforms": "*",
@@ -397,12 +397,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_AP11GreenCoat_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP11GreenCoat_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP11GreenCoat_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_AP11GreenCoat_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP11GreenCoat_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP11GreenCoat_01.png"
    },
    "eventName": "global_rose_shop",
    "platforms": "*",
@@ -424,12 +424,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_AP11Scarf_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP11Scarf_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP11Scarf_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_AP11Scarf_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP11Scarf_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP11Scarf_01.png"
    },
    "eventName": "global_rose_shop",
    "platforms": "*",
@@ -451,12 +451,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_AP11Fox_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP11Fox_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP11Fox_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_AP11Fox_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP11Fox_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP11Fox_01.png"
    },
    "eventName": "global_rose_shop",
    "platforms": "*",
@@ -478,12 +478,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_AP16ButterflyYellow",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP16ButterflyYellow.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP16ButterflyYellow.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_AP16ButterflyYellow",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP16ButterflyYellow.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP16ButterflyYellow.png"
    },
    "eventName": "global_aurora_encore",
    "platforms": "*",
@@ -505,12 +505,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_AP16Microphone",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP16Microphone.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP16Microphone.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_AP16Microphone",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP16Microphone.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP16Microphone.png"
    },
    "eventName": "global_aurora_encore",
    "platforms": "*",
@@ -532,12 +532,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_AP16OrangeLove",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP16OrangeLove.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP16OrangeLove.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_AP16OrangeLove",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP16OrangeLove.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP16OrangeLove.png"
    },
    "eventName": "global_aurora_encore",
    "platforms": "*",
@@ -559,12 +559,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_AP16OrangeLove",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_AP16OrangeLove.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_AP16OrangeLove.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_AP16OrangeLove",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_AP16OrangeLove.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_AP16OrangeLove.png"
    },
    "eventName": "global_aurora_encore",
    "platforms": "*",
@@ -586,12 +586,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Feet_AuroraSneakers",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_AuroraSneakers.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_AuroraSneakers.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Feet_AuroraSneakers",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_AuroraSneakers.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_AuroraSneakers.png"
    },
    "eventName": "global_aurora_encore",
    "platforms": "*",
@@ -613,12 +613,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_AP16MoonStar",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_AP16MoonStar.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_AP16MoonStar.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_AP16MoonStar",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_AP16MoonStar.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_AP16MoonStar.png"
    },
    "eventName": "global_aurora_encore",
    "platforms": "*",
@@ -640,12 +640,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_AP16SlateRunaway",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_AP16SlateRunaway.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_AP16SlateRunaway.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_AP16SlateRunaway",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_AP16SlateRunaway.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_AP16SlateRunaway.png"
    },
    "eventName": "global_aurora_encore",
    "platforms": "*",
@@ -667,12 +667,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_AP16RunawayBob",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_AP16RunawayBob.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_AP16RunawayBob.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_AP16RunawayBob",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_AP16RunawayBob.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_AP16RunawayBob.png"
    },
    "eventName": "global_aurora_encore",
    "platforms": "*",
@@ -694,16 +694,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Mask_AP21Crescent",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_AP21Crescent.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_AP21Crescent.png"
     },
     {
      "name": "CharSkyKid_Horn_AP21Deer",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_AP21Deer.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_AP21Deer.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Mask_AP21Crescent",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_AP21Crescent.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_AP21Crescent.png"
    },
    "eventName": "global_deer_shop",
    "platforms": "*",
@@ -725,12 +725,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_AP21Deer",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP21Deer.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP21Deer.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_AP21Deer",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP21Deer.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP21Deer.png"
    },
    "eventName": "global_deer_shop",
    "platforms": "*",
@@ -752,12 +752,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_AP24Bell",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP24Bell.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP24Bell.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_AP24Bell",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP24Bell.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP24Bell.png"
    },
    "eventName": "season_24_tail",
    "platforms": "*",
@@ -779,16 +779,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_AP24ClassicEars",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_AP24ClassicEars.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_AP24ClassicEars.png"
     },
     {
      "name": "CharSkyKid_Tail_AP24Classic",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Tail_AP24Classic.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Tail_AP24Classic.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_AP24ClassicEars",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_AP24ClassicEars.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_AP24ClassicEars.png"
    },
    "eventName": "season_24",
    "platforms": "*",
@@ -810,16 +810,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Neck_AP24TriangleScarf",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_AP24TriangleScarf.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP24TriangleScarf.png"
     },
     {
      "name": "CharSkyKid_Body_AP24Triangle",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_AP24Triangle.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_AP24Triangle.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Neck_AP24TriangleScarf",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_AP24TriangleScarf.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP24TriangleScarf.png"
    },
    "eventName": "season_24",
    "platforms": "*",
@@ -841,12 +841,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_AP24TriangleHat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_AP24TriangleHat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_AP24TriangleHat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_AP24TriangleHat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_AP24TriangleHat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_AP24TriangleHat.png"
    },
    "eventName": "season_24",
    "platforms": "*",
@@ -868,12 +868,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Neck_AP24Arms",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_AP24Arms.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP24Arms.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Neck_AP24Arms",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_AP24Arms.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP24Arms.png"
    },
    "eventName": "season_24",
    "platforms": "*",
@@ -895,12 +895,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_AP27MemoryFlowers",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_AP27MemoryFlowers.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_AP27MemoryFlowers.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_AP27MemoryFlowers",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_AP27MemoryFlowers.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_AP27MemoryFlowers.png"
    },
    "eventName": "season_27",
    "platforms": "*",
@@ -922,12 +922,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_AP27Darkness",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP27Darkness.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP27Darkness.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_AP27Darkness",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP27Darkness.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP27Darkness.png"
    },
    "eventName": "season_27",
    "platforms": "*",
@@ -949,12 +949,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_AP27ManateeChibi",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_AP27ManateeChibi.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_AP27ManateeChibi.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_AP27ManateeChibi",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_AP27ManateeChibi.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_AP27ManateeChibi.png"
    },
    "eventName": "season_27",
    "platforms": "*",
@@ -976,12 +976,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_AP27ManateePlush",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP27ManateePlush.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP27ManateePlush.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_AP27ManateePlush",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP27ManateePlush.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP27ManateePlush.png"
    },
    "eventName": "season_27_ch1_shop",
    "platforms": "*",
@@ -1003,16 +1003,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Tail_AP27ManateeTail",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Tail_AP27ManateeTail.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Tail_AP27ManateeTail.png"
     },
     {
      "name": "CharSkyKid_Horn_AP27ManateeFins",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_AP27ManateeFins.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_AP27ManateeFins.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Tail_AP27ManateeTail",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Tail_AP27ManateeTail.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Tail_AP27ManateeTail.png"
    },
    "eventName": "season_27_ch1_shop",
    "platforms": "*",
@@ -1034,16 +1034,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Tail_AP27KrillTail",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Tail_AP27KrillTail.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Tail_AP27KrillTail.png"
     },
     {
      "name": "CharSkyKid_Horn_AP27KrillHorns",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_AP27KrillHorns.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_AP27KrillHorns.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Tail_AP27KrillTail",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Tail_AP27KrillTail.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Tail_AP27KrillTail.png"
    },
    "eventName": "season_27_ch2_shop",
    "platforms": "*",
@@ -1065,12 +1065,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_AP27Projector",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP27Projector.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP27Projector.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_AP27Projector",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP27Projector.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP27Projector.png"
    },
    "eventName": "season_27_end_shop",
    "platforms": "*,-nx",
@@ -1092,12 +1092,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Mask_AP31Starry",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_AP31Starry.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_AP31Starry.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Mask_AP31Starry",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_AP31Starry.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_AP31Starry.png"
    },
    "eventName": "season_31_start_shop",
    "platforms": "*",
@@ -1119,12 +1119,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_AP31StarryEarring",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_AP31StarryEarring.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_AP31StarryEarring.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_AP31StarryEarring",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_AP31StarryEarring.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_AP31StarryEarring.png"
    },
    "eventName": "season_31_start_shop",
    "platforms": "*",
@@ -1146,12 +1146,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_AP31Wheat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP31Wheat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP31Wheat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_AP31Wheat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP31Wheat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP31Wheat.png"
    },
    "eventName": "season_31_start_shop",
    "platforms": "*",
@@ -1173,16 +1173,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Neck_AP31Starry",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_AP31Starry.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP31Starry.png"
     },
     {
      "name": "CharSkyKid_Wing_AP31Starry",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AP31Starry.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP31Starry.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Neck_AP31Starry",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_AP31Starry.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP31Starry.png"
    },
    "eventName": "season_31_start_shop",
    "platforms": "*",
@@ -1204,12 +1204,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_AP31StarryUmbrella",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP31StarryUmbrella.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP31StarryUmbrella.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_AP31StarryUmbrella",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP31StarryUmbrella.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP31StarryUmbrella.png"
    },
    "eventName": "season_31_end_shop",
    "platforms": "*",
@@ -1231,12 +1231,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_AP32PearlBoat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP32PearlBoat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP32PearlBoat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_AP32PearlBoat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP32PearlBoat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP32PearlBoat.png"
    },
    "eventName": "global_pearl",
    "platforms": "*",
@@ -1258,16 +1258,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_PastryShort",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_PastryShort.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_PastryShort.png"
     },
     {
      "name": "CharSkyKid_Horn_PastryEars",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_PastryEars.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_PastryEars.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_PastryShort",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_PastryShort.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_PastryShort.png"
    },
    "eventName": "old_retired_event",
    "platforms": "*",
@@ -1289,12 +1289,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_PastryPlush",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_PastryPlush.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_PastryPlush.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_PastryPlush",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_PastryPlush.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_PastryPlush.png"
    },
    "eventName": "old_retired_event",
    "platforms": "*",
@@ -1316,12 +1316,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_PastryMini",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_PastryMini.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_PastryMini.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_PastryMini",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_PastryMini.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_PastryMini.png"
    },
    "eventName": "old_retired_event",
    "platforms": "*",
@@ -1343,16 +1343,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Neck_PastryBow",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_PastryBow.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_PastryBow.png"
     },
     {
      "name": "CharSkyKid_Wing_PastryCloud",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_PastryCloud.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_PastryCloud.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Neck_PastryBow",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_PastryBow.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_PastryBow.png"
    },
    "eventName": "old_retired_event",
    "platforms": "*",
@@ -1374,16 +1374,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_RibbonDressCape",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_RibbonDressCape.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_RibbonDressCape.png"
     },
     {
      "name": "CharSkyKid_Body_RibbonTieredDress",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_RibbonTieredDress.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_RibbonTieredDress.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_RibbonDressCape",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_RibbonDressCape.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_RibbonDressCape.png"
    },
    "eventName": "global_twinribbon",
    "platforms": "*",
@@ -1405,16 +1405,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_RibbonBow",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_RibbonBow.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_RibbonBow.png"
     },
     {
      "name": "CharSkyKid_Body_RibbonSkirt",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_RibbonSkirt.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_RibbonSkirt.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_RibbonBow",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_RibbonBow.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_RibbonBow.png"
    },
    "eventName": "global_twinribbon",
    "platforms": "*",
@@ -1436,12 +1436,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_KizunaAiTVPillow",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_KizunaAiTVPillow.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_KizunaAiTVPillow.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_KizunaAiTVPillow",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_KizunaAiTVPillow.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_KizunaAiTVPillow.png"
    },
    "eventName": "global_twinribbon",
    "platforms": "*",
@@ -1463,20 +1463,20 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_KizunaAi",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_KizunaAi.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_KizunaAi.png"
     },
     {
      "name": "CharSkyKid_Wing_KizunaAi_Pink",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_KizunaAi_Pink.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_KizunaAi_Pink.png"
     },
     {
      "name": "CharSkyKid_Hair_KizunaAi_Pink",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_KizunaAi_Pink.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_KizunaAi_Pink.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_KizunaAi",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_KizunaAi.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_KizunaAi.png"
    },
    "eventName": "global_twinribbon",
    "platforms": "*",
@@ -1498,12 +1498,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_MischiefBatWing",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_MischiefBatWing.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_MischiefBatWing.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_MischiefBatWing",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_MischiefBatWing.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_MischiefBatWing.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1525,12 +1525,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_MischiefMagicHat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_MischiefMagicHat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_MischiefMagicHat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_MischiefMagicHat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_MischiefMagicHat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_MischiefMagicHat.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1552,12 +1552,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Neck_MischiefCat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_MischiefCat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_MischiefCat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Neck_MischiefCat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_MischiefCat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_MischiefCat.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1579,16 +1579,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Tail_MischiefCat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Tail_MischiefCat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Tail_MischiefCat.png"
     },
     {
      "name": "CharSkyKid_Hat_MischiefCatEars",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_MischiefCatEars.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_MischiefCatEars.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Tail_MischiefCat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Tail_MischiefCat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Tail_MischiefCat.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1610,12 +1610,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_MischiefFeatherHat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_MischiefFeatherHat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_MischiefFeatherHat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_MischiefFeatherHat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_MischiefFeatherHat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_MischiefFeatherHat.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1637,12 +1637,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_MischiefBroom",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_MischiefBroom.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MischiefBroom.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_MischiefBroom",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_MischiefBroom.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MischiefBroom.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1664,12 +1664,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_Raven",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Raven.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Raven.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_Raven",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Raven.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Raven.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1691,12 +1691,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_Withered_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Withered_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Withered_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_Withered_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Withered_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Withered_01.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1718,16 +1718,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Feet_Witch",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_Witch.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_Witch.png"
     },
     {
      "name": "CharSkyKid_Body_Witch",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_Witch.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_Witch.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Feet_Witch",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_Witch.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_Witch.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1749,12 +1749,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_Spider_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_Spider_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Spider_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_Spider_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_Spider_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Spider_01.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1776,12 +1776,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_MischiefPumpkin",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_MischiefPumpkin.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MischiefPumpkin.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_MischiefPumpkin",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_MischiefPumpkin.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MischiefPumpkin.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1803,16 +1803,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Mask_MischiefCat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_MischiefCat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_MischiefCat.png"
     },
     {
      "name": "CharSkyKid_Wing_MischiefCat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_MischiefCat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_MischiefCat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Mask_MischiefCat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_MischiefCat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_MischiefCat.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1834,12 +1834,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_MischiefCat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_MischiefCat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MischiefCat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_MischiefCat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_MischiefCat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MischiefCat.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1861,12 +1861,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Mask_Crabula",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_Crabula.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_Crabula.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Mask_Crabula",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_Crabula.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_Crabula.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1888,12 +1888,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_Crabula",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Crabula.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Crabula.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_Crabula",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Crabula.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Crabula.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1915,12 +1915,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_Cobweb",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Cobweb.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Cobweb.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_Cobweb",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Cobweb.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Cobweb.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1942,12 +1942,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_WitchHat_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_WitchHat_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_WitchHat_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_WitchHat_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_WitchHat_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_WitchHat_01.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -1969,12 +1969,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_SpiderWeb_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_SpiderWeb_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_SpiderWeb_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_SpiderWeb_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_SpiderWeb_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_SpiderWeb_01.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -2001,12 +2001,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_AP04Pumpkin_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_AP04Pumpkin_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_AP04Pumpkin_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_AP04Pumpkin_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_AP04Pumpkin_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_AP04Pumpkin_01.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -2033,12 +2033,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_Bat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Bat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Bat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_Bat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Bat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Bat.png"
    },
    "eventName": "global_halloween",
    "platforms": "*",
@@ -2060,12 +2060,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_BandUniform",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_BandUniform.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_BandUniform.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_BandUniform",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_BandUniform.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_BandUniform.png"
    },
    "eventName": "global_music",
    "platforms": "*",
@@ -2087,12 +2087,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_PianoUpright",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_PianoUpright.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_PianoUpright.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_PianoUpright",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_PianoUpright.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_PianoUpright.png"
    },
    "eventName": null,
    "platforms": "*,-xsolla",
@@ -2114,12 +2114,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_Violin",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Violin.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Violin.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_Violin",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Violin.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Violin.png"
    },
    "eventName": null,
    "platforms": "*,-xsolla",
@@ -2141,12 +2141,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_Harp_02",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Harp_02.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Harp_02.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_Harp_02",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Harp_02.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Harp_02.png"
    },
    "eventName": null,
    "platforms": "*,-xsolla",
@@ -2168,12 +2168,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_AP04Guitar_02",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP04Guitar_02.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP04Guitar_02.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_AP04Guitar_02",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP04Guitar_02.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP04Guitar_02.png"
    },
    "eventName": null,
    "platforms": "*,-xsolla",
@@ -2195,12 +2195,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_AP07HandPan_02",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP07HandPan_02.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP07HandPan_02.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_AP07HandPan_02",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP07HandPan_02.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP07HandPan_02.png"
    },
    "eventName": null,
    "platforms": "*,-xsolla",
@@ -2222,16 +2222,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_YetiEarMuffs",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_YetiEarMuffs.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_YetiEarMuffs.png"
     },
     {
      "name": "CharSkyKid_Wing_FeastFurShawl",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_FeastFurShawl.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_FeastFurShawl.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_YetiEarMuffs",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_YetiEarMuffs.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_YetiEarMuffs.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2253,12 +2253,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_FeastSnowflake",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_FeastSnowflake.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_FeastSnowflake.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_FeastSnowflake",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_FeastSnowflake.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_FeastSnowflake.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2280,12 +2280,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_FeastScarf",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_FeastScarf.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_FeastScarf.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_FeastScarf",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_FeastScarf.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_FeastScarf.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2307,16 +2307,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Feet_FeastLegWarmers",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_FeastLegWarmers.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_FeastLegWarmers.png"
     },
     {
      "name": "CharSkyKid_Hat_FeastFurHat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_FeastFurHat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_FeastFurHat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Feet_FeastLegWarmers",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_FeastLegWarmers.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_FeastLegWarmers.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2338,12 +2338,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_FeastSnowman",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_FeastSnowman.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_FeastSnowman.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_FeastSnowman",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_FeastSnowman.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_FeastSnowman.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2365,12 +2365,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_CrabbitPortal",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_CrabbitPortal.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_CrabbitPortal.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_CrabbitPortal",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_CrabbitPortal.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_CrabbitPortal.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2392,16 +2392,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_BlueBow",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_BlueBow.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_BlueBow.png"
     },
     {
      "name": "CharSkyKid_Body_YellowPinafore",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_YellowPinafore.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_YellowPinafore.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_BlueBow",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_BlueBow.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_BlueBow.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2423,12 +2423,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Feet_YetiBoots",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_YetiBoots.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_YetiBoots.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Feet_YetiBoots",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_YetiBoots.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_YetiBoots.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2450,12 +2450,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_WinterPuffer",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_WinterPuffer.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_WinterPuffer.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_WinterPuffer",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_WinterPuffer.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_WinterPuffer.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2477,12 +2477,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_SkyBallGoals",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_SkyBallGoals.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SkyBallGoals.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_SkyBallGoals",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_SkyBallGoals.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SkyBallGoals.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2504,12 +2504,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_YetiFur",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_YetiFur.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_YetiFur.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_YetiFur",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_YetiFur.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_YetiFur.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2531,12 +2531,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_SnowGlobe",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_SnowGlobe.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SnowGlobe.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_SnowGlobe",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_SnowGlobe.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SnowGlobe.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2558,12 +2558,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_WinterElder_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_WinterElder_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_WinterElder_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_WinterElder_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_WinterElder_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_WinterElder_01.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2585,12 +2585,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_Snowflake_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Snowflake_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Snowflake_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_Snowflake_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Snowflake_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Snowflake_01.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2612,12 +2612,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_Elk",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Elk.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Elk.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_Elk",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Elk.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Elk.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2639,12 +2639,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_Snowflake",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Snowflake.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Snowflake.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_Snowflake",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Snowflake.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Snowflake.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2671,12 +2671,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_Xmas",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_Xmas.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Xmas.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_Xmas",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_Xmas.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Xmas.png"
    },
    "eventName": "global_feast",
    "platforms": "*",
@@ -2698,12 +2698,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_PersonalityNurseCap",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_PersonalityNurseCap.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_PersonalityNurseCap.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_PersonalityNurseCap",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_PersonalityNurseCap.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_PersonalityNurseCap.png"
    },
    "eventName": "global_personality_storefronts",
    "platforms": "*",
@@ -2725,12 +2725,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Face_PersonalityPurpleGlasses",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Face_PersonalityPurpleGlasses.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Face_PersonalityPurpleGlasses.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Face_PersonalityPurpleGlasses",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Face_PersonalityPurpleGlasses.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Face_PersonalityPurpleGlasses.png"
    },
    "eventName": "global_personality_storefronts",
    "platforms": "*",
@@ -2752,12 +2752,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_PersonalityPuppyEars",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_PersonalityPuppyEars.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_PersonalityPuppyEars.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_PersonalityPuppyEars",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_PersonalityPuppyEars.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_PersonalityPuppyEars.png"
    },
    "eventName": "global_personality_storefronts",
    "platforms": "*",
@@ -2779,12 +2779,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_PersonalityPaintbrush",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_PersonalityPaintbrush.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_PersonalityPaintbrush.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_PersonalityPaintbrush",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_PersonalityPaintbrush.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_PersonalityPaintbrush.png"
    },
    "eventName": "global_personality_storefronts",
    "platforms": "*",
@@ -2811,12 +2811,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_FortunePony",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortunePony.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_FortunePony.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_FortunePony",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortunePony.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_FortunePony.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -2838,12 +2838,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_FortunePanelDress",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_FortunePanelDress.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FortunePanelDress.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_FortunePanelDress",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_FortunePanelDress.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FortunePanelDress.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -2865,12 +2865,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_FortunePonytail",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_FortunePonytail.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_FortunePonytail.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_FortunePonytail",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_FortunePonytail.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_FortunePonytail.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -2892,12 +2892,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_FortuneGlasses",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_FortuneGlasses.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_FortuneGlasses.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_FortuneGlasses",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_FortuneGlasses.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_FortuneGlasses.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -2919,16 +2919,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_FortuneSnake",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_FortuneSnake.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_FortuneSnake.png"
     },
     {
      "name": "CharSkyKid_Wing_FortuneSnake",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_FortuneSnake.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_FortuneSnake.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_FortuneSnake",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_FortuneSnake.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_FortuneSnake.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -2950,12 +2950,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_FortuneFan",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortuneFan.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_FortuneFan.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_FortuneFan",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortuneFan.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_FortuneFan.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -2977,12 +2977,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_FortuneDragonRobe",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_FortuneDragonRobe.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FortuneDragonRobe.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_FortuneDragonRobe",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_FortuneDragonRobe.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FortuneDragonRobe.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -3004,12 +3004,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_FortuneDragon",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_FortuneDragon.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_FortuneDragon.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_FortuneDragon",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_FortuneDragon.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_FortuneDragon.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -3031,12 +3031,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_DragonEarring",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_DragonEarring.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_DragonEarring.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_DragonEarring",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_DragonEarring.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_DragonEarring.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -3058,12 +3058,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_Orange",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Orange.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Orange.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_Orange",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Orange.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Orange.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -3085,20 +3085,20 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Mask_RedFace",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_RedFace.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_RedFace.png"
     },
     {
      "name": "CharSkyKid_Wing_Fortune",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Fortune.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Fortune.png"
     },
     {
      "name": "CharSkyKid_Hair_DoubleBun",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_DoubleBun.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_DoubleBun.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Mask_RedFace",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_RedFace.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_RedFace.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -3120,12 +3120,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_WoolHat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_WoolHat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_WoolHat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_WoolHat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_WoolHat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_WoolHat.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -3147,12 +3147,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_Fish_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Fish_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Fish_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_Fish_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Fish_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Fish_01.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -3174,16 +3174,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_Fish_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_Fish_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Fish_01.png"
     },
     {
      "name": "CharSkyKid_Wing_Fish_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Fish_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Fish_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_Fish_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_Fish_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Fish_01.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -3205,12 +3205,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_FortuneUmbrella",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortuneUmbrella.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_FortuneUmbrella.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_FortuneUmbrella",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_FortuneUmbrella.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_FortuneUmbrella.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -3232,12 +3232,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_FortuneMuralist",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_FortuneMuralist.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FortuneMuralist.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_FortuneMuralist",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_FortuneMuralist.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FortuneMuralist.png"
    },
    "eventName": "global_daysoffortune",
    "platforms": "*",
@@ -3259,12 +3259,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_MeteorPigtails",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_MeteorPigtails.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_MeteorPigtails.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_MeteorPigtails",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_MeteorPigtails.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_MeteorPigtails.png"
    },
    "eventName": "global_daysoflove",
    "platforms": "*",
@@ -3286,12 +3286,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_CrystalHearts",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_CrystalHearts.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_CrystalHearts.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_CrystalHearts",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_CrystalHearts.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_CrystalHearts.png"
    },
    "eventName": "global_daysoflove",
    "platforms": "*",
@@ -3313,12 +3313,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_Meteor",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Meteor.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Meteor.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_Meteor",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Meteor.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Meteor.png"
    },
    "eventName": "global_daysoflove",
    "platforms": "*",
@@ -3345,12 +3345,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_Seesaw",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Seesaw.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Seesaw.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_Seesaw",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Seesaw.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Seesaw.png"
    },
    "eventName": "global_daysoflove",
    "platforms": "*",
@@ -3377,12 +3377,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_Swing",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Swing.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Swing.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_Swing",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Swing.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Swing.png"
    },
    "eventName": "global_daysoflove",
    "platforms": "*",
@@ -3409,12 +3409,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_LoveBoat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_LoveBoat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_LoveBoat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_LoveBoat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_LoveBoat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_LoveBoat.png"
    },
    "eventName": "global_daysoflove",
    "platforms": "*",
@@ -3436,12 +3436,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_HeartFirework",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_HeartFirework.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_HeartFirework.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_HeartFirework",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_HeartFirework.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_HeartFirework.png"
    },
    "eventName": "global_daysoflove",
    "platforms": "*",
@@ -3463,12 +3463,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Neck_Bow",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_Bow.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_Bow.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Neck_Bow",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_Bow.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_Bow.png"
    },
    "eventName": "global_daysoflove",
    "platforms": "*",
@@ -3490,12 +3490,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_TreasureCoin",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_TreasureCoin.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TreasureCoin.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_TreasureCoin",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_TreasureCoin.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TreasureCoin.png"
    },
    "eventName": "global_treasure",
    "platforms": "*",
@@ -3517,12 +3517,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_TreasurePirate",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_TreasurePirate.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_TreasurePirate.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_TreasurePirate",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_TreasurePirate.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_TreasurePirate.png"
    },
    "eventName": "global_treasure",
    "platforms": "*",
@@ -3544,12 +3544,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Neck_CrabBandana",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_CrabBandana.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_CrabBandana.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Neck_CrabBandana",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_CrabBandana.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_CrabBandana.png"
    },
    "eventName": "global_treasure",
    "platforms": "*",
@@ -3580,16 +3580,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_TreasurePants",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_TreasurePants.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_TreasurePants.png"
     },
     {
      "name": "CharSkyKid_Mask_TreasureEyePatch",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_TreasureEyePatch.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_TreasureEyePatch.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_TreasurePants",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_TreasurePants.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_TreasurePants.png"
    },
    "eventName": "global_treasure",
    "platforms": "*",
@@ -3611,12 +3611,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_BloomSunflowerDress",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_BloomSunflowerDress.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_BloomSunflowerDress.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_BloomSunflowerDress",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_BloomSunflowerDress.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_BloomSunflowerDress.png"
    },
    "eventName": "global_bloom",
    "platforms": "*",
@@ -3638,12 +3638,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_BloomSunflowerUmbrella",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_BloomSunflowerUmbrella.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_BloomSunflowerUmbrella.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_BloomSunflowerUmbrella",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_BloomSunflowerUmbrella.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_BloomSunflowerUmbrella.png"
    },
    "eventName": "global_bloom",
    "platforms": "*",
@@ -3665,12 +3665,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_BloomSunflowerEarring",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_BloomSunflowerEarring.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_BloomSunflowerEarring.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_BloomSunflowerEarring",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_BloomSunflowerEarring.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_BloomSunflowerEarring.png"
    },
    "eventName": "global_bloom",
    "platforms": "*",
@@ -3692,12 +3692,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_RosePattern",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_RosePattern.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_RosePattern.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_RosePattern",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_RosePattern.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_RosePattern.png"
    },
    "eventName": "global_bloom",
    "platforms": "*",
@@ -3719,12 +3719,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_LilyUmbrella",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_LilyUmbrella.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_LilyUmbrella.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_LilyUmbrella",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_LilyUmbrella.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_LilyUmbrella.png"
    },
    "eventName": "global_bloom",
    "platforms": "*",
@@ -3751,12 +3751,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_TeaTable",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_TeaTable.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_TeaTable.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_TeaTable",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_TeaTable.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_TeaTable.png"
    },
    "eventName": "global_bloom",
    "platforms": "*",
@@ -3783,12 +3783,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_WisteriaTeaTable",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_WisteriaTeaTable.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_WisteriaTeaTable.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_WisteriaTeaTable",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_WisteriaTeaTable.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_WisteriaTeaTable.png"
    },
    "eventName": "global_bloom",
    "platforms": "*",
@@ -3815,12 +3815,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_PicnicBlanket",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_PicnicBlanket.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_PicnicBlanket.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_PicnicBlanket",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_PicnicBlanket.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_PicnicBlanket.png"
    },
    "eventName": "global_bloom",
    "platforms": "*",
@@ -3842,12 +3842,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_Gardener",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_Gardener.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_Gardener.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_Gardener",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_Gardener.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_Gardener.png"
    },
    "eventName": "global_bloom",
    "platforms": "*",
@@ -3874,12 +3874,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_NatureWaterVeil",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_NatureWaterVeil.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_NatureWaterVeil.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_NatureWaterVeil",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_NatureWaterVeil.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_NatureWaterVeil.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -3901,16 +3901,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_NatureFins",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_NatureFins.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_NatureFins.png"
     },
     {
      "name": "CharSkyKid_Body_NatureFlowyDress",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_NatureFlowyDress.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_NatureFlowyDress.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_NatureFins",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_NatureFins.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_NatureFins.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -3937,12 +3937,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Mask_OceanWaves",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_OceanWaves.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_OceanWaves.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Mask_OceanWaves",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_OceanWaves.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_OceanWaves.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -3969,16 +3969,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Feet_SeaFoam",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_SeaFoam.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_SeaFoam.png"
     },
     {
      "name": "CharSkyKid_Wing_SeaFoam",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_SeaFoam.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_SeaFoam.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Feet_SeaFoam",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_SeaFoam.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_SeaFoam.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -4005,12 +4005,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_WaterWave",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_WaterWave.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_WaterWave.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_WaterWave",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_WaterWave.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_WaterWave.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -4032,12 +4032,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_NatureWater",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_NatureWater.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_NatureWater.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_NatureWater",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_NatureWater.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_NatureWater.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -4064,12 +4064,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Mask_BlueSunglasses",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_BlueSunglasses.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_BlueSunglasses.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Mask_BlueSunglasses",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_BlueSunglasses.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_BlueSunglasses.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -4091,12 +4091,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_MusicShell",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_MusicShell.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MusicShell.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_MusicShell",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_MusicShell.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MusicShell.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -4123,12 +4123,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Neck_SeaTurtle_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_SeaTurtle_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_SeaTurtle_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Neck_SeaTurtle_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_SeaTurtle_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_SeaTurtle_01.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -4150,12 +4150,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_SeaTurtle_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_SeaTurtle_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_SeaTurtle_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_SeaTurtle_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_SeaTurtle_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_SeaTurtle_01.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -4177,12 +4177,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Neck_Ocean_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_Ocean_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_Ocean_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Neck_Ocean_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_Ocean_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_Ocean_01.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -4204,12 +4204,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_Ocean_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Ocean_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Ocean_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_Ocean_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Ocean_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Ocean_01.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -4231,12 +4231,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_ClassicOne_EarthDay",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_ClassicOne_EarthDay.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_ClassicOne_EarthDay.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_ClassicOne_EarthDay",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_ClassicOne_EarthDay.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_ClassicOne_EarthDay.png"
    },
    "eventName": "global_nature_2026",
    "platforms": "*",
@@ -4263,12 +4263,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_ColorBeret",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_ColorBeret.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_ColorBeret.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_ColorBeret",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_ColorBeret.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_ColorBeret.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4290,12 +4290,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_ColorTiedJumpsuit",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_ColorTiedJumpsuit.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_ColorTiedJumpsuit.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_ColorTiedJumpsuit",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_ColorTiedJumpsuit.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_ColorTiedJumpsuit.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4317,12 +4317,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Mask_ColorSleek",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_ColorSleek.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_ColorSleek.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Mask_ColorSleek",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_ColorSleek.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_ColorSleek.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4353,12 +4353,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Mask_ColorFacepaint",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_ColorFacepaint.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_ColorFacepaint.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Mask_ColorFacepaint",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_ColorFacepaint.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_ColorFacepaint.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4380,12 +4380,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_ColorShawl",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_ColorShawl.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_ColorShawl.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_ColorShawl",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_ColorShawl.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_ColorShawl.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4412,12 +4412,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Feet_RainbowDarkLoafers",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_RainbowDarkLoafers.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_RainbowDarkLoafers.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Feet_RainbowDarkLoafers",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_RainbowDarkLoafers.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_RainbowDarkLoafers.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4439,12 +4439,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_JarBubbleMachine",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_JarBubbleMachine.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_JarBubbleMachine.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_JarBubbleMachine",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_JarBubbleMachine.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_JarBubbleMachine.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4471,12 +4471,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_RainbowPoppy_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_RainbowPoppy_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_RainbowPoppy_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_RainbowPoppy_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_RainbowPoppy_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_RainbowPoppy_01.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4498,12 +4498,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_RainbowHat_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_RainbowHat_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_RainbowHat_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_RainbowHat_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_RainbowHat_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_RainbowHat_01.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4525,12 +4525,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_RainbowEarring_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_RainbowEarring_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_RainbowEarring_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_RainbowEarring_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_RainbowEarring_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_RainbowEarring_01.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4557,12 +4557,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_RainbowPoppy_02",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_RainbowPoppy_02.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_RainbowPoppy_02.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_RainbowPoppy_02",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_RainbowPoppy_02.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_RainbowPoppy_02.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4584,12 +4584,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_RainbowHeadphones_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_RainbowHeadphones_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_RainbowHeadphones_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_RainbowHeadphones_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_RainbowHeadphones_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_RainbowHeadphones_01.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4616,12 +4616,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_DarkRainbowEarring",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_DarkRainbowEarring.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_DarkRainbowEarring.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_DarkRainbowEarring",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_DarkRainbowEarring.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_DarkRainbowEarring.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4643,12 +4643,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_DarkRainbow",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_DarkRainbow.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_DarkRainbow.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_DarkRainbow",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_DarkRainbow.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_DarkRainbow.png"
    },
    "eventName": "global_rainbow",
    "platforms": "*",
@@ -4670,12 +4670,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_TGCBlackHoodie",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_TGCBlackHoodie.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TGCBlackHoodie.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_TGCBlackHoodie",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_TGCBlackHoodie.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TGCBlackHoodie.png"
    },
    "eventName": "global_skyfest",
    "platforms": "*",
@@ -4697,12 +4697,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Feet_OreoSlipper",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_OreoSlipper.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_OreoSlipper.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Feet_OreoSlipper",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_OreoSlipper.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_OreoSlipper.png"
    },
    "eventName": "global_skyfest",
    "platforms": "*",
@@ -4724,12 +4724,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_SkykidPlushie",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_SkykidPlushie.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SkykidPlushie.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_SkykidPlushie",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_SkykidPlushie.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SkykidPlushie.png"
    },
    "eventName": "global_skyfest",
    "platforms": "*",
@@ -4751,16 +4751,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Feet_AnnivButterfly",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_AnnivButterfly.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_AnnivButterfly.png"
     },
     {
      "name": "CharSkyKid_Body_AnnivYellowGown",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_AnnivYellowGown.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_AnnivYellowGown.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Feet_AnnivButterfly",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_AnnivButterfly.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_AnnivButterfly.png"
    },
    "eventName": "global_skyfest",
    "platforms": "*",
@@ -4782,12 +4782,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_AnnivTuxedo",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AnnivTuxedo.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AnnivTuxedo.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_AnnivTuxedo",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_AnnivTuxedo.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AnnivTuxedo.png"
    },
    "eventName": "global_skyfest",
    "platforms": "*",
@@ -4809,16 +4809,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_AnniversaryPopcorn",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AnniversaryPopcorn.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AnniversaryPopcorn.png"
     },
     {
      "name": "CharSkyKid_Face_Anniversary3DGlasses",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Face_Anniversary3DGlasses.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Face_Anniversary3DGlasses.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_AnniversaryPopcorn",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AnniversaryPopcorn.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AnniversaryPopcorn.png"
    },
    "eventName": "global_skyfest",
    "platforms": "*",
@@ -4840,12 +4840,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_OreoHeadband",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_OreoHeadband.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_OreoHeadband.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_OreoHeadband",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_OreoHeadband.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_OreoHeadband.png"
    },
    "eventName": "global_skyfest",
    "platforms": "*",
@@ -4867,12 +4867,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_BirthdayOreo",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_BirthdayOreo.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_BirthdayOreo.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_BirthdayOreo",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_BirthdayOreo.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_BirthdayOreo.png"
    },
    "eventName": "global_skyfest",
    "platforms": "*",
@@ -4894,12 +4894,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_TGCWireframeEvergreen",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_TGCWireframeEvergreen.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TGCWireframeEvergreen.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_TGCWireframeEvergreen",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_TGCWireframeEvergreen.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TGCWireframeEvergreen.png"
    },
    "eventName": "global_office_shop",
    "platforms": "*,-xsolla",
@@ -4921,12 +4921,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_TriumphIce",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_TriumphIce.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TriumphIce.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_TriumphIce",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_TriumphIce.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TriumphIce.png"
    },
    "eventName": "global_competition",
    "platforms": "*",
@@ -4948,16 +4948,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Feet_TriumphIceSkates",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_TriumphIceSkates.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_TriumphIceSkates.png"
     },
     {
      "name": "CharSkyKid_Body_TriumphSkateOutfit",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_TriumphSkateOutfit.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_TriumphSkateOutfit.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Feet_TriumphIceSkates",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_TriumphIceSkates.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_TriumphIceSkates.png"
    },
    "eventName": "global_competition",
    "platforms": "*",
@@ -4979,12 +4979,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_GreekRobe",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_GreekRobe.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_GreekRobe.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_GreekRobe",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_GreekRobe.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_GreekRobe.png"
    },
    "eventName": "global_competition",
    "platforms": "*",
@@ -5006,12 +5006,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_Laurel",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Laurel.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Laurel.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_Laurel",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Laurel.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Laurel.png"
    },
    "eventName": "global_competition",
    "platforms": "*",
@@ -5033,16 +5033,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Feet_SunlightDuckFlippers",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_SunlightDuckFlippers.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_SunlightDuckFlippers.png"
     },
     {
      "name": "CharSkyKid_Body_SunlightWetsuit",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_SunlightWetsuit.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_SunlightWetsuit.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Feet_SunlightDuckFlippers",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_SunlightDuckFlippers.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_SunlightDuckFlippers.png"
    },
    "eventName": "global_summer",
    "platforms": "*",
@@ -5064,12 +5064,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_CrabFloat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_CrabFloat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_CrabFloat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_CrabFloat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_CrabFloat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_CrabFloat.png"
    },
    "eventName": "global_summer",
    "platforms": "*",
@@ -5091,12 +5091,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_SunlightSunglasses",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_SunlightSunglasses.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_SunlightSunglasses.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_SunlightSunglasses",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_SunlightSunglasses.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_SunlightSunglasses.png"
    },
    "eventName": "global_summer",
    "platforms": "*",
@@ -5118,16 +5118,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_SunlightDress",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_SunlightDress.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_SunlightDress.png"
     },
     {
      "name": "CharSkyKid_Hat_SunlightJelly",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_SunlightJelly.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_SunlightJelly.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_SunlightDress",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_SunlightDress.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_SunlightDress.png"
    },
    "eventName": "global_summer",
    "platforms": "*",
@@ -5149,12 +5149,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_LinenCover",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_LinenCover.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_LinenCover.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_LinenCover",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_LinenCover.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_LinenCover.png"
    },
    "eventName": "global_summer",
    "platforms": "*",
@@ -5176,12 +5176,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_SunnyEarring",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_SunnyEarring.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_SunnyEarring.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_SunnyEarring",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_SunnyEarring.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_SunnyEarring.png"
    },
    "eventName": "global_summer",
    "platforms": "*",
@@ -5203,12 +5203,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_Surfboard",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Surfboard.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Surfboard.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_Surfboard",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Surfboard.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Surfboard.png"
    },
    "eventName": "global_summer",
    "platforms": "*",
@@ -5230,12 +5230,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Feet_SunlightSandals",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_SunlightSandals.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_SunlightSandals.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Feet_SunlightSandals",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_SunlightSandals.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_SunlightSandals.png"
    },
    "eventName": "global_summer",
    "platforms": "*",
@@ -5262,12 +5262,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_MarshmallowSet",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_MarshmallowSet.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MarshmallowSet.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_MarshmallowSet",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_MarshmallowSet.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MarshmallowSet.png"
    },
    "eventName": "global_summer",
    "platforms": "*",
@@ -5289,12 +5289,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Neck_Jellyfish_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_Jellyfish_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_Jellyfish_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Neck_Jellyfish_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_Jellyfish_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_Jellyfish_01.png"
    },
    "eventName": "global_summer",
    "platforms": "*",
@@ -5316,12 +5316,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_Shell_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Shell_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Shell_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_Shell_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Shell_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Shell_01.png"
    },
    "eventName": "global_summer",
    "platforms": "*",
@@ -5348,12 +5348,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_SummerUmbrella_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_SummerUmbrella_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SummerUmbrella_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_SummerUmbrella_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_SummerUmbrella_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SummerUmbrella_01.png"
    },
    "eventName": "global_summer",
    "platforms": "*",
@@ -5375,12 +5375,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Mask_ChildrenWhiteEyelash",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_ChildrenWhiteEyelash.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_ChildrenWhiteEyelash.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Mask_ChildrenWhiteEyelash",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_ChildrenWhiteEyelash.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_ChildrenWhiteEyelash.png"
    },
    "eventName": "global_camping",
    "platforms": "*",
@@ -5402,12 +5402,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_MoonlightLute",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_MoonlightLute.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MoonlightLute.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_MoonlightLute",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_MoonlightLute.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MoonlightLute.png"
    },
    "eventName": "global_moonlight",
    "platforms": "*",
@@ -5429,12 +5429,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hat_MoonlightHalo",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_MoonlightHalo.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_MoonlightHalo.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hat_MoonlightHalo",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hat_MoonlightHalo.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_MoonlightHalo.png"
    },
    "eventName": "global_moonlight",
    "platforms": "*",
@@ -5456,12 +5456,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Mask_MoonlightVeil",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_MoonlightVeil.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_MoonlightVeil.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Mask_MoonlightVeil",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_MoonlightVeil.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_MoonlightVeil.png"
    },
    "eventName": "global_moonlight",
    "platforms": "*",
@@ -5483,12 +5483,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_Moonlight",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Moonlight.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Moonlight.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_Moonlight",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Moonlight.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Moonlight.png"
    },
    "eventName": "global_moonlight",
    "platforms": "*",
@@ -5510,16 +5510,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_MoonlightUpdo",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_MoonlightUpdo.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_MoonlightUpdo.png"
     },
     {
      "name": "CharSkyKid_Body_MoonlightDress",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_MoonlightDress.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_MoonlightDress.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_MoonlightUpdo",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_MoonlightUpdo.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_MoonlightUpdo.png"
    },
    "eventName": "global_moonlight",
    "platforms": "*",
@@ -5541,12 +5541,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_MoonEarring",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_MoonEarring.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_MoonEarring.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_MoonEarring",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_MoonEarring.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_MoonEarring.png"
    },
    "eventName": "global_moonlight",
    "platforms": "*",
@@ -5573,12 +5573,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_Lantern",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Lantern.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Lantern.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_Lantern",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Lantern.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Lantern.png"
    },
    "eventName": "global_moonlight",
    "platforms": "*",
@@ -5600,12 +5600,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_Bunny_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Bunny_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Bunny_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_Bunny_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_Bunny_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Bunny_01.png"
    },
    "eventName": "global_moonlight",
    "platforms": "*",
@@ -5627,12 +5627,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Feet_BunnySlippers",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_BunnySlippers.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_BunnySlippers.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Feet_BunnySlippers",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Feet_BunnySlippers.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_BunnySlippers.png"
    },
    "eventName": "global_moonlight",
    "platforms": "*",
@@ -5650,12 +5650,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_StyleFurCoat",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_StyleFurCoat.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_StyleFurCoat.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_StyleFurCoat",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_StyleFurCoat.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_StyleFurCoat.png"
    },
    "eventName": "global_fashion",
    "platforms": "*",
@@ -5677,12 +5677,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Hair_StyleButterflyClip",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_StyleButterflyClip.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_StyleButterflyClip.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Hair_StyleButterflyClip",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_StyleButterflyClip.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_StyleButterflyClip.png"
    },
    "eventName": "global_fashion",
    "platforms": "*",
@@ -5704,20 +5704,20 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Face_Monocle",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Face_Monocle.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Face_Monocle.png"
     },
     {
      "name": "CharSkyKid_Body_CrystalSuit",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_CrystalSuit.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_CrystalSuit.png"
     },
     {
      "name": "CharSkyKid_Neck_KrillTie",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Neck_KrillTie.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_KrillTie.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Face_Monocle",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Face_Monocle.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Face_Monocle.png"
    },
    "eventName": "global_fashion",
    "platforms": "*",
@@ -5739,12 +5739,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Body_FashionJeans",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_FashionJeans.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FashionJeans.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Body_FashionJeans",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Body_FashionJeans.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FashionJeans.png"
    },
    "eventName": "global_fashion",
    "platforms": "*",
@@ -5766,12 +5766,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_FlameSunglasses",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_FlameSunglasses.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_FlameSunglasses.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_FlameSunglasses",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_FlameSunglasses.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_FlameSunglasses.png"
    },
    "eventName": "global_fashion",
    "platforms": "*",
@@ -5793,12 +5793,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_HeartSunglasses",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_HeartSunglasses.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_HeartSunglasses.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_HeartSunglasses",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_HeartSunglasses.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_HeartSunglasses.png"
    },
    "eventName": "global_fashion",
    "platforms": "*",
@@ -5825,24 +5825,24 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_SwitchRed_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_SwitchRed_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_SwitchRed_01.png"
     },
     {
      "name": "CharSkyKid_Wing_SwitchBlue_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_SwitchBlue_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_SwitchBlue_01.png"
     },
     {
      "name": "CharSkyKid_Prop_Ocarina_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_Ocarina_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Ocarina_01.png"
     },
     {
      "name": "CharSkyKid_Hair_Elf_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Hair_Elf_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Elf_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_SwitchRed_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_SwitchRed_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_SwitchRed_01.png"
    },
    "eventName": null,
    "platforms": "nx",
@@ -5864,16 +5864,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_MothAntenna",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_MothAntenna.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_MothAntenna.png"
     },
     {
      "name": "CharSkyKid_Wing_Moth",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Moth.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Moth.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_MothAntenna",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_MothAntenna.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_MothAntenna.png"
    },
    "eventName": "global_mainstreet",
    "platforms": "*",
@@ -5895,16 +5895,16 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Mask_SparrowCheeks",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_SparrowCheeks.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_SparrowCheeks.png"
     },
     {
      "name": "CharSkyKid_Wing_Sparrow",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_Sparrow.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Sparrow.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Mask_SparrowCheeks",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Mask_SparrowCheeks.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_SparrowCheeks.png"
    },
    "eventName": "global_mainstreet",
    "platforms": "*",
@@ -5931,12 +5931,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_ClassicOne_Orange",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_ClassicOne_Orange.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_ClassicOne_Orange.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Wing_ClassicOne_Orange",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Wing_ClassicOne_Orange.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_ClassicOne_Orange.png"
    },
    "eventName": null,
    "platforms": "*,-xsolla",
@@ -5963,7 +5963,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "*",
@@ -5990,7 +5990,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "*",
@@ -6017,12 +6017,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Horn_FlowerPoppy_01",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_FlowerPoppy_01.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_FlowerPoppy_01.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Horn_FlowerPoppy_01",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Horn_FlowerPoppy_01.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_FlowerPoppy_01.png"
    },
    "eventName": "global_covid_relief",
    "platforms": "*",
@@ -6049,7 +6049,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "*",
@@ -6081,7 +6081,7 @@
    ],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "*,-xsolla",
@@ -6108,12 +6108,12 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Prop_AP14Guitar_02",
-     "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP14Guitar_02.png"
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP14Guitar_02.png"
     }
    ],
    "image": {
     "name": "CharSkyKid_Prop_AP14Guitar_02",
-    "url": "https://skyinfoweb.pages.dev/image/items/CharSkyKid_Prop_AP14Guitar_02.png"
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP14Guitar_02.png"
    },
    "eventName": null,
    "platforms": "*,-xsolla",
@@ -6140,7 +6140,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "*",
@@ -6167,7 +6167,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "funtap",
@@ -6194,7 +6194,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "funtap",
@@ -6221,7 +6221,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "funtap",
@@ -6248,7 +6248,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "funtap",
@@ -6275,7 +6275,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "funtap",
@@ -6302,7 +6302,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "funtap",
@@ -6329,7 +6329,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "funtap",
@@ -6356,7 +6356,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "funtap",
@@ -6383,7 +6383,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "funtap",
@@ -6410,7 +6410,7 @@
    "unlocks": [],
    "image": {
     "name": "UiMenuHeartCandle",
-    "url": "https://skyinfoweb.pages.dev/image/nonoutfit/UiMenuHeartCandle.png"
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
    "platforms": "funtap",
