@@ -1,11 +1,55 @@
 {
  "meta": {
-  "fetchedAt": 1796893161,
-  "builtAt": 1796893163,
-  "validUntil": 1796894954,
+  "fetchedAt": 1796974258,
+  "builtAt": 1796974258,
+  "validUntil": 1796976050,
   "baseTime": 1587366000
  },
  "items": [
+  {
+   "id": 1620395613,
+   "name": "KrillTieSpellFree",
+   "itemName": "outfit_neck_krilltie",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Style_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "UiOutfitNeckKrillTie",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_KrillTie.png"
+   },
+   "imageCandidates": [
+    "outfit_neck_krilltie",
+    "UiOutfitNeckKrillTie"
+   ],
+   "eventName": "global_fashion"
+  },
+  {
+   "id": 696808879,
+   "name": "MonocleHornSpellFree",
+   "itemName": "outfit_horn_monocle",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Style_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "UiOutfitFaceMonocle",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Face_Monocle.png"
+   },
+   "imageCandidates": [
+    "outfit_horn_monocle",
+    "UiOutfitFaceMonocle"
+   ],
+   "eventName": "global_fashion"
+  },
   {
    "id": 3957656605,
    "name": "PropCompanionCube",
@@ -3215,27 +3259,6 @@
    "eventName": "global_halloween"
   },
   {
-   "id": 2703595700,
-   "name": "AnniversaryDyeWhite",
-   "itemName": "color_white",
-   "itemType": "currency",
-   "itemCount": 1,
-   "shopName": "SpellShop_Sky_Spell",
-   "cost": 10,
-   "currency": "event_candle_days_of_sky",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "color_white",
-    "url": null
-   },
-   "imageCandidates": [
-    "color_white"
-   ],
-   "eventName": "global_skyfest"
-  },
-  {
    "id": 539528783,
    "name": "MischiefPuzzleBox",
    "itemName": "CharSkyKid_Prop_PuzzleBox",
@@ -5496,7 +5519,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropWinterPillow",
@@ -5518,7 +5541,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "outfit_prop_skykidplush",
@@ -5539,7 +5562,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropBirthdayOreo",
@@ -5561,7 +5584,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropAP27ManateePlush",
@@ -5583,7 +5606,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropDOW22Snowman",
@@ -5605,7 +5628,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropHeartPlush",
@@ -5627,7 +5650,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropAP17Crab",
@@ -5649,7 +5672,7 @@
    "cost": 0,
    "currency": "candles",
    "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
+   "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
     "name": "UiOutfitPropAP17Manta",
@@ -7882,6 +7905,28 @@
    "eventName": "global_treasure"
   },
   {
+   "id": 957961132,
+   "name": "FascinatorHatSpellFree",
+   "itemName": "outfit_hat_fascinator",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Style_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "UiOutfitHornFascinator",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_Fascinator.png"
+   },
+   "imageCandidates": [
+    "outfit_hat_fascinator",
+    "UiOutfitHornFascinator"
+   ],
+   "eventName": "global_fashion"
+  },
+  {
    "id": 997753946,
    "name": "TreasurePirateBed_UpgradeCount",
    "itemName": "CharSkyKid_Prop_TreasurePirateBed",
@@ -8999,6 +9044,28 @@
     "UiOutfitPropPastryTeaTable"
    ],
    "eventName": "global_cafe"
+  },
+  {
+   "id": 1368400003,
+   "name": "RunwayMaskSpellFree",
+   "itemName": "outfit_mask_runway",
+   "itemType": "consumable",
+   "itemCount": 3,
+   "shopName": "SpellShop_Style_Spell",
+   "cost": 0,
+   "currency": "candles",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "UiOutfitMaskRunwayMakeup",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_RunwayMakeup.png"
+   },
+   "imageCandidates": [
+    "outfit_mask_runway",
+    "UiOutfitMaskRunwayMakeup"
+   ],
+   "eventName": "global_fashion"
   },
   {
    "id": 990047864,
@@ -11553,6 +11620,27 @@
    },
    "imageCandidates": [
     "color_cyan"
+   ],
+   "eventName": "global_skyfest"
+  },
+  {
+   "id": 2703595700,
+   "name": "AnniversaryDyeWhite",
+   "itemName": "color_white",
+   "itemType": "currency",
+   "itemCount": 1,
+   "shopName": "SpellShop_Sky_Spell",
+   "cost": 10,
+   "currency": "event_candle_days_of_sky",
+   "maxPerCycle": 1,
+   "resetEvent": "gen_shop_yearly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "color_white",
+    "url": null
+   },
+   "imageCandidates": [
+    "color_white"
    ],
    "eventName": "global_skyfest"
   },
@@ -15042,94 +15130,6 @@
    "eventName": "global_fashion"
   },
   {
-   "id": 1620395613,
-   "name": "KrillTieSpellFree",
-   "itemName": "outfit_neck_krilltie",
-   "itemType": "consumable",
-   "itemCount": 3,
-   "shopName": "SpellShop_Style_Spell",
-   "cost": 0,
-   "currency": "candles",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "UiOutfitNeckKrillTie",
-    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_KrillTie.png"
-   },
-   "imageCandidates": [
-    "outfit_neck_krilltie",
-    "UiOutfitNeckKrillTie"
-   ],
-   "eventName": "global_fashion"
-  },
-  {
-   "id": 696808879,
-   "name": "MonocleHornSpellFree",
-   "itemName": "outfit_horn_monocle",
-   "itemType": "consumable",
-   "itemCount": 3,
-   "shopName": "SpellShop_Style_Spell",
-   "cost": 0,
-   "currency": "candles",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "UiOutfitFaceMonocle",
-    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Face_Monocle.png"
-   },
-   "imageCandidates": [
-    "outfit_horn_monocle",
-    "UiOutfitFaceMonocle"
-   ],
-   "eventName": "global_fashion"
-  },
-  {
-   "id": 957961132,
-   "name": "FascinatorHatSpellFree",
-   "itemName": "outfit_hat_fascinator",
-   "itemType": "consumable",
-   "itemCount": 3,
-   "shopName": "SpellShop_Style_Spell",
-   "cost": 0,
-   "currency": "candles",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "UiOutfitHornFascinator",
-    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_Fascinator.png"
-   },
-   "imageCandidates": [
-    "outfit_hat_fascinator",
-    "UiOutfitHornFascinator"
-   ],
-   "eventName": "global_fashion"
-  },
-  {
-   "id": 1368400003,
-   "name": "RunwayMaskSpellFree",
-   "itemName": "outfit_mask_runway",
-   "itemType": "consumable",
-   "itemCount": 3,
-   "shopName": "SpellShop_Style_Spell",
-   "cost": 0,
-   "currency": "candles",
-   "maxPerCycle": 1,
-   "resetEvent": "gen_shop_yearly_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "UiOutfitMaskRunwayMakeup",
-    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_RunwayMakeup.png"
-   },
-   "imageCandidates": [
-    "outfit_mask_runway",
-    "UiOutfitMaskRunwayMakeup"
-   ],
-   "eventName": "global_fashion"
-  },
-  {
    "id": 1670436468,
    "name": "FashionJeansSpellFree",
    "itemName": "outfit_body_fashionjeans",
@@ -15648,6 +15648,27 @@
     "UiMenuLootBoxDye"
    ],
    "eventName": "global_twinribbon"
+  },
+  {
+   "id": 314027486,
+   "name": "DyeBlackRadEventWK2",
+   "itemName": "color_black",
+   "itemType": "currency",
+   "itemCount": 1,
+   "shopName": "DyeShop_Radiance",
+   "cost": 3,
+   "currency": "color_yellow",
+   "maxPerCycle": 2,
+   "resetEvent": "gen_shop_weekly_reset",
+   "unlockRequires": [],
+   "image": {
+    "name": "color_black",
+    "url": null
+   },
+   "imageCandidates": [
+    "color_black"
+   ],
+   "eventName": "radiance_event_dye_rotation_02"
   },
   {
    "id": 3358766240,
@@ -17277,27 +17298,6 @@
    },
    "imageCandidates": [
     "color_magenta"
-   ],
-   "eventName": "radiance_event_dye_rotation_02"
-  },
-  {
-   "id": 314027486,
-   "name": "DyeBlackRadEventWK2",
-   "itemName": "color_black",
-   "itemType": "currency",
-   "itemCount": 1,
-   "shopName": "DyeShop_Radiance",
-   "cost": 3,
-   "currency": "color_yellow",
-   "maxPerCycle": 2,
-   "resetEvent": "gen_shop_weekly_reset",
-   "unlockRequires": [],
-   "image": {
-    "name": "color_black",
-    "url": null
-   },
-   "imageCandidates": [
-    "color_black"
    ],
    "eventName": "radiance_event_dye_rotation_02"
   },
