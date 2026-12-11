@@ -363,5 +363,43 @@
             "Valley of Triumph Treasure Candle-2",
             "Hidden Forest Season Candle group:a-2"
         ]
+    },
+    "2026-12-11": {
+        "tw": [
+            "向一位玩家鞠躬",
+            "重溫自信觀光客在霞谷的記憶",
+            "收集 30 道燭光",
+            "沿著霞谷下層賽道捕捉四散的光"
+        ],
+        "candles_tw": [
+            "暮土大蠟燭-2",
+            "霞谷季蠟a組-2",
+            "暮土大蠟燭-3",
+            "霞谷季蠟a組-1"
+        ],
+        "cn": [
+            "向一位玩家鞠躬",
+            "在霞谷重温自信观光客的记忆",
+            "收集 30 道烛光",
+            "在下层霞谷赛道捕捉漫游之光"
+        ],
+        "candles_cn": [
+            "暮土大蜡烛-2",
+            "霞谷季蜡a组-2",
+            "暮土大蜡烛-3",
+            "霞谷季蜡a组-1"
+        ],
+        "en": [
+            "Bow at a player",
+            "Relive Confident Sightseer's memory from Valley of Triumph",
+            "Collect 30 pieces of light",
+            "Catch the wandering lights along the Lower Valley Track"
+        ],
+        "candles_en": [
+            "Golden Wasteland Treasure Candle-2",
+            "Valley of Triumph Season Candle group:a-2",
+            "Golden Wasteland Treasure Candle-3",
+            "Valley of Triumph Season Candle group:a-1"
+        ]
     }
 }

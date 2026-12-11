@@ -1,90 +1,75 @@
 {
-    "updated_at": "2026-12-11 15:30:58 (GMT+8)",
+    "updated_at": "2026-12-11 16:01:01 (GMT+8)",
     "tw": {
         "title": "繁體中文",
-        "date_today": "2026-12-10",
-        "date_tomorrow": "2026-12-11",
+        "date_today": "2026-12-11",
+        "date_tomorrow": "2026-12-12",
         "quests_today": [
-            "找到雨林的彩虹蠟燭",
-            "欣賞一下雨林小樹苗",
-            "尋找歉意伐木工",
-            "點亮一位陌生玩家"
-        ],
-        "quests_tomorrow": [
             "向一位玩家鞠躬",
             "重溫自信觀光客在霞谷的記憶",
             "收集 30 道燭光",
             "沿著霞谷下層賽道捕捉四散的光"
         ],
-        "candles_today": [
-            "雨林季蠟a組-1",
-            "霞谷大蠟燭-1",
-            "霞谷大蠟燭-2",
-            "雨林季蠟a組-2"
+        "quests_tomorrow": [
+            "用燭光凝聚成一根蠟燭",
+            "抓住暮土之光",
+            "重溫一位暮土先靈的記憶",
+            "在破舊神廟冥想"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "暮土大蠟燭-2",
             "霞谷季蠟a組-2",
             "暮土大蠟燭-3",
             "霞谷季蠟a組-1"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "cn": {
         "title": "简体中文",
-        "date_today": "2026-12-10",
-        "date_tomorrow": "2026-12-11",
+        "date_today": "2026-12-11",
+        "date_tomorrow": "2026-12-12",
         "quests_today": [
-            "在雨林找到彩虹蜡烛",
-            "坐赏雨林小树苗",
-            "找出歉意伐木工",
-            "交一个新朋友"
-        ],
-        "quests_tomorrow": [
             "向一位玩家鞠躬",
             "在霞谷重温自信观光客的记忆",
             "收集 30 道烛光",
             "在下层霞谷赛道捕捉漫游之光"
         ],
-        "candles_today": [
-            "雨林季蜡a组-1",
-            "霞谷大蜡烛-1",
-            "霞谷大蜡烛-2",
-            "雨林季蜡a组-2"
+        "quests_tomorrow": [
+            "用烛光凝聚成一根蜡烛",
+            "抓住暮土之光",
+            "在暮土中重温一位先灵的记忆",
+            "在破旧神庙里冥想"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "暮土大蜡烛-2",
             "霞谷季蜡a组-2",
             "暮土大蜡烛-3",
             "霞谷季蜡a组-1"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "en": {
         "title": "English",
-        "date_today": "2026-12-10",
-        "date_tomorrow": "2026-12-11",
+        "date_today": "2026-12-11",
+        "date_tomorrow": "2026-12-12",
         "quests_today": [
-            "Find the candles at the end of the rainbow in the Hidden Forest",
-            "Admire the sapling in the Hidden Forest for a short while",
-            "Seek out Apologetic Lumberjack",
-            "Make a new acquaintance"
-        ],
-        "quests_tomorrow": [
             "Bow at a player",
             "Relive Confident Sightseer's memory from Valley of Triumph",
             "Collect 30 pieces of light",
             "Catch the wandering lights along the Lower Valley Track"
         ],
-        "candles_today": [
-            "Hidden Forest Season Candle group:a-1",
-            "Valley of Triumph Treasure Candle-1",
-            "Valley of Triumph Treasure Candle-2",
-            "Hidden Forest Season Candle group:a-2"
+        "quests_tomorrow": [
+            "Forge a candle",
+            "Catch the light in Golden Wasteland",
+            "Relive a Spirit's memories in Golden Wasteland",
+            "Meditate in the Broken Temple"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "Golden Wasteland Treasure Candle-2",
             "Valley of Triumph Season Candle group:a-2",
             "Golden Wasteland Treasure Candle-3",
             "Valley of Triumph Season Candle group:a-1"
-        ]
+        ],
+        "candles_tomorrow": []
     }
 }
