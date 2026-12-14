@@ -477,5 +477,43 @@
             "Daylight Prairie Treasure Candle-3",
             "Vault of Knowledge Season Candle group:a-1"
         ]
+    },
+    "2026-12-14": {
+        "tw": [
+            "在蝴蝶原野與眾多蝴蝶一同飛翔",
+            "抓住雲野之光",
+            "乘坐光鰩",
+            "淨化 10 處黑暗腐植"
+        ],
+        "candles_tw": [
+            "雲野季蠟a組-2",
+            "雨林大蠟燭-3",
+            "雲野季蠟a組-1",
+            "雨林大蠟燭-1"
+        ],
+        "cn": [
+            "在蝴蝶原野与众多蝴蝶一同飞翔",
+            "抓住云野之光",
+            "乘着光鳐兜风",
+            "净化 10 处黑暗腐植"
+        ],
+        "candles_cn": [
+            "云野季蜡a组-2",
+            "雨林大蜡烛-3",
+            "云野季蜡a组-1",
+            "雨林大蜡烛-1"
+        ],
+        "en": [
+            "Fly with many butterflies in Butterfly Fields",
+            "Catch the light in Daylight Prairie",
+            "Ride with a Manta",
+            "Melt 10 darkness"
+        ],
+        "candles_en": [
+            "Daylight Prairie Season Candle group:a-2",
+            "Hidden Forest Treasure Candle-3",
+            "Daylight Prairie Season Candle group:a-1",
+            "Hidden Forest Treasure Candle-1"
+        ]
     }
 }
