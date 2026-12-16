@@ -553,5 +553,43 @@
             "Valley of Triumph Treasure Candle-2",
             "Hidden Forest Season Candle group:a-2"
         ]
+    },
+    "2026-12-16": {
+        "tw": [
+            "欣賞一下霞谷小樹苗",
+            "對其他玩家使用表情",
+            "重溫偷窺郵差在霞谷的記憶",
+            "拜訪圓夢村的溫泉"
+        ],
+        "candles_tw": [
+            "霞谷季蠟a組-2",
+            "暮土大蠟燭-3",
+            "霞谷季蠟a組-1",
+            "暮土大蠟燭-1"
+        ],
+        "cn": [
+            "坐赏霞谷小树苗",
+            "对玩家使用表情",
+            "在霞谷重温偷窥邮差的记忆",
+            "拜访园梦村的温泉"
+        ],
+        "candles_cn": [
+            "霞谷季蜡a组-2",
+            "暮土大蜡烛-3",
+            "霞谷季蜡a组-1",
+            "暮土大蜡烛-1"
+        ],
+        "en": [
+            "Admire the sapling in Valley of Triumph for a short while",
+            "Use expressions with players",
+            "Relive Peeking Postman's memory from Valley of Triumph",
+            "Visit the Hotspring in the Village of Dreams"
+        ],
+        "candles_en": [
+            "Valley of Triumph Season Candle group:a-2",
+            "Golden Wasteland Treasure Candle-3",
+            "Valley of Triumph Season Candle group:a-1",
+            "Golden Wasteland Treasure Candle-1"
+        ]
     }
 }
