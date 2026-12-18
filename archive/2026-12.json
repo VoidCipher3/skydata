@@ -629,5 +629,37 @@
             "Golden Wasteland Season Candle group:a-1",
             "Golden Wasteland Season Candle group:a-2"
         ]
+    },
+    "2026-12-18": {
+        "tw": [
+            "重溫一位禁閣先靈的記憶",
+            "欣賞一下禁閣小樹苗",
+            "重溫祈禱聖徒在禁閣的記憶",
+            "用燭光凝聚成一根蠟燭"
+        ],
+        "candles_tw": [
+            "禁閣季蠟a組-2",
+            "雲野大蠟燭-1"
+        ],
+        "cn": [
+            "在禁阁中重温一位先灵的记忆",
+            "坐赏禁阁小树苗",
+            "在禁阁重温祈祷圣徒的记忆",
+            "用烛光凝聚成一根蜡烛"
+        ],
+        "candles_cn": [
+            "禁阁季蜡a组-2",
+            "云野大蜡烛-1"
+        ],
+        "en": [
+            "Relive a Spirit's memories in Vault of Knowledge",
+            "Admire the sapling in the Vault of Knowledge for a short while",
+            "Relive Praying Acolyte's memory from Vault of Knowledge",
+            "Forge a candle"
+        ],
+        "candles_en": [
+            "Vault of Knowledge Season Candle group:a-2",
+            "Daylight Prairie Treasure Candle-1"
+        ]
     }
 }
