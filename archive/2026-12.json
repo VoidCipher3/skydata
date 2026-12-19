@@ -661,5 +661,37 @@
             "Vault of Knowledge Season Candle group:a-2",
             "Daylight Prairie Treasure Candle-1"
         ]
+    },
+    "2026-12-19": {
+        "tw": [
+            "在蝴蝶原野冥想",
+            "向一位玩家鞠躬",
+            "重溫舒展大師在雲野的記憶",
+            "前往雲野山洞找到舒適的藏身處"
+        ],
+        "candles_tw": [
+            "雲野季蠟a組-1",
+            "雨林大蠟燭-1"
+        ],
+        "cn": [
+            "在蝴蝶原野中冥想",
+            "向一位玩家鞠躬",
+            "在云野重温舒展大师的记忆",
+            "前往云野山洞找到舒适的藏身处"
+        ],
+        "candles_cn": [
+            "云野季蜡a组-1",
+            "雨林大蜡烛-1"
+        ],
+        "en": [
+            "Meditate in Butterfly Fields",
+            "Bow at a player",
+            "Relive Stretching Guru's memory from Daylight Prairie",
+            "Visit the cozy hideout in Prairie Caves"
+        ],
+        "candles_en": [
+            "Daylight Prairie Season Candle group:a-1",
+            "Hidden Forest Treasure Candle-1"
+        ]
     }
 }

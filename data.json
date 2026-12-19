@@ -1,78 +1,69 @@
 {
-    "updated_at": "2026-12-19 15:31:04 (GMT+8)",
+    "updated_at": "2026-12-19 16:01:01 (GMT+8)",
     "tw": {
         "title": "繁體中文",
-        "date_today": "2026-12-18",
-        "date_tomorrow": "2026-12-19",
+        "date_today": "2026-12-19",
+        "date_tomorrow": "2026-12-20",
         "quests_today": [
-            "重溫一位禁閣先靈的記憶",
-            "欣賞一下禁閣小樹苗",
-            "重溫祈禱聖徒在禁閣的記憶",
-            "用燭光凝聚成一根蠟燭"
-        ],
-        "quests_tomorrow": [
             "在蝴蝶原野冥想",
             "向一位玩家鞠躬",
             "重溫舒展大師在雲野的記憶",
             "前往雲野山洞找到舒適的藏身處"
         ],
-        "candles_today": [
-            "禁閣季蠟a組-2",
-            "雲野大蠟燭-1"
+        "quests_tomorrow": [
+            "和朋友擊掌",
+            "點亮 20 根蠟燭",
+            "尋找沮喪獵人",
+            "在雨林小溪捕捉四散的光"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "雲野季蠟a組-1",
             "雨林大蠟燭-1"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "cn": {
         "title": "简体中文",
-        "date_today": "2026-12-18",
-        "date_tomorrow": "2026-12-19",
+        "date_today": "2026-12-19",
+        "date_tomorrow": "2026-12-20",
         "quests_today": [
-            "在禁阁中重温一位先灵的记忆",
-            "坐赏禁阁小树苗",
-            "在禁阁重温祈祷圣徒的记忆",
-            "用烛光凝聚成一根蜡烛"
-        ],
-        "quests_tomorrow": [
             "在蝴蝶原野中冥想",
             "向一位玩家鞠躬",
             "在云野重温舒展大师的记忆",
             "前往云野山洞找到舒适的藏身处"
         ],
-        "candles_today": [
-            "禁阁季蜡a组-2",
-            "云野大蜡烛-1"
+        "quests_tomorrow": [
+            "和朋友击掌",
+            "点亮 20 根蜡烛",
+            "找出沮丧猎人",
+            "在雨林小溪捕捉四散的光"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "云野季蜡a组-1",
             "雨林大蜡烛-1"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "en": {
         "title": "English",
-        "date_today": "2026-12-18",
-        "date_tomorrow": "2026-12-19",
+        "date_today": "2026-12-19",
+        "date_tomorrow": "2026-12-20",
         "quests_today": [
-            "Relive a Spirit's memories in Vault of Knowledge",
-            "Admire the sapling in the Vault of Knowledge for a short while",
-            "Relive Praying Acolyte's memory from Vault of Knowledge",
-            "Forge a candle"
-        ],
-        "quests_tomorrow": [
             "Meditate in Butterfly Fields",
             "Bow at a player",
             "Relive Stretching Guru's memory from Daylight Prairie",
             "Visit the cozy hideout in Prairie Caves"
         ],
-        "candles_today": [
-            "Vault of Knowledge Season Candle group:a-2",
-            "Daylight Prairie Treasure Candle-1"
+        "quests_tomorrow": [
+            "High-Five a friend",
+            "Light 20 candles",
+            "Seek out Dismayed Hunter",
+            "Catch the wandering lights in the Forest Brook"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "Daylight Prairie Season Candle group:a-1",
             "Hidden Forest Treasure Candle-1"
-        ]
+        ],
+        "candles_tomorrow": []
     }
 }
