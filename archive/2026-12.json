@@ -693,5 +693,37 @@
             "Daylight Prairie Season Candle group:a-1",
             "Hidden Forest Treasure Candle-1"
         ]
+    },
+    "2026-12-20": {
+        "tw": [
+            "和朋友擊掌",
+            "點亮 20 根蠟燭",
+            "尋找沮喪獵人",
+            "在雨林小溪捕捉四散的光"
+        ],
+        "candles_tw": [
+            "雨林季蠟a組-1",
+            "霞谷大蠟燭-2"
+        ],
+        "cn": [
+            "和朋友击掌",
+            "点亮 20 根蜡烛",
+            "找出沮丧猎人",
+            "在雨林小溪捕捉四散的光"
+        ],
+        "candles_cn": [
+            "雨林季蜡a组-1",
+            "霞谷大蜡烛-2"
+        ],
+        "en": [
+            "High-Five a friend",
+            "Light 20 candles",
+            "Seek out Dismayed Hunter",
+            "Catch the wandering lights in the Forest Brook"
+        ],
+        "candles_en": [
+            "Hidden Forest Season Candle group:a-1",
+            "Valley of Triumph Treasure Candle-2"
+        ]
     }
 }

@@ -1,78 +1,69 @@
 {
-    "updated_at": "2026-12-20 15:31:17 (GMT+8)",
+    "updated_at": "2026-12-20 16:01:30 (GMT+8)",
     "tw": {
         "title": "繁體中文",
-        "date_today": "2026-12-19",
-        "date_tomorrow": "2026-12-20",
+        "date_today": "2026-12-20",
+        "date_tomorrow": "2026-12-21",
         "quests_today": [
-            "在蝴蝶原野冥想",
-            "向一位玩家鞠躬",
-            "重溫舒展大師在雲野的記憶",
-            "前往雲野山洞找到舒適的藏身處"
-        ],
-        "quests_tomorrow": [
             "和朋友擊掌",
             "點亮 20 根蠟燭",
             "尋找沮喪獵人",
             "在雨林小溪捕捉四散的光"
         ],
-        "candles_today": [
-            "雲野季蠟a組-1",
-            "雨林大蠟燭-1"
+        "quests_tomorrow": [
+            "重溫熊抱雪人在霞谷的記憶",
+            "和朋友擁抱",
+            "在隱士山谷山頂捕捉四散的光",
+            "在隱士山谷欣賞一下彩虹"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "雨林季蠟a組-1",
             "霞谷大蠟燭-2"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "cn": {
         "title": "简体中文",
-        "date_today": "2026-12-19",
-        "date_tomorrow": "2026-12-20",
+        "date_today": "2026-12-20",
+        "date_tomorrow": "2026-12-21",
         "quests_today": [
-            "在蝴蝶原野中冥想",
-            "向一位玩家鞠躬",
-            "在云野重温舒展大师的记忆",
-            "前往云野山洞找到舒适的藏身处"
-        ],
-        "quests_tomorrow": [
             "和朋友击掌",
             "点亮 20 根蜡烛",
             "找出沮丧猎人",
             "在雨林小溪捕捉四散的光"
         ],
-        "candles_today": [
-            "云野季蜡a组-1",
-            "雨林大蜡烛-1"
+        "quests_tomorrow": [
+            "在霞谷重温熊抱雪人的记忆",
+            "和朋友拥抱",
+            "在隐士山谷顶上捕捉四散的光",
+            "在隐士山谷欣赏一下彩虹"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "雨林季蜡a组-1",
             "霞谷大蜡烛-2"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "en": {
         "title": "English",
-        "date_today": "2026-12-19",
-        "date_tomorrow": "2026-12-20",
+        "date_today": "2026-12-20",
+        "date_tomorrow": "2026-12-21",
         "quests_today": [
-            "Meditate in Butterfly Fields",
-            "Bow at a player",
-            "Relive Stretching Guru's memory from Daylight Prairie",
-            "Visit the cozy hideout in Prairie Caves"
-        ],
-        "quests_tomorrow": [
             "High-Five a friend",
             "Light 20 candles",
             "Seek out Dismayed Hunter",
             "Catch the wandering lights in the Forest Brook"
         ],
-        "candles_today": [
-            "Daylight Prairie Season Candle group:a-1",
-            "Hidden Forest Treasure Candle-1"
+        "quests_tomorrow": [
+            "Relive Bearhug Hermit's memory from Valley of Triumph",
+            "Hug a friend",
+            "Catch the wandering lights atop Hermit Valley",
+            "Admire the rainbow in Hermit Valley for a short while"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "Hidden Forest Season Candle group:a-1",
             "Valley of Triumph Treasure Candle-2"
-        ]
+        ],
+        "candles_tomorrow": []
     }
 }
