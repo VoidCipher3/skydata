@@ -789,5 +789,37 @@
             "Vault of Knowledge Treasure Candle-1",
             "Golden Wasteland Season Candle group:a-1"
         ]
+    },
+    "2026-12-23": {
+        "tw": [
+            "送禮給一位朋友",
+            "對其他玩家使用表情",
+            "收集 30 道燭光",
+            "在知識庫避難所捕捉四散的光"
+        ],
+        "candles_tw": [
+            "雲野大蠟燭-2",
+            "禁閣季蠟a組-1"
+        ],
+        "cn": [
+            "给一位朋友送礼",
+            "对玩家使用表情",
+            "收集 30 道烛光",
+            "在禁阁的知识库避难所捕捉四散的光"
+        ],
+        "candles_cn": [
+            "云野大蜡烛-2",
+            "禁阁季蜡a组-1"
+        ],
+        "en": [
+            "Send a gift to a friend",
+            "Use expressions with players",
+            "Collect 30 pieces of light",
+            "Catch the wandering lights in the Vault's Repository"
+        ],
+        "candles_en": [
+            "Daylight Prairie Treasure Candle-2",
+            "Vault of Knowledge Season Candle group:a-1"
+        ]
     }
 }
