@@ -821,5 +821,37 @@
             "Daylight Prairie Treasure Candle-2",
             "Vault of Knowledge Season Candle group:a-1"
         ]
+    },
+    "2026-12-24": {
+        "tw": [
+            "對 5 位不同玩家發出叫聲",
+            "找到雲野的彩虹蠟燭",
+            "重溫一位先靈的記憶",
+            "用燭光凝聚成一根蠟燭"
+        ],
+        "candles_tw": [
+            "雲野季蠟a組-2",
+            "雨林大蠟燭-2"
+        ],
+        "cn": [
+            "呼唤5位不同玩家",
+            "在云野找到彩虹蜡烛",
+            "重温一位先灵的记忆",
+            "用烛光凝聚成一根蜡烛"
+        ],
+        "candles_cn": [
+            "云野季蜡a组-2",
+            "雨林大蜡烛-2"
+        ],
+        "en": [
+            "Call to 5 different players",
+            "Find the candles at the end of the rainbow in Daylight Prairie",
+            "Relive a Spirit's memories",
+            "Forge a candle"
+        ],
+        "candles_en": [
+            "Daylight Prairie Season Candle group:a-2",
+            "Hidden Forest Treasure Candle-2"
+        ]
     }
 }
