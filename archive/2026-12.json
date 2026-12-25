@@ -853,5 +853,37 @@
             "Daylight Prairie Season Candle group:a-2",
             "Hidden Forest Treasure Candle-2"
         ]
+    },
+    "2026-12-25": {
+        "tw": [
+            "抓住雨林之光",
+            "拯救一隻被黑暗腐植困住的光鰩",
+            "收集 橙色光芒",
+            "在聖池冥想"
+        ],
+        "candles_tw": [
+            "霞谷大蠟燭-1",
+            "雨林季蠟a組-2"
+        ],
+        "cn": [
+            "抓住雨林之光",
+            "拯救一只被黑暗腐植困住的光鳐",
+            "收集 橙色光芒",
+            "在圣池边冥想"
+        ],
+        "candles_cn": [
+            "霞谷大蜡烛-1",
+            "雨林季蜡a组-2"
+        ],
+        "en": [
+            "Catch the light in Hidden Forest",
+            "Rescue a manta from darkness",
+            "Collect Orange Light",
+            "Meditate at the Sacred Pond"
+        ],
+        "candles_en": [
+            "Valley of Triumph Treasure Candle-1",
+            "Hidden Forest Season Candle group:a-2"
+        ]
     }
 }
