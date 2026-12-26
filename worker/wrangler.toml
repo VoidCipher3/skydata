@@ -1,4 +1,4 @@
-name = "skyquest"
+name = "skydata"
 main = "src/index.js"
 compatibility_date = "2024-11-01"
 
@@ -12,7 +12,7 @@ run_worker_first = true
 # 非機密設定，可以直接寫在這裡：
 [vars]
 GH_OWNER = "voidcipher3"
-GH_REPO = "skyquest"
+GH_REPO = "skydata"
 GH_WORKFLOW_FILE = "daily_quest.yml"     # .github/workflows/ 底下的檔名
 GH_REF = "main"                          # 要觸發的分支
 
