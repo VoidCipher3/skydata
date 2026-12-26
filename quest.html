@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="light dark">
     <title>Sky 每日任務追蹤</title>
-    <meta name="description" content="非官方《Sky: Children of the Light（光·遇）》每日任務追蹤站，每天15:00 GMT+8自動更新今日／明日任務與蠟燭資訊，支援繁體中文、简体中文、English，並提供歷史紀錄查詢。">
+    <meta name="description" content="非官方《Sky: Children of the Light（光·遇）》每日任務追蹤站，每天洛杉磯時間午夜（GMT+8 夏令15:00／冬令16:00）換日後自動更新今日／明日任務與蠟燭資訊，支援繁體中文、简体中文、English，並提供歷史紀錄查詢。">
     <meta property="og:title" content="Sky 每日任務追蹤">
-    <meta property="og:description" content="每天15:00 GMT+8自動更新的《光·遇》每日任務、蠟燭資訊與歷史紀錄查詢。">
+    <meta property="og:description" content="每天洛杉磯時間午夜（GMT+8 夏令15:00／冬令16:00）換日後自動更新的《光·遇》每日任務、蠟燭資訊與歷史紀錄查詢。">
     <meta property="og:type" content="website">
     <script>
         // 在 CSS 套用前先決定主題，避免深色模式使用者先看到一閃白底。
@@ -216,7 +216,7 @@
 
         <div class="intro-card">
             <h1 class="lbl-intro-title">Sky 每日任務追蹤</h1>
-            <p class="lbl-intro-body">這是一個非官方的《Sky: Children of the Light（光‧遇）》每日任務小工具，每天15:00 GMT+8自動抓取今日／明日任務與蠟燭資訊，並保存歷史紀錄供查詢。資料為社群整理，如與遊戲內容有落差請以遊戲公告為準。</p>
+            <p class="lbl-intro-body">這是一個非官方的《Sky: Children of the Light（光‧遇）》每日任務小工具，每天洛杉磯時間午夜（GMT+8 夏令15:00／冬令16:00）換日後自動抓取今日／明日任務與蠟燭資訊，並保存歷史紀錄供查詢。資料為社群整理，如與遊戲內容有落差請以遊戲公告為準。</p>
             <p class="intro-meta">Powered by GitHub Actions + Cloudflare Worker · <a href="https://github.com/voidcipher3/skydata" target="_blank" rel="noopener">GitHub</a></p>
         </div>
 
@@ -284,11 +284,28 @@
 
         // --- 設定輪替參數 (請修改這個日期為你知道的某一天) ---
         // 這裡追蹤的是「每日大蠟燭」的 5 國度輪替，跟季蠟（季節蠟燭）是兩套獨立機制，不要混用。
-        // 確認資料：遊戲日 2026-12-24 16:00 ~ 2026-12-25 16:00  (GMT+8) 大蠟燭在「雨林 (Forest)」
+        // 確認資料：遊戲日 2026-12-24（冬令，GMT+8 12-24 16:00 ~ 12-25 16:00）大蠟燭在「雨林 (Forest)」
         // （同一天季蠟在雲野，但季蠟不影響這個輪替判斷）
-        // 遊戲每日重置時間是 16:00 (GMT+8)，所以錨點時間對齊 15:00，不是 00:00。
-        const ROTATION_START_DATE = new Date("2026-12-25T16:00:00+08:00");
+        // 只存遊戲日日期（= 洛杉磯當地日期），不存時分；日期相減不受夏令／冬令切換影響。
+        const ROTATION_START_DATE = "2026-12-24";
         const ROTATION_REALMS = ['Forest', 'Valley', 'Wasteland', 'Vault', 'Prairie'];
+
+        // 遊戲在洛杉磯午夜換日：夏令 (GMT-7) = GMT+8 15:00，冬令 (GMT-8) = GMT+8 16:00。
+        // 由瀏覽器的時區資料庫判斷，不寫死切換日期。
+        function resetHourTaipei(now = new Date()) {
+            const hourIn = tz => Number(new Intl.DateTimeFormat('en-US', {
+                timeZone: tz, hour: '2-digit', hourCycle: 'h23'
+            }).format(now));
+            return (hourIn('Asia/Taipei') - hourIn('America/Los_Angeles') + 24) % 24;
+        }
+
+        // 某個遊戲日 (YYYY-MM-DD) 的大蠟燭國度；錨點之前的日期也能算
+        function predictRealm(gameDate) {
+            const dayNo = d => Date.parse(d + "T00:00:00Z") / 86400000;
+            const n = ROTATION_REALMS.length;
+            const diffDays = dayNo(gameDate) - dayNo(ROTATION_START_DATE);
+            return ROTATION_REALMS[((diffDays % n) + n) % n];
+        }
         
         // 地圖名稱對照表
         const REALM_MAP_CN_TO_KEY = {
@@ -400,11 +417,9 @@
         function checkAbnormal(data) {
             try {
                 if(!data.tw) return;
-                // date_today 本身就是用伺服器 GMT-7 午夜（= GMT+8 15:00）換算出來的遊戲日日期，
-                // 所以這裡要對齊用 T15:00:00+08:00，才會跟 ROTATION_START_DATE 的錨點時間一致。
-                const todayDate = new Date(data.tw.date_today + "T15:00:00+08:00");
-                const diffDays = Math.floor((todayDate - ROTATION_START_DATE) / (1000 * 60 * 60 * 24));
-                const predictedRealm = ROTATION_REALMS[diffDays % 5];
+                // date_today 是遊戲日日期（洛杉磯當地日期），直接用日期比對，不需要時分
+                const predictedRealm = predictRealm(data.tw.date_today);
+                if (!predictedRealm) return;   // date_today 缺漏或格式不對，不做比對
                 
                 const realCandles = data.tw.candles_today;
                 let apiRealmKey = "";
@@ -475,15 +490,16 @@
             const btn = Array.from(document.querySelectorAll('.lang-btn')).find(b => b.innerText.includes(map[lang]));
             if(btn) btn.classList.add('active');
 
+            const resetHour = resetHourTaipei();   // 15（夏令）或 16（冬令）
             const labels = {
                 'tw': { today: '今日任務', tmr: '明日預告', history: '歷史查詢', search: '查詢', candles: '🔥 蠟燭 / Candles',
-                         introTitle: 'Sky 每日任務追蹤', introBody: '這是一個非官方的《Sky: Children of the Light（光‧遇）》每日任務小工具，每天15:00 GMT+8自動抓取今日／明日任務與蠟燭資訊，並保存歷史紀錄供查詢。資料為社群整理，如與遊戲內容有落差請以遊戲內為準。',
+                         introTitle: 'Sky 每日任務追蹤', introBody: `這是一個非官方的《Sky: Children of the Light（光‧遇）》每日任務小工具，每天${resetHour}:00 GMT+8換日後自動抓取今日／明日任務與蠟燭資訊，並保存歷史紀錄供查詢。資料為社群整理，如與遊戲內容有落差請以遊戲內為準。`,
                          refresh: '🔄 手動刷新', toDark: '切換為深色模式', toLight: '切換為淺色模式' },
                 'cn': { today: '今日任务', tmr: '明日预告', history: '历史查询', search: '查询', candles: '🔥 蜡烛 / Candles',
-                         introTitle: 'Sky 每日任务追踪', introBody: '这是一个非官方的《Sky: Children of the Light（光‧遇）》每日任务小工具，每天15:00 GMT+8自动抓取今日／明日任务与蜡烛资讯，并保存历史记录供查询。数据为社区整理，如与游戏内容有出入请以游戏公告为准。',
+                         introTitle: 'Sky 每日任务追踪', introBody: `这是一个非官方的《Sky: Children of the Light（光‧遇）》每日任务小工具，每天${resetHour}:00 GMT+8换日后自动抓取今日／明日任务与蜡烛资讯，并保存历史记录供查询。数据为社区整理，如与游戏内容有出入请以游戏公告为准。`,
                          refresh: '🔄 手动刷新', toDark: '切换为深色模式', toLight: '切换为浅色模式' },
                 'en': { today: 'Today', tmr: 'Tomorrow', history: 'History', search: 'Search', candles: '🔥 Candles',
-                         introTitle: 'Sky Daily Quest Tracker', introBody: 'An unofficial daily quest tracker for Sky: Children of the Light. Today/tomorrow quests and candle info refresh automatically everyday 0:00 GMT-7, with a searchable history archive. Community-maintained data — treat in-game announcements as the source of truth.',
+                         introTitle: 'Sky Daily Quest Tracker', introBody: `An unofficial daily quest tracker for Sky: Children of the Light. Today/tomorrow quests and candle info refresh automatically after the daily reset at 00:00 Los Angeles time (currently ${resetHour}:00 GMT+8), with a searchable history archive. Community-maintained data — treat in-game announcements as the source of truth.`,
                          refresh: '🔄 Refresh', toDark: 'Switch to dark mode', toLight: 'Switch to light mode' }
             };
             themeLabels = labels[lang];
