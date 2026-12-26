@@ -1,5 +1,21 @@
 const THROTTLE_SECONDS = 180;
 
+// --- 排程時刻（洛杉磯當地時間）---
+// 遊戲在洛杉磯午夜刷新：23:30 = 刷新前 30 分、00:00 = 刷新當下。
+// wrangler.toml 的 cron 只認 UTC，所以夏令／冬令的時間都排進去，再由這裡放行：
+//   crons = ["30 6,7 * * *", "0 7,8 * * *"]
+//   夏令 → 台灣 14:30、15:00；冬令 → 台灣 15:30、16:00
+const CRON_RUN_AT = new Set(["23:30", "00:00"]);
+
+function losAngelesTime(ms) {
+  return new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Los_Angeles",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23",
+  }).format(new Date(ms));
+}
+
 // --- IP rate limit（針對「密碼錯誤」次數，非成功觸發）---
 // 窗內累計失敗次數，達上限就擋。存在現成的 REFRESH_KV，不用開新資源。
 // 注意：KV 是最終一致，瞬間高併發可能有幾次 race 漏過去 —— 對「觸發重建」這種
@@ -74,7 +90,7 @@ async function rlClear(env, ip) {
 }
 
 // 觸發 GitHub Actions 的 workflow_dispatch，並做 KV 節流。
-// 手動刷新按鈕（POST /）跟 Cron Trigger（每 30 分鐘）都走這個函式，
+// 手動刷新按鈕（POST /）跟 Cron Trigger（刷新前 30 分、刷新當下）都走這個函式，
 // 節流用同一把 KV key，避免使用者手動按刷新時剛好跟排程撞在一起重複觸發。
 async function triggerGithubWorkflow(env) {
   const now = Date.now();
@@ -194,10 +210,17 @@ export default {
     return json({ ok: true, triggered_at: result.triggered_at });
   },
 
-  // Cron Trigger：由 wrangler.toml 的 [triggers] 設定觸發時間（例如每 30 分鐘）。
+  // Cron Trigger：由 wrangler.toml 的 [triggers] 設定觸發時間，非目標時刻的直接略過。
   // 比起 GitHub 自己的 schedule: cron（官方說明本身就有 ±幾分鐘誤差），
   // Cloudflare 的 Cron Trigger 準時很多，這裡直接呼叫跟手動刷新一樣的觸發邏輯。
   async scheduled(event, env, ctx) {
+    // 用排定時間而非 Date.now()，cron 晚幾秒啟動也不會比對失敗
+    const laTime = losAngelesTime(event.scheduledTime);
+    if (!CRON_RUN_AT.has(laTime)) {
+      console.log("cron skipped, LA time:", laTime);
+      return;
+    }
+
     ctx.waitUntil(
       triggerGithubWorkflow(env).then((result) => {
         console.log("cron trigger result:", JSON.stringify(result));

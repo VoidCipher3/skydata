@@ -24,4 +24,4 @@ id = "f6e1e79b163d42a7a1beaea3d3d2389a"
 # 對應 src/index.js 的 scheduled() handler。
 
 [triggers]
-crons = ['0 7 * * *']
+crons = ["30 6,7 * * *", "0 7,8 * * *"]
