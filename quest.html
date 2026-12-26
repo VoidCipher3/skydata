@@ -388,13 +388,13 @@
 
             if (candleText.includes("大蠟") || candleText.includes("大蜡") || candleText.includes("Treasure")) {
                 folder = "image/candle";
-                const match = candleText.match(/\((\d+)\)/);
+                const match = candleText.match(/-(\d+)/);   // 「雨林大蠟燭-2」
                 const idx = match ? match[1] : "1";
                 filename = `${realm}_${idx}.png`;
             } else if (candleText.includes("季蠟") || candleText.includes("季蜡") || candleText.includes("Season")) {
                 folder = "image/season_candle";
 
-                const matchGroup = candleText.match(/([a-zA-Z])組/) || candleText.match(/Season\s+([a-zA-Z])/i);
+                const matchGroup = candleText.match(/([a-zA-Z])[組组]/) || candleText.match(/group:([a-zA-Z])/i);
                 const group = matchGroup ? matchGroup[1].toLowerCase() : "a"; // 預設 a
                 const matchIndex = candleText.match(/-(\d+)/);
                 const idx = matchIndex ? matchIndex[1] : "1"; // 預設 1
@@ -424,9 +424,11 @@
                 const realCandles = data.tw.candles_today;
                 let apiRealmKey = "";
 
-                if (realCandles && realCandles.length > 0) {
+                // 清單裡大蠟燭與季蠟的順序不固定，要挑出大蠟燭再比對，不能直接拿第一筆
+                const bigCandle = (realCandles || []).find(c => c.includes("大蠟"));
+                if (bigCandle) {
                     for (const [name, key] of Object.entries(REALM_MAP_CN_TO_KEY)) {
-                        if (realCandles[0].includes(name)) { apiRealmKey = key; break; }
+                        if (bigCandle.includes(name)) { apiRealmKey = key; break; }
                     }
                 }
 
