@@ -24,7 +24,7 @@ jobs:
       - name: Install dependencies
         run: pip install requests
       - name: Fetch raw
-        uses: nick-fields/retry@v3
+        uses: nick-fields/retry@ce71cc2ab81d554ebbe88c79ab5975992d79ba08 # v3.0.2
         with:
           timeout_minutes: 8
           max_attempts: 3
@@ -41,7 +41,7 @@ jobs:
           LOGIN_HEADERS: ${{ secrets.LOGIN_HEADERS }}
 
       - name: Fetch image manifest
-        uses: nick-fields/retry@v3
+        uses: nick-fields/retry@ce71cc2ab81d554ebbe88c79ab5975992d79ba08 # v3.0.2
         with:
           timeout_minutes: 3
           max_attempts: 3
@@ -73,12 +73,12 @@ jobs:
 
       - name: Deploy Worker (site + API)
         if: github.ref == 'refs/heads/main'
-        uses: nick-fields/retry@v3
+        uses: nick-fields/retry@ce71cc2ab81d554ebbe88c79ab5975992d79ba08 # v3.0.2
         with:
           timeout_minutes: 5
           max_attempts: 3
           retry_wait_seconds: 20
-          command: cd worker && npx wrangler deploy
+          command: cd worker && npx --yes wrangler@4.171.1 deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -89,4 +89,5 @@ jobs:
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add data.json archive/ data/
           git commit -m "Update data & archive $(TZ='Asia/Taipei' date +%Y-%m-%d)" || exit 0
+          git pull --rebase --autostash
           git push
