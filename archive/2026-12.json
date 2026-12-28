@@ -949,5 +949,37 @@
             "Vault of Knowledge Treasure Candle-2",
             "Golden Wasteland Season Candle group:a-2"
         ]
+    },
+    "2026-12-28": {
+        "tw": [
+            "向一位玩家揮手",
+            "抓住禁閣之光",
+            "透過水母重新恢復能量",
+            "與祂們一起在星空下演奏吧"
+        ],
+        "candles_tw": [
+            "禁閣季蠟a組-2",
+            "雲野大蠟燭-3"
+        ],
+        "cn": [
+            "向一位玩家挥手",
+            "抓住禁阁之光",
+            "用水母重新恢复能量",
+            "与祂们一起在星空下演奏吧"
+        ],
+        "candles_cn": [
+            "禁阁季蜡a组-2",
+            "云野大蜡烛-3"
+        ],
+        "en": [
+            "Wave to a player",
+            "Catch the light in the Vault of Knowledge",
+            "Recharge your light from a jellyfish",
+            "Join them for their session under the stars"
+        ],
+        "candles_en": [
+            "Vault of Knowledge Season Candle group:a-2",
+            "Daylight Prairie Treasure Candle-3"
+        ]
     }
 }
