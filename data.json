@@ -1,78 +1,69 @@
 {
-    "updated_at": "2026-12-29 15:31:21 (GMT+8)",
+    "updated_at": "2026-12-29 16:00:56 (GMT+8)",
     "tw": {
         "title": "繁體中文",
-        "date_today": "2026-12-28",
-        "date_tomorrow": "2026-12-29",
+        "date_today": "2026-12-29",
+        "date_tomorrow": "2026-12-30",
         "quests_today": [
-            "向一位玩家揮手",
-            "抓住禁閣之光",
-            "透過水母重新恢復能量",
-            "與祂們一起在星空下演奏吧"
-        ],
-        "quests_tomorrow": [
             "重溫一位雲野先靈的記憶",
             "收集 30 道燭光",
             "在聖域群島乘坐一隻大光鰩",
             "拜訪聖域群島上遭受汙染的間歇泉"
         ],
-        "candles_today": [
-            "禁閣季蠟a組-2",
-            "雲野大蠟燭-3"
+        "quests_tomorrow": [
+            "和朋友擁抱",
+            "找到雨林的彩虹蠟燭",
+            "欣賞一下雨林小樹苗",
+            "淨化 10 處黑暗腐植"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "雨林大蠟燭-3",
             "雲野季蠟a組-1"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "cn": {
         "title": "简体中文",
-        "date_today": "2026-12-28",
-        "date_tomorrow": "2026-12-29",
+        "date_today": "2026-12-29",
+        "date_tomorrow": "2026-12-30",
         "quests_today": [
-            "向一位玩家挥手",
-            "抓住禁阁之光",
-            "用水母重新恢复能量",
-            "与祂们一起在星空下演奏吧"
-        ],
-        "quests_tomorrow": [
             "在云野中重温一位先灵的记忆",
             "收集 30 道烛光",
             "在圣域群岛乘坐一只大光鳐",
             "拜访圣域群岛上遭受污染的间歇泉"
         ],
-        "candles_today": [
-            "禁阁季蜡a组-2",
-            "云野大蜡烛-3"
+        "quests_tomorrow": [
+            "和朋友拥抱",
+            "在雨林找到彩虹蜡烛",
+            "坐赏雨林小树苗",
+            "净化 10 处黑暗腐植"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "雨林大蜡烛-3",
             "云野季蜡a组-1"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "en": {
         "title": "English",
-        "date_today": "2026-12-28",
-        "date_tomorrow": "2026-12-29",
+        "date_today": "2026-12-29",
+        "date_tomorrow": "2026-12-30",
         "quests_today": [
-            "Wave to a player",
-            "Catch the light in the Vault of Knowledge",
-            "Recharge your light from a jellyfish",
-            "Join them for their session under the stars"
-        ],
-        "quests_tomorrow": [
             "Relive a Spirit's memories in Daylight Prairie",
             "Collect 30 pieces of light",
             "Ride a giant manta in Sanctuary Islands",
             "Visit the polluted geyser in Sanctuary Islands"
         ],
-        "candles_today": [
-            "Vault of Knowledge Season Candle group:a-2",
-            "Daylight Prairie Treasure Candle-3"
+        "quests_tomorrow": [
+            "Hug a friend",
+            "Find the candles at the end of the rainbow in the Hidden Forest",
+            "Admire the sapling in the Hidden Forest for a short while",
+            "Melt 10 darkness"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "Hidden Forest Treasure Candle-3",
             "Daylight Prairie Season Candle group:a-1"
-        ]
+        ],
+        "candles_tomorrow": []
     }
 }

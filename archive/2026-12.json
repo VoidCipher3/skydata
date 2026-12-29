@@ -981,5 +981,37 @@
             "Vault of Knowledge Season Candle group:a-2",
             "Daylight Prairie Treasure Candle-3"
         ]
+    },
+    "2026-12-29": {
+        "tw": [
+            "重溫一位雲野先靈的記憶",
+            "收集 30 道燭光",
+            "在聖域群島乘坐一隻大光鰩",
+            "拜訪聖域群島上遭受汙染的間歇泉"
+        ],
+        "candles_tw": [
+            "雨林大蠟燭-3",
+            "雲野季蠟a組-1"
+        ],
+        "cn": [
+            "在云野中重温一位先灵的记忆",
+            "收集 30 道烛光",
+            "在圣域群岛乘坐一只大光鳐",
+            "拜访圣域群岛上遭受污染的间歇泉"
+        ],
+        "candles_cn": [
+            "雨林大蜡烛-3",
+            "云野季蜡a组-1"
+        ],
+        "en": [
+            "Relive a Spirit's memories in Daylight Prairie",
+            "Collect 30 pieces of light",
+            "Ride a giant manta in Sanctuary Islands",
+            "Visit the polluted geyser in Sanctuary Islands"
+        ],
+        "candles_en": [
+            "Hidden Forest Treasure Candle-3",
+            "Daylight Prairie Season Candle group:a-1"
+        ]
     }
 }
