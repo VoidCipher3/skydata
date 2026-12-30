@@ -1,8 +1,8 @@
 {
  "meta": {
-  "fetchedAt": 1798640876,
-  "builtAt": 1798640891,
-  "validUntil": 1798642685,
+  "fetchedAt": 1798645739,
+  "builtAt": 1798645741,
+  "validUntil": 1798647535,
   "baseTime": 1587366000
  },
  "items": [
@@ -24,7 +24,8 @@
    },
    "imageCandidates": [
     "outfit_neck_krilltie",
-    "UiOutfitNeckKrillTie"
+    "UiOutfitNeckKrillTie",
+    "CharSkyKid_Neck_KrillTie"
    ],
    "eventName": "global_fashion"
   },
@@ -570,7 +571,8 @@
    },
    "imageCandidates": [
     "outfit_prop_anniversarypopcorn",
-    "UiOutfitPropAnniversaryPopcorn"
+    "UiOutfitPropAnniversaryPopcorn",
+    "CharSkyKid_Prop_AnniversaryPopcorn"
    ],
    "eventName": "global_office_shop"
   },
@@ -614,7 +616,8 @@
    },
    "imageCandidates": [
     "outfit_wing_ap24bell",
-    "UiOutfitCapeAP24Bell"
+    "UiOutfitCapeAP24Bell",
+    "CharSkyKid_Wing_AP24Bell"
    ],
    "eventName": "season_24_tail"
   },
@@ -636,7 +639,8 @@
    },
    "imageCandidates": [
     "outfit_neck_ap24arms",
-    "UiOutfitNeckAP24Arms"
+    "UiOutfitNeckAP24Arms",
+    "CharSkyKid_Neck_AP24Arms"
    ],
    "eventName": "season_24"
   },
@@ -658,7 +662,8 @@
    },
    "imageCandidates": [
     "outfit_hat_ap24classicears",
-    "UiOutfitHatAP24ClassicEars"
+    "UiOutfitHatAP24ClassicEars",
+    "CharSkyKid_Hat_AP24ClassicEars"
    ],
    "eventName": "season_24"
   },
@@ -702,7 +707,8 @@
    },
    "imageCandidates": [
     "outfit_neck_ap24trianglescarf",
-    "UiOutfitNeckAP24TriangleScarf"
+    "UiOutfitNeckAP24TriangleScarf",
+    "CharSkyKid_Neck_AP24TriangleScarf"
    ],
    "eventName": "season_24"
   },
@@ -724,7 +730,8 @@
    },
    "imageCandidates": [
     "outfit_body_ap24triangle",
-    "UiOutfitBodyAP24Triangle"
+    "UiOutfitBodyAP24Triangle",
+    "CharSkyKid_Body_AP24Triangle"
    ],
    "eventName": "season_24"
   },
@@ -944,7 +951,8 @@
    },
    "imageCandidates": [
     "outfit_prop_ap27projector",
-    "UiOutfitPropAP27Projector"
+    "UiOutfitPropAP27Projector",
+    "CharSkyKid_Prop_AP27Projector"
    ],
    "eventName": "season_27_end_shop"
   },
@@ -966,11 +974,12 @@
     }
    ],
    "image": {
-    "name": "outfit_neck_ap31starry",
-    "url": null
+    "name": "CharSkyKid_Neck_AP31Starry",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP31Starry.png"
    },
    "imageCandidates": [
-    "outfit_neck_ap31starry"
+    "outfit_neck_ap31starry",
+    "CharSkyKid_Neck_AP31Starry"
    ],
    "eventName": "season_31_start_shop"
   },
@@ -992,11 +1001,12 @@
     }
    ],
    "image": {
-    "name": "outfit_wing_ap31starry",
-    "url": null
+    "name": "CharSkyKid_Wing_AP31Starry",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP31Starry.png"
    },
    "imageCandidates": [
-    "outfit_wing_ap31starry"
+    "outfit_wing_ap31starry",
+    "CharSkyKid_Wing_AP31Starry"
    ],
    "eventName": "season_31_start_shop"
   },
@@ -1013,11 +1023,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_mask_ap31starry",
-    "url": null
+    "name": "CharSkyKid_Mask_AP31Starry",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_AP31Starry.png"
    },
    "imageCandidates": [
-    "outfit_mask_ap31starry"
+    "outfit_mask_ap31starry",
+    "CharSkyKid_Mask_AP31Starry"
    ],
    "eventName": "season_31_start_shop"
   },
@@ -1034,11 +1045,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_horn_ap31starryearring",
-    "url": null
+    "name": "CharSkyKid_Horn_AP31StarryEarring",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_AP31StarryEarring.png"
    },
    "imageCandidates": [
-    "outfit_horn_ap31starryearring"
+    "outfit_horn_ap31starryearring",
+    "CharSkyKid_Horn_AP31StarryEarring"
    ],
    "eventName": "season_31_start_shop"
   },
@@ -1055,11 +1067,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_wing_wheat",
-    "url": null
+    "name": "CharSkyKid_Wing_AP31Wheat",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP31Wheat.png"
    },
    "imageCandidates": [
-    "outfit_wing_wheat"
+    "outfit_wing_wheat",
+    "CharSkyKid_Wing_AP31Wheat"
    ],
    "eventName": "season_31_start_shop"
   },
@@ -1076,11 +1089,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_prop_starryumbrella",
-    "url": null
+    "name": "CharSkyKid_Prop_AP31StarryUmbrella",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP31StarryUmbrella.png"
    },
    "imageCandidates": [
-    "outfit_prop_starryumbrella"
+    "outfit_prop_starryumbrella",
+    "CharSkyKid_Prop_AP31StarryUmbrella"
    ],
    "eventName": "season_31_end_shop"
   },
@@ -1102,7 +1116,8 @@
    },
    "imageCandidates": [
     "outfit_prop_ap32pearlboat",
-    "UiOutfitPropAP32PearlBoat"
+    "UiOutfitPropAP32PearlBoat",
+    "CharSkyKid_Prop_AP32PearlBoat"
    ],
    "eventName": null
   },
@@ -1124,7 +1139,8 @@
    },
    "imageCandidates": [
     "outfit_wing_none",
-    "UiOutfitCapeNone"
+    "UiOutfitCapeNone",
+    "CharSkyKid_Wing_None"
    ],
    "eventName": "global_wing_none"
   },
@@ -1163,8 +1179,8 @@
    "resetEvent": "gen_shop_daily_reset",
    "unlockRequires": [],
    "image": {
-    "name": "glow",
-    "url": null
+    "name": "UiMiscStarCluster",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/misc/other/UiMiscStarCluster.png"
    },
    "imageCandidates": [
     "glow",
@@ -1234,7 +1250,8 @@
    },
    "imageCandidates": [
     "outfit_prop_lantern",
-    "UiOutfitPropLantern"
+    "UiOutfitPropLantern",
+    "CharSkyKid_Prop_Lantern"
    ],
    "eventName": "global_weekend_shop"
   },
@@ -1889,11 +1906,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_wing_mischiefbatwing",
-    "url": null
+    "name": "CharSkyKid_Wing_MischiefBatWing",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_MischiefBatWing.png"
    },
    "imageCandidates": [
-    "outfit_wing_mischiefbatwing"
+    "outfit_wing_mischiefbatwing",
+    "CharSkyKid_Wing_MischiefBatWing"
    ],
    "eventName": "global_halloween"
   },
@@ -1910,11 +1928,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hat_mischiefmagichat",
-    "url": null
+    "name": "CharSkyKid_Hat_MischiefMagicHat",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_MischiefMagicHat.png"
    },
    "imageCandidates": [
-    "outfit_hat_mischiefmagichat"
+    "outfit_hat_mischiefmagichat",
+    "CharSkyKid_Hat_MischiefMagicHat"
    ],
    "eventName": "global_halloween"
   },
@@ -1931,11 +1950,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hair_mischiefcandy",
-    "url": null
+    "name": "CharSkyKid_Hair_MischiefCandy",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_MischiefCandy.png"
    },
    "imageCandidates": [
-    "outfit_hair_mischiefcandy"
+    "outfit_hair_mischiefcandy",
+    "CharSkyKid_Hair_MischiefCandy"
    ],
    "eventName": "global_halloween"
   },
@@ -1952,11 +1972,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_neck_mischiefcat",
-    "url": null
+    "name": "CharSkyKid_Neck_MischiefCat",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_MischiefCat.png"
    },
    "imageCandidates": [
-    "outfit_neck_mischiefcat"
+    "outfit_neck_mischiefcat",
+    "CharSkyKid_Neck_MischiefCat"
    ],
    "eventName": "global_halloween"
   },
@@ -1973,11 +1994,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_prop_mischiefwand",
-    "url": null
+    "name": "CharSkyKid_Prop_MischiefWand",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MischiefWand.png"
    },
    "imageCandidates": [
-    "outfit_prop_mischiefwand"
+    "outfit_prop_mischiefwand",
+    "CharSkyKid_Prop_MischiefWand"
    ],
    "eventName": "global_halloween"
   },
@@ -1994,11 +2016,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_body_mischiefmagicdress",
-    "url": null
+    "name": "CharSkyKid_Body_MischiefMagicDress",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_MischiefMagicDress.png"
    },
    "imageCandidates": [
-    "outfit_body_mischiefmagicdress"
+    "outfit_body_mischiefmagicdress",
+    "CharSkyKid_Body_MischiefMagicDress"
    ],
    "eventName": "global_halloween"
   },
@@ -2042,7 +2065,8 @@
    },
    "imageCandidates": [
     "outfit_wing_mischiefgoth",
-    "UiOutfitCapeMischiefGoth"
+    "UiOutfitCapeMischiefGoth",
+    "CharSkyKid_Wing_MischiefGoth"
    ],
    "eventName": "global_halloween"
   },
@@ -2064,7 +2088,8 @@
    },
    "imageCandidates": [
     "outfit_hat_mischiefleaf",
-    "UiOutfitHatMischiefLeaf"
+    "UiOutfitHatMischiefLeaf",
+    "CharSkyKid_Hat_MischiefLeaf"
    ],
    "eventName": "global_halloween"
   },
@@ -2086,7 +2111,8 @@
    },
    "imageCandidates": [
     "outfit_tail_mischiefcat",
-    "UiOutfitTailMischiefCat"
+    "UiOutfitTailMischiefCat",
+    "CharSkyKid_Tail_MischiefCat"
    ],
    "eventName": "global_halloween"
   },
@@ -2108,7 +2134,8 @@
    },
    "imageCandidates": [
     "outfit_hat_mischiefcatears",
-    "UiOutfitHatMischiefCatEars"
+    "UiOutfitHatMischiefCatEars",
+    "CharSkyKid_Hat_MischiefCatEars"
    ],
    "eventName": "global_halloween"
   },
@@ -2130,7 +2157,8 @@
    },
    "imageCandidates": [
     "outfit_hair_mischieffeatherhat",
-    "UiOutfitHairMischiefFeatherHat"
+    "UiOutfitHairMischiefFeatherHat",
+    "CharSkyKid_Hair_MischiefFeatherHat"
    ],
    "eventName": "global_halloween"
   },
@@ -2152,7 +2180,8 @@
    },
    "imageCandidates": [
     "outfit_mask_mischiefbeak",
-    "UiOutfitMaskMischiefBeak"
+    "UiOutfitMaskMischiefBeak",
+    "CharSkyKid_Mask_MischiefBeak"
    ],
    "eventName": "global_halloween"
   },
@@ -2196,7 +2225,8 @@
    },
    "imageCandidates": [
     "outfit_hair_spiderbun",
-    "UiOutfitHairSpiderBun"
+    "UiOutfitHairSpiderBun",
+    "CharSkyKid_Hair_SpiderBun"
    ],
    "eventName": "global_halloween"
   },
@@ -2240,7 +2270,8 @@
    },
    "imageCandidates": [
     "outfit_prop_mischiefbroom",
-    "UiOutfitPropMischiefBroom"
+    "UiOutfitPropMischiefBroom",
+    "CharSkyKid_Prop_MischiefBroom"
    ],
    "eventName": "global_halloween"
   },
@@ -2262,7 +2293,8 @@
    },
    "imageCandidates": [
     "outfit_wing_raven",
-    "UiOutfitCapeRaven"
+    "UiOutfitCapeRaven",
+    "CharSkyKid_Wing_Raven"
    ],
    "eventName": "global_halloween"
   },
@@ -2284,7 +2316,8 @@
    },
    "imageCandidates": [
     "outfit_body_goth",
-    "UiOutfitBodyGoth"
+    "UiOutfitBodyGoth",
+    "CharSkyKid_Body_Goth"
    ],
    "eventName": "global_halloween"
   },
@@ -2328,7 +2361,8 @@
    },
    "imageCandidates": [
     "outfit_mask_crabula",
-    "UiOutfitMaskCrabula"
+    "UiOutfitMaskCrabula",
+    "CharSkyKid_Mask_Crabula"
    ],
    "eventName": "global_halloween"
   },
@@ -2350,7 +2384,8 @@
    },
    "imageCandidates": [
     "outfit_horn_pumpkincrab",
-    "UiOutfitHornPumpkinCrab"
+    "UiOutfitHornPumpkinCrab",
+    "CharSkyKid_Horn_PumpkinCrab"
    ],
    "eventName": "global_halloween"
   },
@@ -2372,7 +2407,8 @@
    },
    "imageCandidates": [
     "outfit_wing_cobweb",
-    "UiOutfitCapeCobweb"
+    "UiOutfitCapeCobweb",
+    "CharSkyKid_Wing_Cobweb"
    ],
    "eventName": "global_halloween"
   },
@@ -2394,7 +2430,8 @@
    },
    "imageCandidates": [
     "outfit_wing_crabula",
-    "UiOutfitCapeCrabula"
+    "UiOutfitCapeCrabula",
+    "CharSkyKid_Wing_Crabula"
    ],
    "eventName": "global_halloween"
   },
@@ -2482,7 +2519,8 @@
    },
    "imageCandidates": [
     "outfit_prop_mischiefcat",
-    "UiOutfitPropDOM22Cat"
+    "UiOutfitPropDOM22Cat",
+    "CharSkyKid_Prop_MischiefCat"
    ],
    "eventName": "global_halloween"
   },
@@ -2592,7 +2630,8 @@
    },
    "imageCandidates": [
     "outfit_wing_bat",
-    "UiOutfitCapeBat"
+    "UiOutfitCapeBat",
+    "CharSkyKid_Wing_Bat"
    ],
    "eventName": "global_halloween"
   },
@@ -2702,7 +2741,8 @@
    },
    "imageCandidates": [
     "outfit_prop_mischiefpumpkin",
-    "UiOutfitPropMischiefPumpkin"
+    "UiOutfitPropMischiefPumpkin",
+    "CharSkyKid_Prop_MischiefPumpkin"
    ],
    "eventName": "global_halloween"
   },
@@ -2763,11 +2803,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_green",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorGreen",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorGreen.png"
    },
    "imageCandidates": [
-    "color_green"
+    "color_green",
+    "UiMenuSystemCurrencyColorGreen"
    ],
    "eventName": "global_halloween"
   },
@@ -2784,11 +2825,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_magenta",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorMagenta",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorMagenta.png"
    },
    "imageCandidates": [
-    "color_magenta"
+    "color_magenta",
+    "UiMenuSystemCurrencyColorMagenta"
    ],
    "eventName": "global_halloween"
   },
@@ -2805,11 +2847,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "global_halloween"
   },
@@ -2826,11 +2869,12 @@
    "resetEvent": "gen_shop_monthly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "event_candle_days_of_mischief",
-    "url": null
+    "name": "UiMenuEventCurrencyMischief",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/event/UiMenuEventCurrencyMischief.png"
    },
    "imageCandidates": [
-    "event_candle_days_of_mischief"
+    "event_candle_days_of_mischief",
+    "UiMenuEventCurrencyMischief"
    ],
    "eventName": "global_halloween"
   },
@@ -2847,11 +2891,12 @@
    "resetEvent": "gen_shop_monthly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "event_candle_days_of_mischief",
-    "url": null
+    "name": "UiMenuEventCurrencyMischief",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/event/UiMenuEventCurrencyMischief.png"
    },
    "imageCandidates": [
-    "event_candle_days_of_mischief"
+    "event_candle_days_of_mischief",
+    "UiMenuEventCurrencyMischief"
    ],
    "eventName": "global_halloween"
   },
@@ -4021,11 +4066,12 @@
    "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hat_feastsnowflake",
-    "url": null
+    "name": "CharSkyKid_Hat_FeastSnowflake",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_FeastSnowflake.png"
    },
    "imageCandidates": [
-    "outfit_hat_feastsnowflake"
+    "outfit_hat_feastsnowflake",
+    "CharSkyKid_Hat_FeastSnowflake"
    ],
    "eventName": "global_feast"
   },
@@ -4042,11 +4088,12 @@
    "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_wing_feastattirecape",
-    "url": null
+    "name": "CharSkyKid_Wing_FeastAttireCape",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_FeastAttireCape.png"
    },
    "imageCandidates": [
-    "outfit_wing_feastattirecape"
+    "outfit_wing_feastattirecape",
+    "CharSkyKid_Wing_FeastAttireCape"
    ],
    "eventName": "global_feast"
   },
@@ -4063,11 +4110,12 @@
    "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_body_feastattiretrousers",
-    "url": null
+    "name": "CharSkyKid_Body_FeastAttireTrousers",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FeastAttireTrousers.png"
    },
    "imageCandidates": [
-    "outfit_body_feastattiretrousers"
+    "outfit_body_feastattiretrousers",
+    "CharSkyKid_Body_FeastAttireTrousers"
    ],
    "eventName": "global_feast"
   },
@@ -4084,11 +4132,12 @@
    "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_wing_feastfurshawl",
-    "url": null
+    "name": "CharSkyKid_Wing_FeastFurShawl",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_FeastFurShawl.png"
    },
    "imageCandidates": [
-    "outfit_wing_feastfurshawl"
+    "outfit_wing_feastfurshawl",
+    "CharSkyKid_Wing_FeastFurShawl"
    ],
    "eventName": "global_feast"
   },
@@ -4105,11 +4154,12 @@
    "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_horn_yetiearmuffs",
-    "url": null
+    "name": "CharSkyKid_Horn_YetiEarMuffs",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_YetiEarMuffs.png"
    },
    "imageCandidates": [
-    "outfit_horn_yetiearmuffs"
+    "outfit_horn_yetiearmuffs",
+    "CharSkyKid_Horn_YetiEarMuffs"
    ],
    "eventName": "global_feast"
   },
@@ -4126,11 +4176,12 @@
    "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_neck_feastwreath",
-    "url": null
+    "name": "CharSkyKid_Neck_FeastWreath",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_FeastWreath.png"
    },
    "imageCandidates": [
-    "outfit_neck_feastwreath"
+    "outfit_neck_feastwreath",
+    "CharSkyKid_Neck_FeastWreath"
    ],
    "eventName": "global_feast"
   },
@@ -4152,7 +4203,8 @@
    },
    "imageCandidates": [
     "outfit_wing_feastscarf",
-    "UiOutfitCapeFeastScarf"
+    "UiOutfitCapeFeastScarf",
+    "CharSkyKid_Wing_FeastScarf"
    ],
    "eventName": "global_feast"
   },
@@ -4174,7 +4226,8 @@
    },
    "imageCandidates": [
     "outfit_hat_feastfurhat",
-    "UiOutfitHatFeastFurHat"
+    "UiOutfitHatFeastFurHat",
+    "CharSkyKid_Hat_FeastFurHat"
    ],
    "eventName": "global_feast"
   },
@@ -4196,7 +4249,8 @@
    },
    "imageCandidates": [
     "outfit_wing_feastfluffyshawl",
-    "UiOutfitCapeFeastFluffyShawl"
+    "UiOutfitCapeFeastFluffyShawl",
+    "CharSkyKid_Wing_FeastFluffyShawl"
    ],
    "eventName": "global_feast"
   },
@@ -4218,7 +4272,8 @@
    },
    "imageCandidates": [
     "outfit_body_feastcoat",
-    "UiOutfitBodyFeastCoat"
+    "UiOutfitBodyFeastCoat",
+    "CharSkyKid_Body_FeastCoat"
    ],
    "eventName": "global_feast"
   },
@@ -4240,7 +4295,8 @@
    },
    "imageCandidates": [
     "outfit_feet_feastlegwarmers",
-    "UiOutfitFeetFeastLegWarmers"
+    "UiOutfitFeetFeastLegWarmers",
+    "CharSkyKid_Feet_FeastLegWarmers"
    ],
    "eventName": "global_feast"
   },
@@ -4262,7 +4318,8 @@
    },
    "imageCandidates": [
     "outfit_hat_feastsnowman",
-    "UiOutfitHatFeastSnowman"
+    "UiOutfitHatFeastSnowman",
+    "CharSkyKid_Hat_FeastSnowman"
    ],
    "eventName": "global_feast"
   },
@@ -4284,7 +4341,8 @@
    },
    "imageCandidates": [
     "outfit_body_yellowpinafore",
-    "UiOutfitBodyYellowPinafore"
+    "UiOutfitBodyYellowPinafore",
+    "CharSkyKid_Body_YellowPinafore"
    ],
    "eventName": "global_feast"
   },
@@ -4306,7 +4364,8 @@
    },
    "imageCandidates": [
     "outfit_hair_frantic",
-    "UiOutfitHairFrantic"
+    "UiOutfitHairFrantic",
+    "CharSkyKid_Hair_Frantic"
    ],
    "eventName": "global_feast"
   },
@@ -4328,7 +4387,8 @@
    },
    "imageCandidates": [
     "outfit_hair_bluehare",
-    "UiOutfitHairBlueHare"
+    "UiOutfitHairBlueHare",
+    "CharSkyKid_Hair_BlueHare"
    ],
    "eventName": "global_feast"
   },
@@ -4350,7 +4410,8 @@
    },
    "imageCandidates": [
     "outfit_hat_bluebow",
-    "UiOutfitHatBlueBow"
+    "UiOutfitHatBlueBow",
+    "CharSkyKid_Hat_BlueBow"
    ],
    "eventName": "global_feast"
   },
@@ -4372,7 +4433,8 @@
    },
    "imageCandidates": [
     "outfit_hat_stackedhat",
-    "UiOutfitHatStackedHat"
+    "UiOutfitHatStackedHat",
+    "CharSkyKid_Hat_StackedHat"
    ],
    "eventName": "global_feast"
   },
@@ -4394,7 +4456,8 @@
    },
    "imageCandidates": [
     "outfit_prop_teabath",
-    "UiOutfitPropTeaBath"
+    "UiOutfitPropTeaBath",
+    "CharSkyKid_Prop_TeaBath"
    ],
    "eventName": "global_feast"
   },
@@ -4416,7 +4479,8 @@
    },
    "imageCandidates": [
     "outfit_prop_crabbitportal",
-    "UiOutfitPropCrabbitPortal"
+    "UiOutfitPropCrabbitPortal",
+    "CharSkyKid_Prop_CrabbitPortal"
    ],
    "eventName": "global_feast"
   },
@@ -4526,7 +4590,8 @@
    },
    "imageCandidates": [
     "outfit_feet_yetiboots",
-    "UiOutfitFeetYetiBoots"
+    "UiOutfitFeetYetiBoots",
+    "CharSkyKid_Feet_YetiBoots"
    ],
    "eventName": "global_feast"
   },
@@ -4548,7 +4613,8 @@
    },
    "imageCandidates": [
     "outfit_prop_snowboard",
-    "UiOutfitPropSnowboard"
+    "UiOutfitPropSnowboard",
+    "CharSkyKid_Prop_Snowboard"
    ],
    "eventName": "global_feast"
   },
@@ -4570,7 +4636,8 @@
    },
    "imageCandidates": [
     "outfit_wing_winterpuffer",
-    "UiOutfitCapeWinterPuffer"
+    "UiOutfitCapeWinterPuffer",
+    "CharSkyKid_Wing_WinterPuffer"
    ],
    "eventName": "global_feast"
   },
@@ -4680,7 +4747,8 @@
    },
    "imageCandidates": [
     "outfit_prop_snowglobe",
-    "UiOutfitPropSnowGlobe"
+    "UiOutfitPropSnowGlobe",
+    "CharSkyKid_Prop_SnowGlobe"
    ],
    "eventName": "global_feast"
   },
@@ -4746,7 +4814,8 @@
    },
    "imageCandidates": [
     "outfit_neck_xmas",
-    "UiOutfitNeckXmas"
+    "UiOutfitNeckXmas",
+    "CharSkyKid_Neck_Xmas"
    ],
    "eventName": "global_feast"
   },
@@ -4768,7 +4837,8 @@
    },
    "imageCandidates": [
     "outfit_hair_xmas",
-    "UiOutfitHairSantaHat"
+    "UiOutfitHairSantaHat",
+    "CharSkyKid_Hair_Xmas"
    ],
    "eventName": "global_feast"
   },
@@ -4790,7 +4860,8 @@
    },
    "imageCandidates": [
     "outfit_wing_xmas",
-    "UiOutfitCapeSanta"
+    "UiOutfitCapeSanta",
+    "CharSkyKid_Wing_Xmas"
    ],
    "eventName": "global_feast"
   },
@@ -4812,7 +4883,8 @@
    },
    "imageCandidates": [
     "outfit_prop_tablexmas",
-    "UiOutfitPropChairXmas"
+    "UiOutfitPropChairXmas",
+    "CharSkyKid_Prop_TableXmas"
    ],
    "eventName": "global_feast"
   },
@@ -4834,7 +4906,8 @@
    },
    "imageCandidates": [
     "outfit_wing_snowflake",
-    "UiOutfitCapeSnowflake"
+    "UiOutfitCapeSnowflake",
+    "CharSkyKid_Wing_Snowflake"
    ],
    "eventName": "global_feast"
   },
@@ -4851,11 +4924,12 @@
    "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
-    "name": "color_blue",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlue",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlue.png"
    },
    "imageCandidates": [
-    "color_blue"
+    "color_blue",
+    "UiMenuSystemCurrencyColorBlue"
    ],
    "eventName": "global_feast"
   },
@@ -4872,11 +4946,12 @@
    "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
-    "name": "color_magenta",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorMagenta",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorMagenta.png"
    },
    "imageCandidates": [
-    "color_magenta"
+    "color_magenta",
+    "UiMenuSystemCurrencyColorMagenta"
    ],
    "eventName": "global_feast"
   },
@@ -4893,11 +4968,12 @@
    "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "global_feast"
   },
@@ -4914,11 +4990,12 @@
    "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "global_feast"
   },
@@ -4957,11 +5034,12 @@
    "resetEvent": "gen_shop_monthly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "event_candle_days_of_feast",
-    "url": null
+    "name": "UiMenuEventCurrencyFeast",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/event/UiMenuEventCurrencyFeast.png"
    },
    "imageCandidates": [
-    "event_candle_days_of_feast"
+    "event_candle_days_of_feast",
+    "UiMenuEventCurrencyFeast"
    ],
    "eventName": "global_feast"
   },
@@ -4978,11 +5056,12 @@
    "resetEvent": "gen_shop_monthly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "event_candle_days_of_feast",
-    "url": null
+    "name": "UiMenuEventCurrencyFeast",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/event/UiMenuEventCurrencyFeast.png"
    },
    "imageCandidates": [
-    "event_candle_days_of_feast"
+    "event_candle_days_of_feast",
+    "UiMenuEventCurrencyFeast"
    ],
    "eventName": "global_feast"
   },
@@ -5527,7 +5606,8 @@
    },
    "imageCandidates": [
     "outfit_prop_pillowxmas",
-    "UiOutfitPropWinterPillow"
+    "UiOutfitPropWinterPillow",
+    "CharSkyKid_Prop_PillowXmas"
    ],
    "eventName": "global_feast"
   },
@@ -5544,11 +5624,12 @@
    "resetEvent": "gen_shop_yearly_reset_delay",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_prop_skykidplush",
-    "url": null
+    "name": "CharSkyKid_Prop_SkykidPlushie",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SkykidPlushie.png"
    },
    "imageCandidates": [
-    "outfit_prop_skykidplush"
+    "outfit_prop_skykidplush",
+    "CharSkyKid_Prop_SkykidPlushie"
    ],
    "eventName": "global_feast"
   },
@@ -5570,7 +5651,8 @@
    },
    "imageCandidates": [
     "outfit_prop_birthdayoreo",
-    "UiOutfitPropBirthdayOreo"
+    "UiOutfitPropBirthdayOreo",
+    "CharSkyKid_Prop_BirthdayOreo"
    ],
    "eventName": "global_feast"
   },
@@ -5636,7 +5718,8 @@
    },
    "imageCandidates": [
     "outfit_prop_heartplush",
-    "UiOutfitPropHeartPlush"
+    "UiOutfitPropHeartPlush",
+    "CharSkyKid_Prop_HeartPlush"
    ],
    "eventName": "global_feast"
   },
@@ -6065,7 +6148,8 @@
    },
    "imageCandidates": [
     "outfit_horn_fortuneglasses",
-    "UiOutfitHornFortuneGlasses"
+    "UiOutfitHornFortuneGlasses",
+    "CharSkyKid_Horn_FortuneGlasses"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6087,7 +6171,8 @@
    },
    "imageCandidates": [
     "outfit_hair_fortuneponytail",
-    "UiOutfitHairFortunePonytail"
+    "UiOutfitHairFortunePonytail",
+    "CharSkyKid_Hair_FortunePonytail"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6109,7 +6194,8 @@
    },
    "imageCandidates": [
     "outfit_body_fortunepaneldress",
-    "UiOutfitBodyFortunePanelDress"
+    "UiOutfitBodyFortunePanelDress",
+    "CharSkyKid_Body_FortunePanelDress"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6131,7 +6217,8 @@
    },
    "imageCandidates": [
     "outfit_prop_fortunepony",
-    "UiOutfitPropFortunePony"
+    "UiOutfitPropFortunePony",
+    "CharSkyKid_Prop_FortunePony"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6153,7 +6240,8 @@
    },
    "imageCandidates": [
     "outfit_wing_fortunehorse",
-    "UiOutfitCapeFortuneHorse"
+    "UiOutfitCapeFortuneHorse",
+    "CharSkyKid_Wing_FortuneHorse"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6175,7 +6263,8 @@
    },
    "imageCandidates": [
     "outfit_mask_fortunehorse",
-    "UiOutfitMaskFortuneHorse"
+    "UiOutfitMaskFortuneHorse",
+    "CharSkyKid_Mask_FortuneHorse"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6285,7 +6374,8 @@
    },
    "imageCandidates": [
     "outfit_hair_fortunesnake",
-    "UiOutfitHairFortuneSnake"
+    "UiOutfitHairFortuneSnake",
+    "CharSkyKid_Hair_FortuneSnake"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6307,7 +6397,8 @@
    },
    "imageCandidates": [
     "outfit_wing_fortunesnake",
-    "UiOutfitCapeFortuneSnake"
+    "UiOutfitCapeFortuneSnake",
+    "CharSkyKid_Wing_FortuneSnake"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6329,7 +6420,8 @@
    },
    "imageCandidates": [
     "outfit_prop_fortunefan",
-    "UiOutfitPropFortuneFan"
+    "UiOutfitPropFortuneFan",
+    "CharSkyKid_Prop_FortuneFan"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6351,7 +6443,8 @@
    },
    "imageCandidates": [
     "outfit_mask_fortunesnake",
-    "UiOutfitMaskFortuneSnake"
+    "UiOutfitMaskFortuneSnake",
+    "CharSkyKid_Mask_FortuneSnake"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6373,7 +6466,8 @@
    },
    "imageCandidates": [
     "outfit_body_fortunesnake",
-    "UiOutfitBodyFortuneSnake"
+    "UiOutfitBodyFortuneSnake",
+    "CharSkyKid_Body_FortuneSnake"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6483,7 +6577,8 @@
    },
    "imageCandidates": [
     "outfit_hair_doublebun",
-    "UiOutfitHairDoubleBun"
+    "UiOutfitHairDoubleBun",
+    "CharSkyKid_Hair_DoubleBun"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6505,7 +6600,8 @@
    },
    "imageCandidates": [
     "outfit_horn_orange",
-    "UiOutfitHornOrange"
+    "UiOutfitHornOrange",
+    "CharSkyKid_Horn_Orange"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6527,7 +6623,8 @@
    },
    "imageCandidates": [
     "outfit_wing_fortune",
-    "UiOutfitCapeFortune"
+    "UiOutfitCapeFortune",
+    "CharSkyKid_Wing_Fortune"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6549,7 +6646,8 @@
    },
    "imageCandidates": [
     "outfit_hair_woolhat",
-    "UiOutfitHairWoolHat"
+    "UiOutfitHairWoolHat",
+    "CharSkyKid_Hair_WoolHat"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6571,7 +6669,8 @@
    },
    "imageCandidates": [
     "outfit_mask_redface",
-    "UiOutfitMaskRedFace"
+    "UiOutfitMaskRedFace",
+    "CharSkyKid_Mask_RedFace"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6593,7 +6692,8 @@
    },
    "imageCandidates": [
     "outfit_mask_ox",
-    "UiOutfitMaskOx"
+    "UiOutfitMaskOx",
+    "CharSkyKid_Mask_Ox"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6615,7 +6715,8 @@
    },
    "imageCandidates": [
     "outfit_hair_liondance",
-    "UiOutfitHairLionDance"
+    "UiOutfitHairLionDance",
+    "CharSkyKid_Hair_LionDance"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6637,7 +6738,8 @@
    },
    "imageCandidates": [
     "outfit_mask_fortunerabbit",
-    "UiOutfitMaskDOF23Rabbit"
+    "UiOutfitMaskDOF23Rabbit",
+    "CharSkyKid_Mask_FortuneRabbit"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6681,7 +6783,8 @@
    },
    "imageCandidates": [
     "outfit_prop_fortuneumbrella",
-    "UiOutfitPropDOF23Umbrella"
+    "UiOutfitPropDOF23Umbrella",
+    "CharSkyKid_Prop_FortuneUmbrella"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6725,7 +6828,8 @@
    },
    "imageCandidates": [
     "outfit_body_fortunedragonrobe",
-    "UiOutfitBodyFortuneDragonRobe"
+    "UiOutfitBodyFortuneDragonRobe",
+    "CharSkyKid_Body_FortuneDragonRobe"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6769,7 +6873,8 @@
    },
    "imageCandidates": [
     "outfit_wing_fortunedragon",
-    "UiOutfitCapeFortuneDragon"
+    "UiOutfitCapeFortuneDragon",
+    "CharSkyKid_Wing_FortuneDragon"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -6791,7 +6896,8 @@
    },
    "imageCandidates": [
     "outfit_prop_fortunedrum",
-    "UiOutfitPropFortuneDrum"
+    "UiOutfitPropFortuneDrum",
+    "CharSkyKid_Prop_FortuneDrum"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -7048,11 +7154,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_red",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorRed",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorRed.png"
    },
    "imageCandidates": [
-    "color_red"
+    "color_red",
+    "UiMenuSystemCurrencyColorRed"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -7069,11 +7176,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_random",
-    "url": null
+    "name": "UiMenuLootBoxDye",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/loot/UiMenuLootBoxDye.png"
    },
    "imageCandidates": [
-    "color_random"
+    "color_random",
+    "UiMenuLootBoxDye"
    ],
    "eventName": "global_daysoffortune"
   },
@@ -7139,7 +7247,8 @@
    },
    "imageCandidates": [
     "outfit_mask_childrenwhiteeyelash",
-    "UiOutfitMaskChildrenWhiteEyelash"
+    "UiOutfitMaskChildrenWhiteEyelash",
+    "CharSkyKid_Mask_ChildrenWhiteEyelash"
    ],
    "eventName": "global_camping"
   },
@@ -7161,7 +7270,8 @@
    },
    "imageCandidates": [
     "outfit_hat_crystalhearts",
-    "UiOutfitHatCrystalHearts"
+    "UiOutfitHatCrystalHearts",
+    "CharSkyKid_Hat_CrystalHearts"
    ],
    "eventName": "global_daysoflove"
   },
@@ -7183,7 +7293,8 @@
    },
    "imageCandidates": [
     "outfit_hair_purplebraids",
-    "UiOutfitHairPurpleBraids"
+    "UiOutfitHairPurpleBraids",
+    "CharSkyKid_Hair_PurpleBraids"
    ],
    "eventName": "global_daysoflove"
   },
@@ -7205,7 +7316,8 @@
    },
    "imageCandidates": [
     "outfit_hair_meteorpigtails",
-    "UiOutfitHairMeteorPigtails"
+    "UiOutfitHairMeteorPigtails",
+    "CharSkyKid_Hair_MeteorPigtails"
    ],
    "eventName": "global_daysoflove"
   },
@@ -7227,7 +7339,8 @@
    },
    "imageCandidates": [
     "outfit_prop_meteorheart",
-    "UiOutfitPropMeteorHeart"
+    "UiOutfitPropMeteorHeart",
+    "CharSkyKid_Prop_MeteorHeart"
    ],
    "eventName": "global_daysoflove"
   },
@@ -7249,7 +7362,8 @@
    },
    "imageCandidates": [
     "outfit_wing_meteor",
-    "UiOutfitCapeMeteor"
+    "UiOutfitCapeMeteor",
+    "CharSkyKid_Wing_Meteor"
    ],
    "eventName": "global_daysoflove"
   },
@@ -7293,7 +7407,8 @@
    },
    "imageCandidates": [
     "outfit_prop_heartplush",
-    "UiOutfitPropHeartPlush"
+    "UiOutfitPropHeartPlush",
+    "CharSkyKid_Prop_HeartPlush"
    ],
    "eventName": "global_daysoflove"
   },
@@ -7337,7 +7452,8 @@
    },
    "imageCandidates": [
     "outfit_prop_flowerarch",
-    "UiOutfitPropDOL23FlowerArch"
+    "UiOutfitPropDOL23FlowerArch",
+    "CharSkyKid_Prop_FlowerArch"
    ],
    "eventName": "global_daysoflove"
   },
@@ -7359,7 +7475,8 @@
    },
    "imageCandidates": [
     "outfit_neck_bow",
-    "UiOutfitNeckDOL23Bow"
+    "UiOutfitNeckDOL23Bow",
+    "CharSkyKid_Neck_Bow"
    ],
    "eventName": "global_daysoflove"
   },
@@ -7381,7 +7498,8 @@
    },
    "imageCandidates": [
     "outfit_prop_seesaw",
-    "UiOutfitPropSeesaw"
+    "UiOutfitPropSeesaw",
+    "CharSkyKid_Prop_Seesaw"
    ],
    "eventName": "global_daysoflove"
   },
@@ -7403,7 +7521,8 @@
    },
    "imageCandidates": [
     "outfit_prop_swing",
-    "UiOutfitPropSwing"
+    "UiOutfitPropSwing",
+    "CharSkyKid_Prop_Swing"
    ],
    "eventName": "global_daysoflove"
   },
@@ -7425,7 +7544,8 @@
    },
    "imageCandidates": [
     "outfit_mask_rose",
-    "UiOutfitMaskRose"
+    "UiOutfitMaskRose",
+    "CharSkyKid_Mask_Rose"
    ],
    "eventName": "global_daysoflove"
   },
@@ -7596,11 +7716,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_body_treasuredress",
-    "url": null
+    "name": "CharSkyKid_Body_TreasureDress",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_TreasureDress.png"
    },
    "imageCandidates": [
-    "outfit_body_treasuredress"
+    "outfit_body_treasuredress",
+    "CharSkyKid_Body_TreasureDress"
    ],
    "eventName": "global_treasure"
   },
@@ -7617,11 +7738,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hair_treasurebandanalong",
-    "url": null
+    "name": "CharSkyKid_Hair_TreasureBandanaLong",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_TreasureBandanaLong.png"
    },
    "imageCandidates": [
-    "outfit_hair_treasurebandanalong"
+    "outfit_hair_treasurebandanalong",
+    "CharSkyKid_Hair_TreasureBandanaLong"
    ],
    "eventName": "global_treasure"
   },
@@ -7638,11 +7760,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hat_treasurepirate",
-    "url": null
+    "name": "CharSkyKid_Hat_TreasurePirate",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_TreasurePirate.png"
    },
    "imageCandidates": [
-    "outfit_hat_treasurepirate"
+    "outfit_hat_treasurepirate",
+    "CharSkyKid_Hat_TreasurePirate"
    ],
    "eventName": "global_treasure"
   },
@@ -7659,11 +7782,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_neck_crabbandana",
-    "url": null
+    "name": "CharSkyKid_Neck_CrabBandana",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_CrabBandana.png"
    },
    "imageCandidates": [
-    "outfit_neck_crabbandana"
+    "outfit_neck_crabbandana",
+    "CharSkyKid_Neck_CrabBandana"
    ],
    "eventName": "global_treasure"
   },
@@ -7680,11 +7804,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_wing_treasurecoin",
-    "url": null
+    "name": "CharSkyKid_Wing_TreasureCoin",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TreasureCoin.png"
    },
    "imageCandidates": [
-    "outfit_wing_treasurecoin"
+    "outfit_wing_treasurecoin",
+    "CharSkyKid_Wing_TreasureCoin"
    ],
    "eventName": "global_treasure"
   },
@@ -7706,7 +7831,8 @@
    },
    "imageCandidates": [
     "outfit_body_treasurepants",
-    "UiOutfitBodyTreasurePants"
+    "UiOutfitBodyTreasurePants",
+    "CharSkyKid_Body_TreasurePants"
    ],
    "eventName": "global_treasure"
   },
@@ -7728,7 +7854,8 @@
    },
    "imageCandidates": [
     "outfit_feet_treasureboots",
-    "UiOutfitFeetTreasureBoots"
+    "UiOutfitFeetTreasureBoots",
+    "CharSkyKid_Feet_TreasureBoots"
    ],
    "eventName": "global_treasure"
   },
@@ -7750,7 +7877,8 @@
    },
    "imageCandidates": [
     "outfit_mask_treasureeyepatch",
-    "UiOutfitMaskTreasureEyePatch"
+    "UiOutfitMaskTreasureEyePatch",
+    "CharSkyKid_Mask_TreasureEyePatch"
    ],
    "eventName": "global_treasure"
   },
@@ -7772,7 +7900,8 @@
    },
    "imageCandidates": [
     "outfit_prop_treasureshovel",
-    "UiOutfitPropTreasureShovel"
+    "UiOutfitPropTreasureShovel",
+    "CharSkyKid_Prop_TreasureShovel"
    ],
    "eventName": "global_treasure"
   },
@@ -7833,11 +7962,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "global_treasure"
   },
@@ -7854,11 +7984,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "global_treasure"
   },
@@ -7875,11 +8006,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_yellow",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorYellow",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorYellow.png"
    },
    "imageCandidates": [
-    "color_yellow"
+    "color_yellow",
+    "UiMenuSystemCurrencyColorYellow"
    ],
    "eventName": "global_treasure"
   },
@@ -7922,7 +8054,8 @@
    },
    "imageCandidates": [
     "outfit_hat_fascinator",
-    "UiOutfitHornFascinator"
+    "UiOutfitHornFascinator",
+    "CharSkyKid_Hat_Fascinator"
    ],
    "eventName": "global_fashion"
   },
@@ -7993,11 +8126,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_body_bloomsunflowerdress",
-    "url": null
+    "name": "CharSkyKid_Body_BloomSunflowerDress",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_BloomSunflowerDress.png"
    },
    "imageCandidates": [
-    "outfit_body_bloomsunflowerdress"
+    "outfit_body_bloomsunflowerdress",
+    "CharSkyKid_Body_BloomSunflowerDress"
    ],
    "eventName": "global_bloom"
   },
@@ -8014,11 +8148,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_wing_bloomsunflower",
-    "url": null
+    "name": "CharSkyKid_Wing_BloomSunflower",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_BloomSunflower.png"
    },
    "imageCandidates": [
-    "outfit_wing_bloomsunflower"
+    "outfit_wing_bloomsunflower",
+    "CharSkyKid_Wing_BloomSunflower"
    ],
    "eventName": "global_bloom"
   },
@@ -8035,11 +8170,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hair_bloomsunflowerbandana",
-    "url": null
+    "name": "CharSkyKid_Hair_BloomSunflowerBandana",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_BloomSunflowerBandana.png"
    },
    "imageCandidates": [
-    "outfit_hair_bloomsunflowerbandana"
+    "outfit_hair_bloomsunflowerbandana",
+    "CharSkyKid_Hair_BloomSunflowerBandana"
    ],
    "eventName": "global_bloom"
   },
@@ -8056,11 +8192,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_prop_bloomsunflowerumbrella",
-    "url": null
+    "name": "CharSkyKid_Prop_BloomSunflowerUmbrella",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_BloomSunflowerUmbrella.png"
    },
    "imageCandidates": [
-    "outfit_prop_bloomsunflowerumbrella"
+    "outfit_prop_bloomsunflowerumbrella",
+    "CharSkyKid_Prop_BloomSunflowerUmbrella"
    ],
    "eventName": "global_bloom"
   },
@@ -8077,11 +8214,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_horn_bloomsunflowerearring",
-    "url": null
+    "name": "CharSkyKid_Horn_BloomSunflowerEarring",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_BloomSunflowerEarring.png"
    },
    "imageCandidates": [
-    "outfit_horn_bloomsunflowerearring"
+    "outfit_horn_bloomsunflowerearring",
+    "CharSkyKid_Horn_BloomSunflowerEarring"
    ],
    "eventName": "global_bloom"
   },
@@ -8098,11 +8236,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_body_bloomgreentunic",
-    "url": null
+    "name": "CharSkyKid_Body_BloomGreenTunic",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_BloomGreenTunic.png"
    },
    "imageCandidates": [
-    "outfit_body_bloomgreentunic"
+    "outfit_body_bloomgreentunic",
+    "CharSkyKid_Body_BloomGreenTunic"
    ],
    "eventName": "global_bloom"
   },
@@ -8124,7 +8263,8 @@
    },
    "imageCandidates": [
     "outfit_hair_rosebraid",
-    "UiOutfitHairRoseBraid"
+    "UiOutfitHairRoseBraid",
+    "CharSkyKid_Hair_RoseBraid"
    ],
    "eventName": "global_bloom"
   },
@@ -8146,7 +8286,8 @@
    },
    "imageCandidates": [
     "outfit_mask_rosepetals",
-    "UiOutfitMaskRosePetals"
+    "UiOutfitMaskRosePetals",
+    "CharSkyKid_Mask_RosePetals"
    ],
    "eventName": "global_bloom"
   },
@@ -8168,7 +8309,8 @@
    },
    "imageCandidates": [
     "outfit_prop_rosejar",
-    "UiOutfitPropRoseJar"
+    "UiOutfitPropRoseJar",
+    "CharSkyKid_Prop_RoseJar"
    ],
    "eventName": "global_bloom"
   },
@@ -8190,7 +8332,8 @@
    },
    "imageCandidates": [
     "outfit_wing_rosepattern",
-    "UiOutfitCapeRosePattern"
+    "UiOutfitCapeRosePattern",
+    "CharSkyKid_Wing_RosePattern"
    ],
    "eventName": "global_bloom"
   },
@@ -8322,7 +8465,8 @@
    },
    "imageCandidates": [
     "outfit_prop_butterflyfountain",
-    "UiOutfitPropButterflyFountain"
+    "UiOutfitPropButterflyFountain",
+    "CharSkyKid_Prop_ButterflyFountain"
    ],
    "eventName": "global_bloom"
   },
@@ -8344,7 +8488,8 @@
    },
    "imageCandidates": [
     "outfit_body_gardener",
-    "UiOutfitBodyGardener"
+    "UiOutfitBodyGardener",
+    "CharSkyKid_Body_Gardener"
    ],
    "eventName": "global_bloom"
   },
@@ -8366,7 +8511,8 @@
    },
    "imageCandidates": [
     "outfit_wing_tulip",
-    "UiOutfitCapeTulip"
+    "UiOutfitCapeTulip",
+    "CharSkyKid_Wing_Tulip"
    ],
    "eventName": "global_bloom"
   },
@@ -8410,7 +8556,8 @@
    },
    "imageCandidates": [
     "outfit_prop_lilyumbrella",
-    "UiOutfitPropLilyUmbrella"
+    "UiOutfitPropLilyUmbrella",
+    "CharSkyKid_Prop_LilyUmbrella"
    ],
    "eventName": "global_bloom"
   },
@@ -8432,7 +8579,8 @@
    },
    "imageCandidates": [
     "outfit_wing_callalily",
-    "UiOutfitWingCallaLily"
+    "UiOutfitWingCallaLily",
+    "CharSkyKid_Wing_CallaLily"
    ],
    "eventName": "global_bloom"
   },
@@ -8454,7 +8602,8 @@
    },
    "imageCandidates": [
     "outfit_hair_callalily",
-    "UiOutfitHairCallaLily"
+    "UiOutfitHairCallaLily",
+    "CharSkyKid_Hair_CallaLily"
    ],
    "eventName": "global_bloom"
   },
@@ -8476,7 +8625,8 @@
    },
    "imageCandidates": [
     "outfit_hair_bloomspiky",
-    "UiOutfitHairBloomSpiky"
+    "UiOutfitHairBloomSpiky",
+    "CharSkyKid_Hair_BloomSpiky"
    ],
    "eventName": "global_bloom"
   },
@@ -8493,11 +8643,12 @@
    "resetEvent": "gen_shop_monthly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "event_candle_days_of_bloom",
-    "url": null
+    "name": "UiMenuEventCurrencyBloom",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/event/UiMenuEventCurrencyBloom.png"
    },
    "imageCandidates": [
-    "event_candle_days_of_bloom"
+    "event_candle_days_of_bloom",
+    "UiMenuEventCurrencyBloom"
    ],
    "eventName": "global_bloom"
   },
@@ -8514,11 +8665,12 @@
    "resetEvent": "gen_shop_monthly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "event_candle_days_of_bloom",
-    "url": null
+    "name": "UiMenuEventCurrencyBloom",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/event/UiMenuEventCurrencyBloom.png"
    },
    "imageCandidates": [
-    "event_candle_days_of_bloom"
+    "event_candle_days_of_bloom",
+    "UiMenuEventCurrencyBloom"
    ],
    "eventName": "global_bloom"
   },
@@ -8535,11 +8687,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_yellow",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorYellow",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorYellow.png"
    },
    "imageCandidates": [
-    "color_yellow"
+    "color_yellow",
+    "UiMenuSystemCurrencyColorYellow"
    ],
    "eventName": "global_bloom"
   },
@@ -8556,11 +8709,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_green",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorGreen",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorGreen.png"
    },
    "imageCandidates": [
-    "color_green"
+    "color_green",
+    "UiMenuSystemCurrencyColorGreen"
    ],
    "eventName": "global_bloom"
   },
@@ -8577,11 +8731,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "global_bloom"
   },
@@ -9107,7 +9262,8 @@
    },
    "imageCandidates": [
     "outfit_wing_ivorybow",
-    "UiOutfitCapeIvoryBow"
+    "UiOutfitCapeIvoryBow",
+    "CharSkyKid_Wing_IvoryBow"
    ],
    "eventName": "global_cafe"
   },
@@ -9129,7 +9285,8 @@
    },
    "imageCandidates": [
     "outfit_neck_pastrybow",
-    "UiOutfitNeckPastryBow"
+    "UiOutfitNeckPastryBow",
+    "CharSkyKid_Neck_PastryBow"
    ],
    "eventName": "global_cafe"
   },
@@ -9217,7 +9374,8 @@
    },
    "imageCandidates": [
     "outfit_hair_pastryshort",
-    "UiOutfitHairPastryShort"
+    "UiOutfitHairPastryShort",
+    "CharSkyKid_Hair_PastryShort"
    ],
    "eventName": "global_cafe"
   },
@@ -9239,7 +9397,8 @@
    },
    "imageCandidates": [
     "outfit_prop_pastryplush",
-    "UiOutfitPropPastryPlush"
+    "UiOutfitPropPastryPlush",
+    "CharSkyKid_Prop_PastryPlush"
    ],
    "eventName": "global_cafe"
   },
@@ -9261,7 +9420,8 @@
    },
    "imageCandidates": [
     "outfit_wing_pastrycloud",
-    "UiOutfitCapePastryCloud"
+    "UiOutfitCapePastryCloud",
+    "CharSkyKid_Wing_PastryCloud"
    ],
    "eventName": "global_cafe"
   },
@@ -9283,7 +9443,8 @@
    },
    "imageCandidates": [
     "outfit_hair_ivoryhat",
-    "UiOutfitHairIvoryHat"
+    "UiOutfitHairIvoryHat",
+    "CharSkyKid_Hair_IvoryHat"
    ],
    "eventName": "global_cafe"
   },
@@ -9305,7 +9466,8 @@
    },
    "imageCandidates": [
     "outfit_body_ivoryoveralls",
-    "UiOutfitBodyIvoryOveralls"
+    "UiOutfitBodyIvoryOveralls",
+    "CharSkyKid_Body_IvoryOveralls"
    ],
    "eventName": "global_cafe"
   },
@@ -9476,11 +9638,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9497,11 +9660,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_cyan",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorCyan",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorCyan.png"
    },
    "imageCandidates": [
-    "color_cyan"
+    "color_cyan",
+    "UiMenuSystemCurrencyColorCyan"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9518,11 +9682,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_blue",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlue",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlue.png"
    },
    "imageCandidates": [
-    "color_blue"
+    "color_blue",
+    "UiMenuSystemCurrencyColorBlue"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9539,11 +9704,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_prop_natureflag",
-    "url": null
+    "name": "CharSkyKid_Prop_NatureFlag",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_NatureFlag.png"
    },
    "imageCandidates": [
-    "outfit_prop_natureflag"
+    "outfit_prop_natureflag",
+    "CharSkyKid_Prop_NatureFlag"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9560,11 +9726,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_prop_natureclamshell",
-    "url": null
+    "name": "CharSkyKid_Prop_NatureClamShell",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_NatureClamShell.png"
    },
    "imageCandidates": [
-    "outfit_prop_natureclamshell"
+    "outfit_prop_natureclamshell",
+    "CharSkyKid_Prop_NatureClamShell"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9581,11 +9748,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_body_natureflowydress",
-    "url": null
+    "name": "CharSkyKid_Body_NatureFlowyDress",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_NatureFlowyDress.png"
    },
    "imageCandidates": [
-    "outfit_body_natureflowydress"
+    "outfit_body_natureflowydress",
+    "CharSkyKid_Body_NatureFlowyDress"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9602,11 +9770,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hat_naturewaterveil",
-    "url": null
+    "name": "CharSkyKid_Hat_NatureWaterVeil",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_NatureWaterVeil.png"
    },
    "imageCandidates": [
-    "outfit_hat_naturewaterveil"
+    "outfit_hat_naturewaterveil",
+    "CharSkyKid_Hat_NatureWaterVeil"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9623,11 +9792,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_horn_naturefins",
-    "url": null
+    "name": "CharSkyKid_Horn_NatureFins",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_NatureFins.png"
    },
    "imageCandidates": [
-    "outfit_horn_naturefins"
+    "outfit_horn_naturefins",
+    "CharSkyKid_Horn_NatureFins"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9644,11 +9814,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hair_naturefloating",
-    "url": null
+    "name": "CharSkyKid_Hair_NatureFloating",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_NatureFloating.png"
    },
    "imageCandidates": [
-    "outfit_hair_naturefloating"
+    "outfit_hair_naturefloating",
+    "CharSkyKid_Hair_NatureFloating"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9670,7 +9841,8 @@
    },
    "imageCandidates": [
     "outfit_body_oceanwaves",
-    "UiOutfitBodyOceanWaves"
+    "UiOutfitBodyOceanWaves",
+    "CharSkyKid_Body_OceanWaves"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9692,7 +9864,8 @@
    },
    "imageCandidates": [
     "outfit_wing_seafoam",
-    "UiOutfitCapeSeaFoam"
+    "UiOutfitCapeSeaFoam",
+    "CharSkyKid_Wing_SeaFoam"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9714,7 +9887,8 @@
    },
    "imageCandidates": [
     "outfit_mask_oceanwaves",
-    "UiOutfitMaskOceanWaves"
+    "UiOutfitMaskOceanWaves",
+    "CharSkyKid_Mask_OceanWaves"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9736,7 +9910,8 @@
    },
    "imageCandidates": [
     "outfit_feet_seafoam",
-    "UiOutfitFeetSeaFoam"
+    "UiOutfitFeetSeaFoam",
+    "CharSkyKid_Feet_SeaFoam"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9758,7 +9933,8 @@
    },
    "imageCandidates": [
     "outfit_hair_eldermanta",
-    "UiOutfitHairElderManta"
+    "UiOutfitHairElderManta",
+    "CharSkyKid_Hair_ElderManta"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9780,7 +9956,8 @@
    },
    "imageCandidates": [
     "outfit_mask_bluesunglasses",
-    "UiOutfitMaskBlueSunglasses"
+    "UiOutfitMaskBlueSunglasses",
+    "CharSkyKid_Mask_BlueSunglasses"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9802,7 +9979,8 @@
    },
    "imageCandidates": [
     "outfit_prop_musicshell",
-    "UiOutfitPropMusicShell"
+    "UiOutfitPropMusicShell",
+    "CharSkyKid_Prop_MusicShell"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9846,7 +10024,8 @@
    },
    "imageCandidates": [
     "outfit_mask_ocean",
-    "UiOutfitMaskOcean"
+    "UiOutfitMaskOcean",
+    "CharSkyKid_Mask_Ocean"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9868,7 +10047,8 @@
    },
    "imageCandidates": [
     "outfit_neck_oceanscarf",
-    "UiOutfitNeckOceanScarf"
+    "UiOutfitNeckOceanScarf",
+    "CharSkyKid_Neck_OceanScarf"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9890,7 +10070,8 @@
    },
    "imageCandidates": [
     "outfit_hair_naturewater",
-    "UiOutfitHairNatureWater"
+    "UiOutfitHairNatureWater",
+    "CharSkyKid_Hair_NatureWater"
    ],
    "eventName": "global_nature_2026"
   },
@@ -9912,7 +10093,8 @@
    },
    "imageCandidates": [
     "outfit_wing_waterwave",
-    "UiOutfitCapeWaterWave"
+    "UiOutfitCapeWaterWave",
+    "CharSkyKid_Wing_WaterWave"
    ],
    "eventName": "global_nature_2026"
   },
@@ -10127,11 +10309,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_yellow",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorYellow",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorYellow.png"
    },
    "imageCandidates": [
-    "color_yellow"
+    "color_yellow",
+    "UiMenuSystemCurrencyColorYellow"
    ],
    "eventName": "global_rainbow"
   },
@@ -10148,11 +10331,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_magenta",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorMagenta",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorMagenta.png"
    },
    "imageCandidates": [
-    "color_magenta"
+    "color_magenta",
+    "UiMenuSystemCurrencyColorMagenta"
    ],
    "eventName": "global_rainbow"
   },
@@ -10169,11 +10353,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "global_rainbow"
   },
@@ -10190,11 +10375,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_mask_colorsleek",
-    "url": null
+    "name": "CharSkyKid_Mask_ColorSleek",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_ColorSleek.png"
    },
    "imageCandidates": [
-    "outfit_mask_colorsleek"
+    "outfit_mask_colorsleek",
+    "CharSkyKid_Mask_ColorSleek"
    ],
    "eventName": "global_rainbow"
   },
@@ -10211,11 +10397,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_body_colortiedjumpsuit",
-    "url": null
+    "name": "CharSkyKid_Body_ColorTiedJumpsuit",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_ColorTiedJumpsuit.png"
    },
    "imageCandidates": [
-    "outfit_body_colortiedjumpsuit"
+    "outfit_body_colortiedjumpsuit",
+    "CharSkyKid_Body_ColorTiedJumpsuit"
    ],
    "eventName": "global_rainbow"
   },
@@ -10232,11 +10419,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hair_colortufts",
-    "url": null
+    "name": "CharSkyKid_Hair_ColorTufts",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_ColorTufts.png"
    },
    "imageCandidates": [
-    "outfit_hair_colortufts"
+    "outfit_hair_colortufts",
+    "CharSkyKid_Hair_ColorTufts"
    ],
    "eventName": "global_rainbow"
   },
@@ -10253,11 +10441,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hat_colorberet",
-    "url": null
+    "name": "CharSkyKid_Hat_ColorBeret",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_ColorBeret.png"
    },
    "imageCandidates": [
-    "outfit_hat_colorberet"
+    "outfit_hat_colorberet",
+    "CharSkyKid_Hat_ColorBeret"
    ],
    "eventName": "global_rainbow"
   },
@@ -10301,7 +10490,8 @@
    },
    "imageCandidates": [
     "outfit_mask_colorfacepaint",
-    "UiOutfitMaskColorFacepaint"
+    "UiOutfitMaskColorFacepaint",
+    "CharSkyKid_Mask_ColorFacepaint"
    ],
    "eventName": "global_rainbow"
   },
@@ -10323,7 +10513,8 @@
    },
    "imageCandidates": [
     "outfit_hair_colorheadband",
-    "UiOutfitHairColorHeadband"
+    "UiOutfitHairColorHeadband",
+    "CharSkyKid_Hair_ColorHeadband"
    ],
    "eventName": "global_rainbow"
   },
@@ -10345,7 +10536,8 @@
    },
    "imageCandidates": [
     "outfit_wing_colorshawl",
-    "UiOutfitCapeColorShawl"
+    "UiOutfitCapeColorShawl",
+    "CharSkyKid_Wing_ColorShawl"
    ],
    "eventName": "global_rainbow"
   },
@@ -10433,7 +10625,8 @@
    },
    "imageCandidates": [
     "outfit_feet_rainbowdarkloafers",
-    "UiOutfitFeetRainbowDarkLoafers"
+    "UiOutfitFeetRainbowDarkLoafers",
+    "CharSkyKid_Feet_RainbowDarkLoafers"
    ],
    "eventName": "global_rainbow"
   },
@@ -10455,7 +10648,8 @@
    },
    "imageCandidates": [
     "outfit_mask_rainbowdark",
-    "UiOutfitMaskRainbowDark"
+    "UiOutfitMaskRainbowDark",
+    "CharSkyKid_Mask_RainbowDark"
    ],
    "eventName": "global_rainbow"
   },
@@ -10477,7 +10671,8 @@
    },
    "imageCandidates": [
     "outfit_hair_rockstar",
-    "UiOutfitHairRockstar"
+    "UiOutfitHairRockstar",
+    "CharSkyKid_Hair_RockStar"
    ],
    "eventName": "global_rainbow"
   },
@@ -10521,7 +10716,8 @@
    },
    "imageCandidates": [
     "outfit_body_darkrainbow",
-    "UiOutfitBodyDarkRainbow"
+    "UiOutfitBodyDarkRainbow",
+    "CharSkyKid_Body_DarkRainbow"
    ],
    "eventName": "global_rainbow"
   },
@@ -10543,7 +10739,8 @@
    },
    "imageCandidates": [
     "outfit_wing_darkrainbow",
-    "UiOutfitCapeDarkRainbow"
+    "UiOutfitCapeDarkRainbow",
+    "CharSkyKid_Wing_DarkRainbow"
    ],
    "eventName": "global_rainbow"
   },
@@ -11594,11 +11791,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_blue",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlue",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlue.png"
    },
    "imageCandidates": [
-    "color_blue"
+    "color_blue",
+    "UiMenuSystemCurrencyColorBlue"
    ],
    "eventName": "global_skyfest"
   },
@@ -11615,11 +11813,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_cyan",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorCyan",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorCyan.png"
    },
    "imageCandidates": [
-    "color_cyan"
+    "color_cyan",
+    "UiMenuSystemCurrencyColorCyan"
    ],
    "eventName": "global_skyfest"
   },
@@ -11636,11 +11835,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "global_skyfest"
   },
@@ -11657,11 +11857,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_wing_blackhoodie",
-    "url": null
+    "name": "CharSkyKid_Wing_TGCBlackHoodie",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TGCBlackHoodie.png"
    },
    "imageCandidates": [
-    "outfit_wing_blackhoodie"
+    "outfit_wing_blackhoodie",
+    "CharSkyKid_Wing_TGCBlackHoodie"
    ],
    "eventName": "global_skyfest"
   },
@@ -11678,11 +11879,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hat_birthdayhat07",
-    "url": null
+    "name": "CharSkyKid_Hat_BirthdayHat_07",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_BirthdayHat_07.png"
    },
    "imageCandidates": [
-    "outfit_hat_birthdayhat07"
+    "outfit_hat_birthdayhat07",
+    "CharSkyKid_Hat_BirthdayHat_07"
    ],
    "eventName": "global_skyfest"
   },
@@ -11699,11 +11901,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_prop_laptop",
-    "url": null
+    "name": "CharSkyKid_Prop_ClosedAnnivLaptop",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_ClosedAnnivLaptop.png"
    },
    "imageCandidates": [
-    "outfit_prop_laptop"
+    "outfit_prop_laptop",
+    "CharSkyKid_Prop_ClosedAnnivLaptop"
    ],
    "eventName": "global_skyfest"
   },
@@ -11720,11 +11923,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_feet_oreoslipper",
-    "url": null
+    "name": "CharSkyKid_Feet_OreoSlipper",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_OreoSlipper.png"
    },
    "imageCandidates": [
-    "outfit_feet_oreoslipper"
+    "outfit_feet_oreoslipper",
+    "CharSkyKid_Feet_OreoSlipper"
    ],
    "eventName": "global_skyfest"
   },
@@ -11741,11 +11945,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_prop_skykidplush",
-    "url": null
+    "name": "CharSkyKid_Prop_SkykidPlushie",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SkykidPlushie.png"
    },
    "imageCandidates": [
-    "outfit_prop_skykidplush"
+    "outfit_prop_skykidplush",
+    "CharSkyKid_Prop_SkykidPlushie"
    ],
    "eventName": "global_skyfest"
   },
@@ -11833,7 +12038,8 @@
    },
    "imageCandidates": [
     "outfit_body_annivbeigesuit",
-    "UiOutfitBodyAnnivBeigeSuit"
+    "UiOutfitBodyAnnivBeigeSuit",
+    "CharSkyKid_Body_AnnivBeigeSuit"
    ],
    "eventName": "global_skyfest"
   },
@@ -11855,7 +12061,8 @@
    },
    "imageCandidates": [
     "outfit_wing_annivtuxedo",
-    "UiOutfitCapeAnnivTuxedo"
+    "UiOutfitCapeAnnivTuxedo",
+    "CharSkyKid_Wing_AnnivTuxedo"
    ],
    "eventName": "global_skyfest"
   },
@@ -11877,7 +12084,8 @@
    },
    "imageCandidates": [
     "outfit_body_annivyellowgown",
-    "UiOutfitBodyAnnivYellowGown"
+    "UiOutfitBodyAnnivYellowGown",
+    "CharSkyKid_Body_AnnivYellowGown"
    ],
    "eventName": "global_skyfest"
   },
@@ -11899,7 +12107,8 @@
    },
    "imageCandidates": [
     "outfit_feet_annivbutterfly",
-    "UiOutfitFeetAnnivButterfly"
+    "UiOutfitFeetAnnivButterfly",
+    "CharSkyKid_Feet_AnnivButterfly"
    ],
    "eventName": "global_skyfest"
   },
@@ -11921,7 +12130,8 @@
    },
    "imageCandidates": [
     "outfit_prop_anniversaryclapboard",
-    "UiOutfitPropAnniversaryClapboard"
+    "UiOutfitPropAnniversaryClapboard",
+    "CharSkyKid_Prop_AnniversaryClapboard"
    ],
    "eventName": "global_skyfest"
   },
@@ -11943,7 +12153,8 @@
    },
    "imageCandidates": [
     "outfit_prop_anniversarypopcorn",
-    "UiOutfitPropAnniversaryPopcorn"
+    "UiOutfitPropAnniversaryPopcorn",
+    "CharSkyKid_Prop_AnniversaryPopcorn"
    ],
    "eventName": "global_skyfest"
   },
@@ -11987,7 +12198,8 @@
    },
    "imageCandidates": [
     "outfit_prop_anniversarymovieseats",
-    "UiOutfitPropAnniversaryMovieSeats"
+    "UiOutfitPropAnniversaryMovieSeats",
+    "CharSkyKid_Prop_AnniversaryMovieSeats"
    ],
    "eventName": "global_skyfest"
   },
@@ -12053,7 +12265,8 @@
    },
    "imageCandidates": [
     "outfit_prop_birthdayoreo",
-    "UiOutfitPropBirthdayOreo"
+    "UiOutfitPropBirthdayOreo",
+    "CharSkyKid_Prop_BirthdayOreo"
    ],
    "eventName": "global_skyfest"
   },
@@ -12075,7 +12288,8 @@
    },
    "imageCandidates": [
     "outfit_prop_musicshelloffice",
-    "UiOutfitPropMusicShellOffice"
+    "UiOutfitPropMusicShellOffice",
+    "CharSkyKid_Prop_MusicShellOffice"
    ],
    "eventName": "global_skyfest"
   },
@@ -12097,7 +12311,8 @@
    },
    "imageCandidates": [
     "outfit_prop_discolight",
-    "UiOutfitPropDiscoLight"
+    "UiOutfitPropDiscoLight",
+    "CharSkyKid_Prop_DiscoLight"
    ],
    "eventName": "global_skyfest"
   },
@@ -12119,7 +12334,8 @@
    },
    "imageCandidates": [
     "outfit_horn_balloonmanta",
-    "UiOutfitHornBalloonManta"
+    "UiOutfitHornBalloonManta",
+    "CharSkyKid_Horn_BalloonManta"
    ],
    "eventName": "global_skyfest"
   },
@@ -12141,7 +12357,8 @@
    },
    "imageCandidates": [
     "outfit_horn_balloonjellyfish",
-    "UiOutfitHornBalloonJellyfish"
+    "UiOutfitHornBalloonJellyfish",
+    "CharSkyKid_Horn_BalloonJellyfish"
    ],
    "eventName": "global_skyfest"
   },
@@ -12163,7 +12380,8 @@
    },
    "imageCandidates": [
     "outfit_horn_balloonkrill",
-    "UiOutfitHornBalloonKrill"
+    "UiOutfitHornBalloonKrill",
+    "CharSkyKid_Horn_BalloonKrill"
    ],
    "eventName": "global_skyfest"
   },
@@ -12185,7 +12403,8 @@
    },
    "imageCandidates": [
     "outfit_horn_ballooncrab",
-    "UiOutfitHornBalloonCrab"
+    "UiOutfitHornBalloonCrab",
+    "CharSkyKid_Horn_BalloonCrab"
    ],
    "eventName": "global_skyfest"
   },
@@ -12207,7 +12426,8 @@
    },
    "imageCandidates": [
     "outfit_horn_ballooncrown",
-    "UiOutfitHornBalloonCrown"
+    "UiOutfitHornBalloonCrown",
+    "CharSkyKid_Horn_BalloonCrown"
    ],
    "eventName": "global_skyfest"
   },
@@ -12229,7 +12449,8 @@
    },
    "imageCandidates": [
     "outfit_prop_starjar",
-    "UiOutfitPropStarJar"
+    "UiOutfitPropStarJar",
+    "CharSkyKid_Prop_StarJar"
    ],
    "eventName": "global_skyfest"
   },
@@ -12251,7 +12472,8 @@
    },
    "imageCandidates": [
     "outfit_prop_jenovafan",
-    "UiOutfitPropJenovaFan"
+    "UiOutfitPropJenovaFan",
+    "CharSkyKid_Prop_JenovaFan"
    ],
    "eventName": "global_skyfest"
   },
@@ -12273,7 +12495,8 @@
    },
    "imageCandidates": [
     "outfit_horn_oreoheadband",
-    "UiOutfitHornOreoHat"
+    "UiOutfitHornOreoHat",
+    "CharSkyKid_Horn_OreoHeadband"
    ],
    "eventName": "global_skyfest"
   },
@@ -12419,11 +12642,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "sheetHappyBirthday",
-    "url": null
+    "name": "UiMenuSheetMusic001",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/sheet/UiMenuSheetMusic001.png"
    },
    "imageCandidates": [
-    "sheetHappyBirthday"
+    "sheetHappyBirthday",
+    "UiMenuSheetMusic001"
    ],
    "eventName": "global_skyfest"
   },
@@ -12571,7 +12795,8 @@
    },
    "imageCandidates": [
     "outfit_prop_anniversarypopcorn",
-    "UiOutfitPropAnniversaryPopcorn"
+    "UiOutfitPropAnniversaryPopcorn",
+    "CharSkyKid_Prop_AnniversaryPopcorn"
    ],
    "eventName": "global_office_shop"
   },
@@ -12917,7 +13142,8 @@
    },
    "imageCandidates": [
     "outfit_body_triumphskateoutfit",
-    "UiOutfitBodyTriumphSkateOutfit"
+    "UiOutfitBodyTriumphSkateOutfit",
+    "CharSkyKid_Body_TriumphSkateOutfit"
    ],
    "eventName": "global_competition"
   },
@@ -12939,7 +13165,8 @@
    },
    "imageCandidates": [
     "outfit_feet_triumphiceskates",
-    "UiOutfitFeetTriumphIceSkates"
+    "UiOutfitFeetTriumphIceSkates",
+    "CharSkyKid_Feet_TriumphIceSkates"
    ],
    "eventName": "global_competition"
   },
@@ -12961,7 +13188,8 @@
    },
    "imageCandidates": [
     "outfit_prop_triumphiceboard",
-    "UiOutfitPropTriumphIceBoard"
+    "UiOutfitPropTriumphIceBoard",
+    "CharSkyKid_Prop_TriumphIceBoard"
    ],
    "eventName": "global_competition"
   },
@@ -12983,7 +13211,8 @@
    },
    "imageCandidates": [
     "outfit_hair_triumphswept",
-    "UiOutfitHairTriumphSwept"
+    "UiOutfitHairTriumphSwept",
+    "CharSkyKid_Hair_TriumphSwept"
    ],
    "eventName": "global_competition"
   },
@@ -13005,7 +13234,8 @@
    },
    "imageCandidates": [
     "outfit_wing_triumphice",
-    "UiOutfitCapeTriumphIce"
+    "UiOutfitCapeTriumphIce",
+    "CharSkyKid_Wing_TriumphIce"
    ],
    "eventName": "global_competition"
   },
@@ -13027,7 +13257,8 @@
    },
    "imageCandidates": [
     "outfit_hair_greek",
-    "UiOutfitHairGreek"
+    "UiOutfitHairGreek",
+    "CharSkyKid_Hair_Greek"
    ],
    "eventName": "global_competition"
   },
@@ -13049,7 +13280,8 @@
    },
    "imageCandidates": [
     "outfit_horn_laurel",
-    "UiOutfitHornLaurel"
+    "UiOutfitHornLaurel",
+    "CharSkyKid_Horn_Laurel"
    ],
    "eventName": "global_competition"
   },
@@ -13093,7 +13325,8 @@
    },
    "imageCandidates": [
     "outfit_prop_competitiontorch",
-    "UiOutfitPropCompetitionTorch"
+    "UiOutfitPropCompetitionTorch",
+    "CharSkyKid_Prop_CompetitionTorch"
    ],
    "eventName": "global_competition"
   },
@@ -13154,11 +13387,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_blue",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlue",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlue.png"
    },
    "imageCandidates": [
-    "color_blue"
+    "color_blue",
+    "UiMenuSystemCurrencyColorBlue"
    ],
    "eventName": "global_competition"
   },
@@ -13175,11 +13409,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "global_competition"
   },
@@ -13196,11 +13431,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_cyan",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorCyan",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorCyan.png"
    },
    "imageCandidates": [
-    "color_cyan"
+    "color_cyan",
+    "UiMenuSystemCurrencyColorCyan"
    ],
    "eventName": "global_competition"
   },
@@ -13243,7 +13479,8 @@
    },
    "imageCandidates": [
     "outfit_prop_sequencerstation",
-    "UiOutfitPropSequencerStation"
+    "UiOutfitPropSequencerStation",
+    "CharSkyKid_Prop_SequencerStation"
    ],
    "eventName": "global_music"
   },
@@ -13265,7 +13502,8 @@
    },
    "imageCandidates": [
     "outfit_body_banduniform",
-    "UiOutfitBodyBandUniform"
+    "UiOutfitBodyBandUniform",
+    "CharSkyKid_Body_BandUniform"
    ],
    "eventName": "global_music"
   },
@@ -13287,7 +13525,8 @@
    },
    "imageCandidates": [
     "outfit_wing_bandjacket",
-    "UiOutfitCapeBandJacket"
+    "UiOutfitCapeBandJacket",
+    "CharSkyKid_Wing_BandJacket"
    ],
    "eventName": "global_music"
   },
@@ -13309,7 +13548,8 @@
    },
    "imageCandidates": [
     "outfit_prop_pianoupright",
-    "UiOutfitPropAP23PianoUpright"
+    "UiOutfitPropAP23PianoUpright",
+    "CharSkyKid_Prop_PianoUpright"
    ],
    "eventName": "global_music"
   },
@@ -13331,7 +13571,8 @@
    },
    "imageCandidates": [
     "outfit_prop_violin",
-    "UiOutfitPropViolin"
+    "UiOutfitPropViolin",
+    "CharSkyKid_Prop_Violin"
    ],
    "eventName": "global_music"
   },
@@ -13419,7 +13660,8 @@
    },
    "imageCandidates": [
     "outfit_prop_saxophone",
-    "UiOutfitPropSaxophone"
+    "UiOutfitPropSaxophone",
+    "CharSkyKid_Prop_Saxophone"
    ],
    "eventName": "global_music"
   },
@@ -13851,7 +14093,8 @@
    },
    "imageCandidates": [
     "outfit_feet_sunlightduckflippers",
-    "UiOutfitFeetSunlightDuckFlippers"
+    "UiOutfitFeetSunlightDuckFlippers",
+    "CharSkyKid_Feet_SunlightDuckFlippers"
    ],
    "eventName": "global_summer"
   },
@@ -13873,7 +14116,8 @@
    },
    "imageCandidates": [
     "outfit_body_sunlightwetsuit",
-    "UiOutfitBodySunlightWetsuit"
+    "UiOutfitBodySunlightWetsuit",
+    "CharSkyKid_Body_SunlightWetsuit"
    ],
    "eventName": "global_summer"
   },
@@ -13895,7 +14139,8 @@
    },
    "imageCandidates": [
     "outfit_hair_sunlightsurfer",
-    "UiOutfitHairSunlightSurfer"
+    "UiOutfitHairSunlightSurfer",
+    "CharSkyKid_Hair_SunlightSurfer"
    ],
    "eventName": "global_summer"
   },
@@ -13917,7 +14162,8 @@
    },
    "imageCandidates": [
     "outfit_mask_sunlightsnorkel",
-    "UiOutfitMaskSunlightSnorkel"
+    "UiOutfitMaskSunlightSnorkel",
+    "CharSkyKid_Mask_SunlightSnorkel"
    ],
    "eventName": "global_summer"
   },
@@ -13939,7 +14185,8 @@
    },
    "imageCandidates": [
     "outfit_hat_sunlightsunglasses",
-    "UiOutfitHatSunlightSunglasses"
+    "UiOutfitHatSunlightSunglasses",
+    "CharSkyKid_Hat_SunlightSunglasses"
    ],
    "eventName": "global_summer"
   },
@@ -13983,7 +14230,8 @@
    },
    "imageCandidates": [
     "outfit_body_sunlightdress",
-    "UiOutfitBodySunlightDress"
+    "UiOutfitBodySunlightDress",
+    "CharSkyKid_Body_SunlightDress"
    ],
    "eventName": "global_summer"
   },
@@ -14005,7 +14253,8 @@
    },
    "imageCandidates": [
     "outfit_wing_sunlightshawl",
-    "UiOutfitCapeSunlightShawl"
+    "UiOutfitCapeSunlightShawl",
+    "CharSkyKid_Wing_SunlightShawl"
    ],
    "eventName": "global_summer"
   },
@@ -14027,7 +14276,8 @@
    },
    "imageCandidates": [
     "outfit_hat_sunlightjelly",
-    "UiOutfitHatSunlightJelly"
+    "UiOutfitHatSunlightJelly",
+    "CharSkyKid_Hat_SunlightJelly"
    ],
    "eventName": "global_summer"
   },
@@ -14049,7 +14299,8 @@
    },
    "imageCandidates": [
     "outfit_prop_sunlightprojector",
-    "UiOutfitPropSunlightProjector"
+    "UiOutfitPropSunlightProjector",
+    "CharSkyKid_Prop_SunlightProjector"
    ],
    "eventName": "global_summer"
   },
@@ -14071,7 +14322,8 @@
    },
    "imageCandidates": [
     "outfit_prop_mantafloat",
-    "UiOutfitPropMantaFloat"
+    "UiOutfitPropMantaFloat",
+    "CharSkyKid_Prop_MantaFloat"
    ],
    "eventName": "global_summer"
   },
@@ -14093,7 +14345,8 @@
    },
    "imageCandidates": [
     "outfit_horn_sunnyearring",
-    "UiOutfitHornSunnyEarring"
+    "UiOutfitHornSunnyEarring",
+    "CharSkyKid_Horn_SunnyEarring"
    ],
    "eventName": "global_summer"
   },
@@ -14115,7 +14368,8 @@
    },
    "imageCandidates": [
     "outfit_wing_linencover",
-    "UiOutfitCapeLinenCover"
+    "UiOutfitCapeLinenCover",
+    "CharSkyKid_Wing_LinenCover"
    ],
    "eventName": "global_summer"
   },
@@ -14137,7 +14391,8 @@
    },
    "imageCandidates": [
     "outfit_body_swimtrunks",
-    "UiOutfitBodySwimTrunks"
+    "UiOutfitBodySwimTrunks",
+    "CharSkyKid_Body_SwimTrunks"
    ],
    "eventName": "global_summer"
   },
@@ -14225,7 +14480,8 @@
    },
    "imageCandidates": [
     "outfit_prop_surfboard",
-    "UiOutfitPropSurfboard"
+    "UiOutfitPropSurfboard",
+    "CharSkyKid_Prop_Surfboard"
    ],
    "eventName": "global_summer"
   },
@@ -14247,7 +14503,8 @@
    },
    "imageCandidates": [
     "outfit_feet_sunlightsandals",
-    "UiOutfitFeetSunlightSandals"
+    "UiOutfitFeetSunlightSandals",
+    "CharSkyKid_Feet_SunlightSandals"
    ],
    "eventName": "global_summer"
   },
@@ -14396,11 +14653,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "global_summer"
   },
@@ -14417,11 +14675,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_yellow",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorYellow",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorYellow.png"
    },
    "imageCandidates": [
-    "color_yellow"
+    "color_yellow",
+    "UiMenuSystemCurrencyColorYellow"
    ],
    "eventName": "global_summer"
   },
@@ -14645,7 +14904,8 @@
    },
    "imageCandidates": [
     "outfit_horn_ap21deer",
-    "UiOutfitHornAP21Deer"
+    "UiOutfitHornAP21Deer",
+    "CharSkyKid_Horn_AP21Deer"
    ],
    "eventName": "global_moonlight"
   },
@@ -14667,7 +14927,8 @@
    },
    "imageCandidates": [
     "outfit_mask_ap21crescent",
-    "UiOutfitMaskAP21Crescent"
+    "UiOutfitMaskAP21Crescent",
+    "CharSkyKid_Mask_AP21Crescent"
    ],
    "eventName": "global_moonlight"
   },
@@ -14689,7 +14950,8 @@
    },
    "imageCandidates": [
     "outfit_prop_moonlightlute",
-    "UiOutfitPropMoonlightLute"
+    "UiOutfitPropMoonlightLute",
+    "CharSkyKid_Prop_MoonlightLute"
    ],
    "eventName": "global_moonlight"
   },
@@ -14711,7 +14973,8 @@
    },
    "imageCandidates": [
     "outfit_hat_moonlighthalo",
-    "UiOutfitHatMoonlightHalo"
+    "UiOutfitHatMoonlightHalo",
+    "CharSkyKid_Hat_MoonlightHalo"
    ],
    "eventName": "global_moonlight"
   },
@@ -14733,7 +14996,8 @@
    },
    "imageCandidates": [
     "outfit_body_moonlighttrouser",
-    "UiOutfitBodyMoonlightTrouser"
+    "UiOutfitBodyMoonlightTrouser",
+    "CharSkyKid_Body_MoonlightTrouser"
    ],
    "eventName": "global_moonlight"
   },
@@ -14755,7 +15019,8 @@
    },
    "imageCandidates": [
     "outfit_horn_moonlightearlobes",
-    "UiOutfitHornMoonlightEarlobes"
+    "UiOutfitHornMoonlightEarlobes",
+    "CharSkyKid_Horn_MoonlightEarlobes"
    ],
    "eventName": "global_moonlight"
   },
@@ -14777,7 +15042,8 @@
    },
    "imageCandidates": [
     "outfit_mask_moonlightveil",
-    "UiOutfitMaskMoonlightVeil"
+    "UiOutfitMaskMoonlightVeil",
+    "CharSkyKid_Mask_MoonlightVeil"
    ],
    "eventName": "global_moonlight"
   },
@@ -14821,7 +15087,8 @@
    },
    "imageCandidates": [
     "outfit_wing_moonlight",
-    "UiOutfitCapeMoonlight"
+    "UiOutfitCapeMoonlight",
+    "CharSkyKid_Wing_Moonlight"
    ],
    "eventName": "global_moonlight"
   },
@@ -14843,7 +15110,8 @@
    },
    "imageCandidates": [
     "outfit_prop_moonlightlantern",
-    "UiOutfitPropMoonlightLantern"
+    "UiOutfitPropMoonlightLantern",
+    "CharSkyKid_Prop_MoonlightLantern"
    ],
    "eventName": "global_moonlight"
   },
@@ -14865,7 +15133,8 @@
    },
    "imageCandidates": [
     "outfit_hat_moonlightflower",
-    "UiOutfitHornMoonlightFlower"
+    "UiOutfitHornMoonlightFlower",
+    "CharSkyKid_Hat_MoonlightFlower"
    ],
    "eventName": "global_moonlight"
   },
@@ -14887,7 +15156,8 @@
    },
    "imageCandidates": [
     "outfit_horn_moonearring",
-    "UiOutfitHornMoonEarring"
+    "UiOutfitHornMoonEarring",
+    "CharSkyKid_Horn_MoonEarring"
    ],
    "eventName": "global_moonlight"
   },
@@ -14909,7 +15179,8 @@
    },
    "imageCandidates": [
     "outfit_body_moonlightdress",
-    "UiOutfitBodyMoonlightDress"
+    "UiOutfitBodyMoonlightDress",
+    "CharSkyKid_Body_MoonlightDress"
    ],
    "eventName": "global_moonlight"
   },
@@ -14931,7 +15202,8 @@
    },
    "imageCandidates": [
     "outfit_hair_moonlightupdo",
-    "UiOutfitHairMoonlightUpdo"
+    "UiOutfitHairMoonlightUpdo",
+    "CharSkyKid_Hair_MoonlightUpdo"
    ],
    "eventName": "global_moonlight"
   },
@@ -14953,7 +15225,8 @@
    },
    "imageCandidates": [
     "outfit_prop_lantern",
-    "UiOutfitPropLantern"
+    "UiOutfitPropLantern",
+    "CharSkyKid_Prop_Lantern"
    ],
    "eventName": "global_moonlight"
   },
@@ -14975,7 +15248,8 @@
    },
    "imageCandidates": [
     "outfit_feet_bunnyslippers",
-    "UiOutfitFeetBunnySlippers"
+    "UiOutfitFeetBunnySlippers",
+    "CharSkyKid_Feet_BunnySlippers"
    ],
    "eventName": "global_moonlight"
   },
@@ -15014,11 +15288,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "global_moonlight"
   },
@@ -15035,11 +15310,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "global_moonlight"
   },
@@ -15056,11 +15332,12 @@
    "resetEvent": "gen_shop_monthly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "event_candle_days_of_moonlight",
-    "url": null
+    "name": "UiMenuEventCurrencyMoonlight",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/event/UiMenuEventCurrencyMoonlight.png"
    },
    "imageCandidates": [
-    "event_candle_days_of_moonlight"
+    "event_candle_days_of_moonlight",
+    "UiMenuEventCurrencyMoonlight"
    ],
    "eventName": "global_moonlight"
   },
@@ -15077,11 +15354,12 @@
    "resetEvent": "gen_shop_monthly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "event_candle_days_of_moonlight",
-    "url": null
+    "name": "UiMenuEventCurrencyMoonlight",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/event/UiMenuEventCurrencyMoonlight.png"
    },
    "imageCandidates": [
-    "event_candle_days_of_moonlight"
+    "event_candle_days_of_moonlight",
+    "UiMenuEventCurrencyMoonlight"
    ],
    "eventName": "global_moonlight"
   },
@@ -15103,7 +15381,8 @@
    },
    "imageCandidates": [
     "outfit_body_crystaldress",
-    "UiOutfitBodyCrystalDress"
+    "UiOutfitBodyCrystalDress",
+    "CharSkyKid_Body_CrystalDress"
    ],
    "eventName": "global_fashion"
   },
@@ -15125,7 +15404,8 @@
    },
    "imageCandidates": [
     "outfit_body_crystalsuit",
-    "UiOutfitBodyCrystalSuit"
+    "UiOutfitBodyCrystalSuit",
+    "CharSkyKid_Body_CrystalSuit"
    ],
    "eventName": "global_fashion"
   },
@@ -15147,7 +15427,8 @@
    },
    "imageCandidates": [
     "outfit_body_fashionjeans",
-    "UiOutfitBodyFashionJeans"
+    "UiOutfitBodyFashionJeans",
+    "CharSkyKid_Body_FashionJeans"
    ],
    "eventName": "global_fashion"
   },
@@ -15257,7 +15538,8 @@
    },
    "imageCandidates": [
     "outfit_feet_balletflats",
-    "UiOutfitFeetBalletFlats"
+    "UiOutfitFeetBalletFlats",
+    "CharSkyKid_Feet_BalletFlats"
    ],
    "eventName": "global_fashion"
   },
@@ -15274,11 +15556,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hair_stylecurtain",
-    "url": null
+    "name": "CharSkyKid_Hair_StyleCurtain",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_StyleCurtain.png"
    },
    "imageCandidates": [
-    "outfit_hair_stylecurtain"
+    "outfit_hair_stylecurtain",
+    "CharSkyKid_Hair_StyleCurtain"
    ],
    "eventName": "global_fashion"
   },
@@ -15295,11 +15578,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_hair_stylebutterflyclip",
-    "url": null
+    "name": "CharSkyKid_Hair_StyleButterflyClip",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_StyleButterflyClip.png"
    },
    "imageCandidates": [
-    "outfit_hair_stylebutterflyclip"
+    "outfit_hair_stylebutterflyclip",
+    "CharSkyKid_Hair_StyleButterflyClip"
    ],
    "eventName": "global_fashion"
   },
@@ -15316,11 +15600,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_wing_stylefurcoat",
-    "url": null
+    "name": "CharSkyKid_Wing_StyleFurCoat",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_StyleFurCoat.png"
    },
    "imageCandidates": [
-    "outfit_wing_stylefurcoat"
+    "outfit_wing_stylefurcoat",
+    "CharSkyKid_Wing_StyleFurCoat"
    ],
    "eventName": "global_fashion"
   },
@@ -15337,11 +15622,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "outfit_face_styleblush",
-    "url": null
+    "name": "CharSkyKid_Face_StyleBlush",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Face_StyleBlush.png"
    },
    "imageCandidates": [
-    "outfit_face_styleblush"
+    "outfit_face_styleblush",
+    "CharSkyKid_Face_StyleBlush"
    ],
    "eventName": "global_fashion"
   },
@@ -15358,11 +15644,12 @@
    "resetEvent": "gen_shop_monthly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "event_candle_days_of_fashion",
-    "url": null
+    "name": "UiMenuEventCurrencyFashion",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/event/UiMenuEventCurrencyFashion.png"
    },
    "imageCandidates": [
-    "event_candle_days_of_fashion"
+    "event_candle_days_of_fashion",
+    "UiMenuEventCurrencyFashion"
    ],
    "eventName": "global_fashion"
   },
@@ -15379,11 +15666,12 @@
    "resetEvent": "gen_shop_monthly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "event_candle_days_of_fashion",
-    "url": null
+    "name": "UiMenuEventCurrencyFashion",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/event/UiMenuEventCurrencyFashion.png"
    },
    "imageCandidates": [
-    "event_candle_days_of_fashion"
+    "event_candle_days_of_fashion",
+    "UiMenuEventCurrencyFashion"
    ],
    "eventName": "global_fashion"
   },
@@ -15598,11 +15886,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_red",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorRed",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorRed.png"
    },
    "imageCandidates": [
-    "color_red"
+    "color_red",
+    "UiMenuSystemCurrencyColorRed"
    ],
    "eventName": "global_twinribbon"
   },
@@ -15619,11 +15908,12 @@
    "resetEvent": "gen_shop_yearly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_magenta",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorMagenta",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorMagenta.png"
    },
    "imageCandidates": [
-    "color_magenta"
+    "color_magenta",
+    "UiMenuSystemCurrencyColorMagenta"
    ],
    "eventName": "global_twinribbon"
   },
@@ -15662,11 +15952,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "radiance_event_dye_rotation_02"
   },
@@ -16093,7 +16384,8 @@
    },
    "imageCandidates": [
     "outfit_face_personalityflove",
-    "UiOutfitFacePersonalityFLove"
+    "UiOutfitFacePersonalityFLove",
+    "CharSkyKid_Face_PersonalityFLove"
    ],
    "eventName": "global_personality"
   },
@@ -16115,7 +16407,8 @@
    },
    "imageCandidates": [
     "outfit_face_personalitytgear",
-    "UiOutfitFacePersonalityTGear"
+    "UiOutfitFacePersonalityTGear",
+    "CharSkyKid_Face_PersonalityTGear"
    ],
    "eventName": "global_personality"
   },
@@ -16137,7 +16430,8 @@
    },
    "imageCandidates": [
     "outfit_hat_personalityjstraight",
-    "UiOutfitHatPersonalityJStraight"
+    "UiOutfitHatPersonalityJStraight",
+    "CharSkyKid_Hat_PersonalityJStraight"
    ],
    "eventName": "global_personality"
   },
@@ -16159,7 +16453,8 @@
    },
    "imageCandidates": [
     "outfit_hat_personalitypcurve",
-    "UiOutfitHatPersonalityPCurve"
+    "UiOutfitHatPersonalityPCurve",
+    "CharSkyKid_Hat_PersonalityPCurve"
    ],
    "eventName": "global_personality"
   },
@@ -16181,7 +16476,8 @@
    },
    "imageCandidates": [
     "outfit_hat_personalitynursecap",
-    "UiOutfitHatPersonalityNurseCap"
+    "UiOutfitHatPersonalityNurseCap",
+    "CharSkyKid_Hat_PersonalityNurseCap"
    ],
    "eventName": "global_personality"
   },
@@ -16203,7 +16499,8 @@
    },
    "imageCandidates": [
     "outfit_hat_personalitypuppyears",
-    "UiOutfitHatPersonalityPuppyEars"
+    "UiOutfitHatPersonalityPuppyEars",
+    "CharSkyKid_Hat_PersonalityPuppyEars"
    ],
    "eventName": "global_personality"
   },
@@ -16225,7 +16522,8 @@
    },
    "imageCandidates": [
     "outfit_hat_personalitypaintbrush",
-    "UiOutfitHatPersonalityPaintbrush"
+    "UiOutfitHatPersonalityPaintbrush",
+    "CharSkyKid_Hat_PersonalityPaintbrush"
    ],
    "eventName": "global_personality"
   },
@@ -16247,7 +16545,8 @@
    },
    "imageCandidates": [
     "outfit_face_personalitypurpleglasses",
-    "UiOutfitFacePersonalityPurpleGlasses"
+    "UiOutfitFacePersonalityPurpleGlasses",
+    "CharSkyKid_Face_PersonalityPurpleGlasses"
    ],
    "eventName": "global_personality"
   },
@@ -16264,11 +16563,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_magenta",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorMagenta",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorMagenta.png"
    },
    "imageCandidates": [
-    "color_magenta"
+    "color_magenta",
+    "UiMenuSystemCurrencyColorMagenta"
    ],
    "eventName": "weekly_dye_rotation_01"
   },
@@ -16285,11 +16585,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_cyan",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorCyan",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorCyan.png"
    },
    "imageCandidates": [
-    "color_cyan"
+    "color_cyan",
+    "UiMenuSystemCurrencyColorCyan"
    ],
    "eventName": "weekly_dye_rotation_01"
   },
@@ -16306,11 +16607,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "weekly_dye_rotation_01"
   },
@@ -16327,11 +16629,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "weekly_dye_rotation_01"
   },
@@ -16348,11 +16651,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_red",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorRed",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorRed.png"
    },
    "imageCandidates": [
-    "color_red"
+    "color_red",
+    "UiMenuSystemCurrencyColorRed"
    ],
    "eventName": "weekly_dye_rotation_01"
   },
@@ -16369,11 +16673,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_blue",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlue",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlue.png"
    },
    "imageCandidates": [
-    "color_blue"
+    "color_blue",
+    "UiMenuSystemCurrencyColorBlue"
    ],
    "eventName": "weekly_dye_rotation_01"
   },
@@ -16390,11 +16695,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_yellow",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorYellow",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorYellow.png"
    },
    "imageCandidates": [
-    "color_yellow"
+    "color_yellow",
+    "UiMenuSystemCurrencyColorYellow"
    ],
    "eventName": "weekly_dye_rotation_sp"
   },
@@ -16411,11 +16717,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_magenta",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorMagenta",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorMagenta.png"
    },
    "imageCandidates": [
-    "color_magenta"
+    "color_magenta",
+    "UiMenuSystemCurrencyColorMagenta"
    ],
    "eventName": "weekly_dye_rotation_sp"
   },
@@ -16432,11 +16739,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "weekly_dye_rotation_sp"
   },
@@ -16453,11 +16761,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "weekly_dye_rotation_sp"
   },
@@ -16474,11 +16783,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_green",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorGreen",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorGreen.png"
    },
    "imageCandidates": [
-    "color_green"
+    "color_green",
+    "UiMenuSystemCurrencyColorGreen"
    ],
    "eventName": "weekly_dye_rotation_sp"
   },
@@ -16495,11 +16805,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_red",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorRed",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorRed.png"
    },
    "imageCandidates": [
-    "color_red"
+    "color_red",
+    "UiMenuSystemCurrencyColorRed"
    ],
    "eventName": "weekly_dye_rotation_sp"
   },
@@ -16516,11 +16827,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_yellow",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorYellow",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorYellow.png"
    },
    "imageCandidates": [
-    "color_yellow"
+    "color_yellow",
+    "UiMenuSystemCurrencyColorYellow"
    ],
    "eventName": "weekly_dye_rotation_02"
   },
@@ -16537,11 +16849,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_magenta",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorMagenta",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorMagenta.png"
    },
    "imageCandidates": [
-    "color_magenta"
+    "color_magenta",
+    "UiMenuSystemCurrencyColorMagenta"
    ],
    "eventName": "weekly_dye_rotation_02"
   },
@@ -16558,11 +16871,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "weekly_dye_rotation_02"
   },
@@ -16579,11 +16893,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "weekly_dye_rotation_02"
   },
@@ -16600,11 +16915,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_green",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorGreen",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorGreen.png"
    },
    "imageCandidates": [
-    "color_green"
+    "color_green",
+    "UiMenuSystemCurrencyColorGreen"
    ],
    "eventName": "weekly_dye_rotation_02"
   },
@@ -16621,11 +16937,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_red",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorRed",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorRed.png"
    },
    "imageCandidates": [
-    "color_red"
+    "color_red",
+    "UiMenuSystemCurrencyColorRed"
    ],
    "eventName": "weekly_dye_rotation_02"
   },
@@ -16642,11 +16959,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_cyan",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorCyan",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorCyan.png"
    },
    "imageCandidates": [
-    "color_cyan"
+    "color_cyan",
+    "UiMenuSystemCurrencyColorCyan"
    ],
    "eventName": "weekly_dye_rotation_03"
   },
@@ -16663,11 +16981,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_yellow",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorYellow",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorYellow.png"
    },
    "imageCandidates": [
-    "color_yellow"
+    "color_yellow",
+    "UiMenuSystemCurrencyColorYellow"
    ],
    "eventName": "weekly_dye_rotation_03"
   },
@@ -16684,11 +17003,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "weekly_dye_rotation_03"
   },
@@ -16705,11 +17025,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "weekly_dye_rotation_03"
   },
@@ -16726,11 +17047,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_blue",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlue",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlue.png"
    },
    "imageCandidates": [
-    "color_blue"
+    "color_blue",
+    "UiMenuSystemCurrencyColorBlue"
    ],
    "eventName": "weekly_dye_rotation_03"
   },
@@ -16747,11 +17069,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_green",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorGreen",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorGreen.png"
    },
    "imageCandidates": [
-    "color_green"
+    "color_green",
+    "UiMenuSystemCurrencyColorGreen"
    ],
    "eventName": "weekly_dye_rotation_03"
   },
@@ -16768,11 +17091,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_magenta",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorMagenta",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorMagenta.png"
    },
    "imageCandidates": [
-    "color_magenta"
+    "color_magenta",
+    "UiMenuSystemCurrencyColorMagenta"
    ],
    "eventName": "radiance_event_dye_exchange_02"
   },
@@ -16789,11 +17113,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_cyan",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorCyan",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorCyan.png"
    },
    "imageCandidates": [
-    "color_cyan"
+    "color_cyan",
+    "UiMenuSystemCurrencyColorCyan"
    ],
    "eventName": "radiance_event_dye_exchange_02"
   },
@@ -16810,11 +17135,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "radiance_event_dye_exchange_01"
   },
@@ -16831,11 +17157,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "radiance_event_dye_exchange_01"
   },
@@ -16852,11 +17179,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_cyan",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorCyan",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorCyan.png"
    },
    "imageCandidates": [
-    "color_cyan"
+    "color_cyan",
+    "UiMenuSystemCurrencyColorCyan"
    ],
    "eventName": "radiance_event_dye_exchange_01"
   },
@@ -16873,11 +17201,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_magenta",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorMagenta",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorMagenta.png"
    },
    "imageCandidates": [
-    "color_magenta"
+    "color_magenta",
+    "UiMenuSystemCurrencyColorMagenta"
    ],
    "eventName": "radiance_event_dye_exchange_01"
   },
@@ -16894,11 +17223,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_red",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorRed",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorRed.png"
    },
    "imageCandidates": [
-    "color_red"
+    "color_red",
+    "UiMenuSystemCurrencyColorRed"
    ],
    "eventName": "radiance_event_dye_exchange_01"
   },
@@ -16915,11 +17245,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_blue",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlue",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlue.png"
    },
    "imageCandidates": [
-    "color_blue"
+    "color_blue",
+    "UiMenuSystemCurrencyColorBlue"
    ],
    "eventName": "radiance_event_dye_exchange_01"
   },
@@ -16936,11 +17267,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "radiance_event_dye_exchange_02"
   },
@@ -16957,11 +17289,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "radiance_event_dye_exchange_02"
   },
@@ -16978,11 +17311,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_red",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorRed",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorRed.png"
    },
    "imageCandidates": [
-    "color_red"
+    "color_red",
+    "UiMenuSystemCurrencyColorRed"
    ],
    "eventName": "radiance_event_dye_exchange_02"
   },
@@ -16999,11 +17333,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_blue",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlue",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlue.png"
    },
    "imageCandidates": [
-    "color_blue"
+    "color_blue",
+    "UiMenuSystemCurrencyColorBlue"
    ],
    "eventName": "radiance_event_dye_exchange_02"
   },
@@ -17020,11 +17355,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_yellow",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorYellow",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorYellow.png"
    },
    "imageCandidates": [
-    "color_yellow"
+    "color_yellow",
+    "UiMenuSystemCurrencyColorYellow"
    ],
    "eventName": "radiance_event_dye_exchange_03"
   },
@@ -17041,11 +17377,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_magenta",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorMagenta",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorMagenta.png"
    },
    "imageCandidates": [
-    "color_magenta"
+    "color_magenta",
+    "UiMenuSystemCurrencyColorMagenta"
    ],
    "eventName": "radiance_event_dye_exchange_03"
   },
@@ -17062,11 +17399,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "radiance_event_dye_exchange_03"
   },
@@ -17083,11 +17421,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "radiance_event_dye_exchange_03"
   },
@@ -17104,11 +17443,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_green",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorGreen",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorGreen.png"
    },
    "imageCandidates": [
-    "color_green"
+    "color_green",
+    "UiMenuSystemCurrencyColorGreen"
    ],
    "eventName": "radiance_event_dye_exchange_03"
   },
@@ -17125,11 +17465,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_red",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorRed",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorRed.png"
    },
    "imageCandidates": [
-    "color_red"
+    "color_red",
+    "UiMenuSystemCurrencyColorRed"
    ],
    "eventName": "radiance_event_dye_exchange_03"
   },
@@ -17146,11 +17487,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_magenta",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorMagenta",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorMagenta.png"
    },
    "imageCandidates": [
-    "color_magenta"
+    "color_magenta",
+    "UiMenuSystemCurrencyColorMagenta"
    ],
    "eventName": "radiance_event_dye_rotation_01"
   },
@@ -17167,11 +17509,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_cyan",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorCyan",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorCyan.png"
    },
    "imageCandidates": [
-    "color_cyan"
+    "color_cyan",
+    "UiMenuSystemCurrencyColorCyan"
    ],
    "eventName": "radiance_event_dye_rotation_01"
   },
@@ -17188,11 +17531,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_black",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlack",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlack.png"
    },
    "imageCandidates": [
-    "color_black"
+    "color_black",
+    "UiMenuSystemCurrencyColorBlack"
    ],
    "eventName": "radiance_event_dye_rotation_01"
   },
@@ -17209,11 +17553,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "radiance_event_dye_rotation_01"
   },
@@ -17230,11 +17575,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_red",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorRed",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorRed.png"
    },
    "imageCandidates": [
-    "color_red"
+    "color_red",
+    "UiMenuSystemCurrencyColorRed"
    ],
    "eventName": "radiance_event_dye_rotation_01"
   },
@@ -17251,11 +17597,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_blue",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorBlue",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorBlue.png"
    },
    "imageCandidates": [
-    "color_blue"
+    "color_blue",
+    "UiMenuSystemCurrencyColorBlue"
    ],
    "eventName": "radiance_event_dye_rotation_01"
   },
@@ -17272,11 +17619,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_yellow",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorYellow",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorYellow.png"
    },
    "imageCandidates": [
-    "color_yellow"
+    "color_yellow",
+    "UiMenuSystemCurrencyColorYellow"
    ],
    "eventName": "radiance_event_dye_rotation_02"
   },
@@ -17293,11 +17641,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_magenta",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorMagenta",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorMagenta.png"
    },
    "imageCandidates": [
-    "color_magenta"
+    "color_magenta",
+    "UiMenuSystemCurrencyColorMagenta"
    ],
    "eventName": "radiance_event_dye_rotation_02"
   },
@@ -17314,11 +17663,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_white",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorWhite",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorWhite.png"
    },
    "imageCandidates": [
-    "color_white"
+    "color_white",
+    "UiMenuSystemCurrencyColorWhite"
    ],
    "eventName": "radiance_event_dye_rotation_02"
   },
@@ -17335,11 +17685,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_green",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorGreen",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorGreen.png"
    },
    "imageCandidates": [
-    "color_green"
+    "color_green",
+    "UiMenuSystemCurrencyColorGreen"
    ],
    "eventName": "radiance_event_dye_rotation_02"
   },
@@ -17356,11 +17707,12 @@
    "resetEvent": "gen_shop_weekly_reset",
    "unlockRequires": [],
    "image": {
-    "name": "color_red",
-    "url": null
+    "name": "UiMenuSystemCurrencyColorRed",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/system/UiMenuSystemCurrencyColorRed.png"
    },
    "imageCandidates": [
-    "color_red"
+    "color_red",
+    "UiMenuSystemCurrencyColorRed"
    ],
    "eventName": "radiance_event_dye_rotation_02"
   },

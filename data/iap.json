@@ -1,8 +1,8 @@
 {
  "meta": {
-  "fetchedAt": 1798640876,
-  "builtAt": 1798640891,
-  "validUntil": 1798642685,
+  "fetchedAt": 1798645739,
+  "builtAt": 1798645741,
+  "validUntil": 1798647535,
   "baseTime": 1587366000
  },
  "items": [
@@ -27,11 +27,16 @@
    "unlocks": [
     {
      "name": "{{Seasons::iap_unlocks_SPASSR}}",
-     "url": null
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP32Pendant.png",
+     "label": "CharSkyKid_Neck_AP32Pendant"
     }
    ],
-   "image": null,
+   "image": {
+    "name": "CharSkyKid_Neck_AP32Pendant",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP32Pendant.png"
+   },
    "eventName": null,
+   "npcName": null,
    "platforms": "*",
    "giftable": false
   },
@@ -60,11 +65,16 @@
    "unlocks": [
     {
      "name": "{{Seasons::iap_unlocks_SPASSP3}}",
-     "url": null
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP32Pendant.png",
+     "label": "CharSkyKid_Neck_AP32Pendant"
     }
    ],
-   "image": null,
+   "image": {
+    "name": "CharSkyKid_Neck_AP32Pendant",
+    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP32Pendant.png"
+   },
    "eventName": null,
+   "npcName": null,
    "platforms": "*",
    "giftable": false
   },
@@ -87,8 +97,12 @@
     }
    ],
    "unlocks": [],
-   "image": null,
+   "image": {
+    "name": "UiMenuSeasonGiftAP32",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonGiftAP32.png"
+   },
    "eventName": null,
+   "npcName": null,
    "platforms": "*",
    "giftable": false
   },
@@ -111,8 +125,12 @@
     }
    ],
    "unlocks": [],
-   "image": null,
+   "image": {
+    "name": "UiMenuSeasonCandleAP32",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandleAP32.png"
+   },
    "eventName": null,
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -135,8 +153,12 @@
     }
    ],
    "unlocks": [],
-   "image": null,
+   "image": {
+    "name": "UiMenuSeasonCandleAP32",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandleAP32.png"
+   },
    "eventName": null,
+   "npcName": null,
    "platforms": "xsolla",
    "giftable": false
   },
@@ -159,8 +181,12 @@
     }
    ],
    "unlocks": [],
-   "image": null,
+   "image": {
+    "name": "UiMenuSeasonCandleAP32",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandleAP32.png"
+   },
    "eventName": null,
+   "npcName": null,
    "platforms": "xsolla",
    "giftable": false
   },
@@ -183,8 +209,12 @@
     }
    ],
    "unlocks": [],
-   "image": null,
+   "image": {
+    "name": "UiMenuSeasonCandleAP32",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandleAP32.png"
+   },
    "eventName": null,
+   "npcName": null,
    "platforms": "xsolla",
    "giftable": false
   },
@@ -208,6 +238,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_SunflowerHeadband.png"
    },
    "eventName": "global_webshop_start",
+   "npcName": null,
    "platforms": "xsolla",
    "giftable": false
   },
@@ -231,6 +262,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_Sprout.png"
    },
    "eventName": "global_webshop_start",
+   "npcName": null,
    "platforms": "xsolla",
    "giftable": false
   },
@@ -254,6 +286,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_SunflowerTie.png"
    },
    "eventName": "global_webshop_start",
+   "npcName": null,
    "platforms": "xsolla",
    "giftable": false
   },
@@ -277,6 +310,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_SunflowerSkirt.png"
    },
    "eventName": "global_webshop_start",
+   "npcName": null,
    "platforms": "xsolla",
    "giftable": false
   },
@@ -308,6 +342,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_FlowerPS.png"
    },
    "eventName": "global_flowflowerpack_launch",
+   "npcName": "tgc_paul",
    "platforms": "*",
    "giftable": true
   },
@@ -343,6 +378,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Traveler_02.png"
    },
    "eventName": "global_transcendent_traveler",
+   "npcName": "tgc_paul",
    "platforms": "*,-xsolla",
    "giftable": true
   },
@@ -378,6 +414,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Traveler_01.png"
    },
    "eventName": "global_pc_launch",
+   "npcName": "tgc_paul",
    "platforms": "*",
    "giftable": true
   },
@@ -405,6 +442,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP11GreenCoat_01.png"
    },
    "eventName": "global_rose_shop",
+   "npcName": "questroseiap",
    "platforms": "*",
    "giftable": true
   },
@@ -432,6 +470,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP11Scarf_01.png"
    },
    "eventName": "global_rose_shop",
+   "npcName": "questroseiap",
    "platforms": "*",
    "giftable": true
   },
@@ -459,6 +498,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP11Fox_01.png"
    },
    "eventName": "global_rose_shop",
+   "npcName": "questroseiap",
    "platforms": "*",
    "giftable": true
   },
@@ -486,6 +526,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP16ButterflyYellow.png"
    },
    "eventName": "global_aurora_encore",
+   "npcName": "aurora_cape_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -513,6 +554,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP16Microphone.png"
    },
    "eventName": "global_aurora_encore",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -540,6 +582,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP16OrangeLove.png"
    },
    "eventName": "global_aurora_encore",
+   "npcName": "aurora_orange_love_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -567,6 +610,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_AP16OrangeLove.png"
    },
    "eventName": "global_aurora_encore",
+   "npcName": "aurora_orange_love_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -594,6 +638,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_AuroraSneakers.png"
    },
    "eventName": "global_aurora_encore",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -621,6 +666,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_AP16MoonStar.png"
    },
    "eventName": "global_aurora_encore",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -648,6 +694,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_AP16SlateRunaway.png"
    },
    "eventName": "global_aurora_encore",
+   "npcName": "aurora_runaway_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -675,6 +722,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_AP16RunawayBob.png"
    },
    "eventName": "global_aurora_encore",
+   "npcName": "aurora_runaway_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -706,6 +754,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_AP21Crescent.png"
    },
    "eventName": "global_deer_shop",
+   "npcName": "ap21_retiap",
    "platforms": "*",
    "giftable": true
   },
@@ -733,6 +782,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP21Deer.png"
    },
    "eventName": "global_deer_shop",
+   "npcName": "ap21_retiap",
    "platforms": "*",
    "giftable": true
   },
@@ -760,6 +810,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP24Bell.png"
    },
    "eventName": "season_24_tail",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -791,6 +842,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_AP24ClassicEars.png"
    },
    "eventName": "season_24",
+   "npcName": "ap24shop",
    "platforms": "*",
    "giftable": true
   },
@@ -822,6 +874,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP24TriangleScarf.png"
    },
    "eventName": "season_24",
+   "npcName": "ap24shop",
    "platforms": "*",
    "giftable": true
   },
@@ -849,6 +902,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_AP24TriangleHat.png"
    },
    "eventName": "season_24",
+   "npcName": "ap24shop",
    "platforms": "*",
    "giftable": true
   },
@@ -876,6 +930,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP24Arms.png"
    },
    "eventName": "season_24",
+   "npcName": "ap24shop",
    "platforms": "*",
    "giftable": true
   },
@@ -903,6 +958,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_AP27MemoryFlowers.png"
    },
    "eventName": "season_27",
+   "npcName": "ap27_ch1shop",
    "platforms": "*",
    "giftable": true
   },
@@ -930,6 +986,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP27Darkness.png"
    },
    "eventName": "season_27",
+   "npcName": "ap27_ch1shop",
    "platforms": "*",
    "giftable": true
   },
@@ -957,6 +1014,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_AP27ManateeChibi.png"
    },
    "eventName": "season_27",
+   "npcName": "ap27_ch1shop",
    "platforms": "*",
    "giftable": true
   },
@@ -984,6 +1042,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP27ManateePlush.png"
    },
    "eventName": "season_27_ch1_shop",
+   "npcName": "ap27_ch2shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1015,6 +1074,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Tail_AP27ManateeTail.png"
    },
    "eventName": "season_27_ch1_shop",
+   "npcName": "ap27_ch2shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1046,6 +1106,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Tail_AP27KrillTail.png"
    },
    "eventName": "season_27_ch2_shop",
+   "npcName": "ap27_ch3shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1073,6 +1134,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP27Projector.png"
    },
    "eventName": "season_27_end_shop",
+   "npcName": "ap27_ch4shop",
    "platforms": "*,-nx",
    "giftable": true
   },
@@ -1100,6 +1162,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_AP31Starry.png"
    },
    "eventName": "season_31_start_shop",
+   "npcName": "ap31_starry_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1127,6 +1190,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_AP31StarryEarring.png"
    },
    "eventName": "season_31_start_shop",
+   "npcName": "ap31_starry_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1154,6 +1218,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AP31Wheat.png"
    },
    "eventName": "season_31_start_shop",
+   "npcName": "ap31shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1185,6 +1250,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP31Starry.png"
    },
    "eventName": "season_31_start_shop",
+   "npcName": "ap31_starry_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1212,6 +1278,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP31StarryUmbrella.png"
    },
    "eventName": "season_31_end_shop",
+   "npcName": "ap31_starry_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1239,6 +1306,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP32PearlBoat.png"
    },
    "eventName": "global_pearl",
+   "npcName": "ap32_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -1270,6 +1338,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_PastryShort.png"
    },
    "eventName": "old_retired_event",
+   "npcName": "cafe_shop_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -1297,6 +1366,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_PastryPlush.png"
    },
    "eventName": "old_retired_event",
+   "npcName": "cafe_shop_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -1324,6 +1394,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_PastryMini.png"
    },
    "eventName": "old_retired_event",
+   "npcName": "cafe_shop_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -1355,6 +1426,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_PastryBow.png"
    },
    "eventName": "old_retired_event",
+   "npcName": "cafe_shop_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -1386,6 +1458,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_RibbonDressCape.png"
    },
    "eventName": "global_twinribbon",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -1417,6 +1490,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_RibbonBow.png"
    },
    "eventName": "global_twinribbon",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -1444,6 +1518,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_KizunaAiTVPillow.png"
    },
    "eventName": "global_twinribbon",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -1479,6 +1554,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_KizunaAi.png"
    },
    "eventName": "global_twinribbon",
+   "npcName": "questtwinribbon_retshop",
    "platforms": "*",
    "giftable": true
   },
@@ -1506,6 +1582,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_MischiefBatWing.png"
    },
    "eventName": "global_halloween",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -1533,6 +1610,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_MischiefMagicHat.png"
    },
    "eventName": "global_halloween",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -1560,6 +1638,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_MischiefCat.png"
    },
    "eventName": "global_halloween",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -1591,6 +1670,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Tail_MischiefCat.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1618,6 +1698,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_MischiefFeatherHat.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1645,6 +1726,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MischiefBroom.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1672,6 +1754,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Raven.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1699,6 +1782,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Withered_01.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1730,6 +1814,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_Witch.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1757,6 +1842,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Spider_01.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1784,6 +1870,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MischiefPumpkin.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1815,6 +1902,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_MischiefCat.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1842,6 +1930,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MischiefCat.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1869,6 +1958,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_Crabula.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1896,6 +1986,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Crabula.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1923,6 +2014,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Cobweb.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1950,6 +2042,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_WitchHat_01.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -1977,6 +2070,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_SpiderWeb_01.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -2009,6 +2103,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_AP04Pumpkin_01.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -2041,6 +2136,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Bat.png"
    },
    "eventName": "global_halloween",
+   "npcName": "questmischief_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -2068,6 +2164,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_BandUniform.png"
    },
    "eventName": "global_music",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -2095,6 +2192,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_PianoUpright.png"
    },
    "eventName": null,
+   "npcName": "questmusic_shop",
    "platforms": "*,-xsolla",
    "giftable": true
   },
@@ -2122,6 +2220,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Violin.png"
    },
    "eventName": null,
+   "npcName": "questmusic_shop",
    "platforms": "*,-xsolla",
    "giftable": true
   },
@@ -2149,6 +2248,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Harp_02.png"
    },
    "eventName": null,
+   "npcName": "questmusic_shop",
    "platforms": "*,-xsolla",
    "giftable": true
   },
@@ -2176,6 +2276,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP04Guitar_02.png"
    },
    "eventName": null,
+   "npcName": "questmusic_shop",
    "platforms": "*,-xsolla",
    "giftable": true
   },
@@ -2203,6 +2304,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP07HandPan_02.png"
    },
    "eventName": null,
+   "npcName": "questmusic_shop",
    "platforms": "*,-xsolla",
    "giftable": true
   },
@@ -2234,6 +2336,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_YetiEarMuffs.png"
    },
    "eventName": "global_feast",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -2261,6 +2364,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_FeastSnowflake.png"
    },
    "eventName": "global_feast",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -2288,6 +2392,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_FeastScarf.png"
    },
    "eventName": "global_feast",
+   "npcName": "feast_iap_ret_vendor",
    "platforms": "*",
    "giftable": true
   },
@@ -2319,6 +2424,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_FeastLegWarmers.png"
    },
    "eventName": "global_feast",
+   "npcName": "feast_iap_ret_vendor",
    "platforms": "*",
    "giftable": true
   },
@@ -2346,6 +2452,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_FeastSnowman.png"
    },
    "eventName": "global_feast",
+   "npcName": "feast_iap_ret_vendor",
    "platforms": "*",
    "giftable": true
   },
@@ -2373,6 +2480,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_CrabbitPortal.png"
    },
    "eventName": "global_feast",
+   "npcName": "feast_iap_ret_vendor",
    "platforms": "*",
    "giftable": true
   },
@@ -2404,6 +2512,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_BlueBow.png"
    },
    "eventName": "global_feast",
+   "npcName": "feast_iap_ret_vendor",
    "platforms": "*",
    "giftable": true
   },
@@ -2431,6 +2540,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_YetiBoots.png"
    },
    "eventName": "global_feast",
+   "npcName": "feast_iap_ret_vendor",
    "platforms": "*",
    "giftable": true
   },
@@ -2458,6 +2568,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_WinterPuffer.png"
    },
    "eventName": "global_feast",
+   "npcName": "feast_iap_ret_vendor",
    "platforms": "*",
    "giftable": true
   },
@@ -2485,6 +2596,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SkyBallGoals.png"
    },
    "eventName": "global_feast",
+   "npcName": "feast_iap_ret_vendor",
    "platforms": "*",
    "giftable": true
   },
@@ -2512,6 +2624,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_YetiFur.png"
    },
    "eventName": "global_feast",
+   "npcName": "feast_iap_ret_vendor",
    "platforms": "*",
    "giftable": true
   },
@@ -2539,6 +2652,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SnowGlobe.png"
    },
    "eventName": "global_feast",
+   "npcName": "feast_iap_ret_vendor",
    "platforms": "*",
    "giftable": true
   },
@@ -2566,6 +2680,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_WinterElder_01.png"
    },
    "eventName": "global_feast",
+   "npcName": "feast_iap_ret_vendor",
    "platforms": "*",
    "giftable": true
   },
@@ -2593,6 +2708,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Snowflake_01.png"
    },
    "eventName": "global_feast",
+   "npcName": "feast_iap_ret_vendor",
    "platforms": "*",
    "giftable": true
   },
@@ -2620,6 +2736,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Elk.png"
    },
    "eventName": "global_feast",
+   "npcName": "tgc_nat_xmas",
    "platforms": "*",
    "giftable": true
   },
@@ -2647,6 +2764,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Snowflake.png"
    },
    "eventName": "global_feast",
+   "npcName": "tgc_nat_xmas",
    "platforms": "*",
    "giftable": true
   },
@@ -2679,6 +2797,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Xmas.png"
    },
    "eventName": "global_feast",
+   "npcName": "tgc_nat_xmas",
    "platforms": "*",
    "giftable": true
   },
@@ -2706,6 +2825,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_PersonalityNurseCap.png"
    },
    "eventName": "global_personality_storefronts",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -2733,6 +2853,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Face_PersonalityPurpleGlasses.png"
    },
    "eventName": "global_personality_storefronts",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -2760,6 +2881,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_PersonalityPuppyEars.png"
    },
    "eventName": "global_personality_storefronts",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -2787,6 +2909,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_PersonalityPaintbrush.png"
    },
    "eventName": "global_personality_storefronts",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -2819,6 +2942,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_FortunePony.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -2846,6 +2970,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FortunePanelDress.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -2873,6 +2998,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_FortunePonytail.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -2900,6 +3026,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_FortuneGlasses.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -2931,6 +3058,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_FortuneSnake.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -2958,6 +3086,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_FortuneFan.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -2985,6 +3114,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FortuneDragonRobe.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -3012,6 +3142,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_FortuneDragon.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -3039,6 +3170,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_DragonEarring.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -3066,6 +3198,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Orange.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -3101,6 +3234,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_RedFace.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -3128,6 +3262,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_WoolHat.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -3155,6 +3290,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Fish_01.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -3186,6 +3322,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_Fish_01.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -3213,6 +3350,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_FortuneUmbrella.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -3240,6 +3378,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FortuneMuralist.png"
    },
    "eventName": "global_daysoffortune",
+   "npcName": "fortune_iap",
    "platforms": "*",
    "giftable": true
   },
@@ -3267,6 +3406,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_MeteorPigtails.png"
    },
    "eventName": "global_daysoflove",
+   "npcName": "questloveiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3294,6 +3434,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_CrystalHearts.png"
    },
    "eventName": "global_daysoflove",
+   "npcName": "questloveiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3321,6 +3462,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Meteor.png"
    },
    "eventName": "global_daysoflove",
+   "npcName": "questloveiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3353,6 +3495,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Seesaw.png"
    },
    "eventName": "global_daysoflove",
+   "npcName": "questloveiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3385,6 +3528,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Swing.png"
    },
    "eventName": "global_daysoflove",
+   "npcName": "questloveiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3417,6 +3561,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_LoveBoat.png"
    },
    "eventName": "global_daysoflove",
+   "npcName": "questloveiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3444,6 +3589,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_HeartFirework.png"
    },
    "eventName": "global_daysoflove",
+   "npcName": "questloveiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3471,6 +3617,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_Bow.png"
    },
    "eventName": "global_daysoflove",
+   "npcName": "questloveiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3498,6 +3645,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TreasureCoin.png"
    },
    "eventName": "global_treasure",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -3525,6 +3673,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_TreasurePirate.png"
    },
    "eventName": "global_treasure",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -3552,6 +3701,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_CrabBandana.png"
    },
    "eventName": "global_treasure",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -3592,6 +3742,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_TreasurePants.png"
    },
    "eventName": "global_treasure",
+   "npcName": "questtreasure_return",
    "platforms": "*",
    "giftable": true
   },
@@ -3619,6 +3770,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_BloomSunflowerDress.png"
    },
    "eventName": "global_bloom",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -3646,6 +3798,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_BloomSunflowerUmbrella.png"
    },
    "eventName": "global_bloom",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -3673,6 +3826,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_BloomSunflowerEarring.png"
    },
    "eventName": "global_bloom",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -3700,6 +3854,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_RosePattern.png"
    },
    "eventName": "global_bloom",
+   "npcName": "questbloomiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3727,6 +3882,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_LilyUmbrella.png"
    },
    "eventName": "global_bloom",
+   "npcName": "questbloomiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3759,6 +3915,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_TeaTable.png"
    },
    "eventName": "global_bloom",
+   "npcName": "questbloomiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3791,6 +3948,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_WisteriaTeaTable.png"
    },
    "eventName": "global_bloom",
+   "npcName": "questbloomiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3823,6 +3981,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_PicnicBlanket.png"
    },
    "eventName": "global_bloom",
+   "npcName": "questbloomiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3850,6 +4009,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_Gardener.png"
    },
    "eventName": "global_bloom",
+   "npcName": "questbloomiap",
    "platforms": "*",
    "giftable": true
   },
@@ -3882,6 +4042,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_NatureWaterVeil.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -3913,6 +4074,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_NatureFins.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -3945,6 +4107,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_OceanWaves.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": "bellyscratch_nature",
    "platforms": "*",
    "giftable": true
   },
@@ -3981,6 +4144,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_SeaFoam.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": "bellyscratch_nature",
    "platforms": "*",
    "giftable": true
   },
@@ -4013,6 +4177,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_WaterWave.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": "bellyscratch_nature",
    "platforms": "*",
    "giftable": true
   },
@@ -4040,6 +4205,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_NatureWater.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": "bellyscratch_nature",
    "platforms": "*",
    "giftable": true
   },
@@ -4072,6 +4238,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_BlueSunglasses.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": "bellyscratch_nature",
    "platforms": "*",
    "giftable": true
   },
@@ -4099,6 +4266,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MusicShell.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": "bellyscratch_nature",
    "platforms": "*",
    "giftable": true
   },
@@ -4131,6 +4299,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_SeaTurtle_01.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": "bellyscratch_nature",
    "platforms": "*",
    "giftable": true
   },
@@ -4158,6 +4327,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_SeaTurtle_01.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": "bellyscratch_nature",
    "platforms": "*",
    "giftable": true
   },
@@ -4185,6 +4355,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_Ocean_01.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": "bellyscratch_nature",
    "platforms": "*",
    "giftable": true
   },
@@ -4212,6 +4383,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Ocean_01.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": "bellyscratch_nature",
    "platforms": "*",
    "giftable": true
   },
@@ -4239,6 +4411,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_ClassicOne_EarthDay.png"
    },
    "eventName": "global_nature_2026",
+   "npcName": "bellyscratch_nature",
    "platforms": "*",
    "giftable": true
   },
@@ -4271,6 +4444,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_ColorBeret.png"
    },
    "eventName": "global_rainbow",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -4298,6 +4472,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_ColorTiedJumpsuit.png"
    },
    "eventName": "global_rainbow",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -4325,6 +4500,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_ColorSleek.png"
    },
    "eventName": "global_rainbow",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -4361,6 +4537,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_ColorFacepaint.png"
    },
    "eventName": "global_rainbow",
+   "npcName": "questrainbow_return",
    "platforms": "*",
    "giftable": true
   },
@@ -4388,6 +4565,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_ColorShawl.png"
    },
    "eventName": "global_rainbow",
+   "npcName": "questrainbow_return",
    "platforms": "*",
    "giftable": true
   },
@@ -4420,6 +4598,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_RainbowDarkLoafers.png"
    },
    "eventName": "global_rainbow",
+   "npcName": "questrainbow_return",
    "platforms": "*",
    "giftable": true
   },
@@ -4447,6 +4626,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_JarBubbleMachine.png"
    },
    "eventName": "global_rainbow",
+   "npcName": "questrainbow_return",
    "platforms": "*",
    "giftable": true
   },
@@ -4479,6 +4659,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_RainbowPoppy_01.png"
    },
    "eventName": "global_rainbow",
+   "npcName": "questrainbow_return",
    "platforms": "*",
    "giftable": true
   },
@@ -4506,6 +4687,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_RainbowHat_01.png"
    },
    "eventName": "global_rainbow",
+   "npcName": "questrainbow_return",
    "platforms": "*",
    "giftable": true
   },
@@ -4533,6 +4715,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_RainbowEarring_01.png"
    },
    "eventName": "global_rainbow",
+   "npcName": "questrainbow_return",
    "platforms": "*",
    "giftable": true
   },
@@ -4565,6 +4748,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_RainbowPoppy_02.png"
    },
    "eventName": "global_rainbow",
+   "npcName": "questrainbow_return",
    "platforms": "*",
    "giftable": true
   },
@@ -4592,6 +4776,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_RainbowHeadphones_01.png"
    },
    "eventName": "global_rainbow",
+   "npcName": "questrainbow_return",
    "platforms": "*",
    "giftable": true
   },
@@ -4624,6 +4809,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_DarkRainbowEarring.png"
    },
    "eventName": "global_rainbow",
+   "npcName": "questrainbow_return",
    "platforms": "*",
    "giftable": true
   },
@@ -4651,6 +4837,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_DarkRainbow.png"
    },
    "eventName": "global_rainbow",
+   "npcName": "questrainbow_return",
    "platforms": "*",
    "giftable": true
   },
@@ -4678,6 +4865,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TGCBlackHoodie.png"
    },
    "eventName": "global_skyfest",
+   "npcName": "questanniversary_retiap",
    "platforms": "*",
    "giftable": true
   },
@@ -4705,6 +4893,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_OreoSlipper.png"
    },
    "eventName": "global_skyfest",
+   "npcName": "questanniversary_retiap",
    "platforms": "*",
    "giftable": true
   },
@@ -4732,6 +4921,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SkykidPlushie.png"
    },
    "eventName": "global_skyfest",
+   "npcName": "questanniversary_retiap",
    "platforms": "*",
    "giftable": true
   },
@@ -4763,6 +4953,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_AnnivButterfly.png"
    },
    "eventName": "global_skyfest",
+   "npcName": "questanniversary_retiap",
    "platforms": "*",
    "giftable": true
   },
@@ -4790,6 +4981,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_AnnivTuxedo.png"
    },
    "eventName": "global_skyfest",
+   "npcName": "questanniversary_retiap",
    "platforms": "*",
    "giftable": true
   },
@@ -4821,6 +5013,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AnniversaryPopcorn.png"
    },
    "eventName": "global_skyfest",
+   "npcName": "questanniversary_retiap",
    "platforms": "*",
    "giftable": true
   },
@@ -4848,6 +5041,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_OreoHeadband.png"
    },
    "eventName": "global_skyfest",
+   "npcName": "questanniversary_retiap",
    "platforms": "*",
    "giftable": true
   },
@@ -4875,6 +5069,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_BirthdayOreo.png"
    },
    "eventName": "global_skyfest",
+   "npcName": "questanniversary_retiap",
    "platforms": "*",
    "giftable": true
   },
@@ -4902,6 +5097,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TGCWireframeEvergreen.png"
    },
    "eventName": "global_office_shop",
+   "npcName": "tgc_paul",
    "platforms": "*,-xsolla",
    "giftable": true
   },
@@ -4929,6 +5125,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_TriumphIce.png"
    },
    "eventName": "global_competition",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -4960,6 +5157,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_TriumphIceSkates.png"
    },
    "eventName": "global_competition",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -4987,6 +5185,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_GreekRobe.png"
    },
    "eventName": "global_competition",
+   "npcName": "competition_shy",
    "platforms": "*",
    "giftable": true
   },
@@ -5014,6 +5213,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Laurel.png"
    },
    "eventName": "global_competition",
+   "npcName": "competition_shy",
    "platforms": "*",
    "giftable": true
   },
@@ -5045,6 +5245,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_SunlightDuckFlippers.png"
    },
    "eventName": "global_summer",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -5072,6 +5273,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_CrabFloat.png"
    },
    "eventName": "global_summer",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -5099,6 +5301,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_SunlightSunglasses.png"
    },
    "eventName": "global_summer",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -5130,6 +5333,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_SunlightDress.png"
    },
    "eventName": "global_summer",
+   "npcName": "questsummer_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -5157,6 +5361,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_LinenCover.png"
    },
    "eventName": "global_summer",
+   "npcName": "questsummer_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -5184,6 +5389,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_SunnyEarring.png"
    },
    "eventName": "global_summer",
+   "npcName": "questsummer_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -5211,6 +5417,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Surfboard.png"
    },
    "eventName": "global_summer",
+   "npcName": "questsummer_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -5238,6 +5445,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_SunlightSandals.png"
    },
    "eventName": "global_summer",
+   "npcName": "questsummer_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -5270,6 +5478,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MarshmallowSet.png"
    },
    "eventName": "global_summer",
+   "npcName": "questsummer_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -5297,6 +5506,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_Jellyfish_01.png"
    },
    "eventName": "global_summer",
+   "npcName": "questsummer_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -5324,6 +5534,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Shell_01.png"
    },
    "eventName": "global_summer",
+   "npcName": "questsummer_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -5356,6 +5567,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_SummerUmbrella_01.png"
    },
    "eventName": "global_summer",
+   "npcName": "questsummer_shop",
    "platforms": "*",
    "giftable": true
   },
@@ -5383,6 +5595,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_ChildrenWhiteEyelash.png"
    },
    "eventName": "global_camping",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -5410,6 +5623,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_MoonlightLute.png"
    },
    "eventName": "global_moonlight",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -5437,6 +5651,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hat_MoonlightHalo.png"
    },
    "eventName": "global_moonlight",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -5464,6 +5679,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_MoonlightVeil.png"
    },
    "eventName": "global_moonlight",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -5491,6 +5707,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_Moonlight.png"
    },
    "eventName": "global_moonlight",
+   "npcName": "questmoonlight_return",
    "platforms": "*",
    "giftable": true
   },
@@ -5522,6 +5739,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_MoonlightUpdo.png"
    },
    "eventName": "global_moonlight",
+   "npcName": "questmoonlight_return",
    "platforms": "*",
    "giftable": true
   },
@@ -5549,6 +5767,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_MoonEarring.png"
    },
    "eventName": "global_moonlight",
+   "npcName": "questmoonlight_return",
    "platforms": "*",
    "giftable": true
   },
@@ -5581,6 +5800,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_Lantern.png"
    },
    "eventName": "global_moonlight",
+   "npcName": "questmoonlight_return",
    "platforms": "*",
    "giftable": true
   },
@@ -5608,6 +5828,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_Bunny_01.png"
    },
    "eventName": "global_moonlight",
+   "npcName": "questmoonlight_return",
    "platforms": "*",
    "giftable": true
   },
@@ -5635,6 +5856,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Feet_BunnySlippers.png"
    },
    "eventName": "global_moonlight",
+   "npcName": "questmoonlight_return",
    "platforms": "*",
    "giftable": true
   },
@@ -5658,6 +5880,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_StyleFurCoat.png"
    },
    "eventName": "global_fashion",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -5685,6 +5908,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Hair_StyleButterflyClip.png"
    },
    "eventName": "global_fashion",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -5720,6 +5944,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Face_Monocle.png"
    },
    "eventName": "global_fashion",
+   "npcName": "questfashionreturn",
    "platforms": "*",
    "giftable": true
   },
@@ -5747,6 +5972,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Body_FashionJeans.png"
    },
    "eventName": "global_fashion",
+   "npcName": "questfashionreturn",
    "platforms": "*",
    "giftable": true
   },
@@ -5774,6 +6000,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_FlameSunglasses.png"
    },
    "eventName": "global_fashion",
+   "npcName": "questfashionreturn",
    "platforms": "*",
    "giftable": true
   },
@@ -5801,6 +6028,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_HeartSunglasses.png"
    },
    "eventName": "global_fashion",
+   "npcName": "questfashionreturn",
    "platforms": "*",
    "giftable": true
   },
@@ -5845,6 +6073,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_SwitchRed_01.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "nx",
    "giftable": true
   },
@@ -5876,6 +6105,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_MothAntenna.png"
    },
    "eventName": "global_mainstreet",
+   "npcName": "shopmoth",
    "platforms": "*",
    "giftable": true
   },
@@ -5907,6 +6137,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Mask_SparrowCheeks.png"
    },
    "eventName": "global_mainstreet",
+   "npcName": "shopsparrow",
    "platforms": "*",
    "giftable": true
   },
@@ -5939,6 +6170,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_ClassicOne_Orange.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "*,-xsolla",
    "giftable": true
   },
@@ -5966,6 +6198,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -5993,6 +6226,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -6025,6 +6259,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Horn_FlowerPoppy_01.png"
    },
    "eventName": "global_covid_relief",
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -6052,6 +6287,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -6076,7 +6312,8 @@
    "unlocks": [
     {
      "name": "CharSkyKid_Wing_ClassicOne_TGCBlue$",
-     "url": null
+     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Wing_ClassicOne_TGCBlue.png",
+     "label": "CharSkyKid_Wing_ClassicOne_TGCBlue"
     }
    ],
    "image": {
@@ -6084,6 +6321,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": "tgc_paul",
    "platforms": "*,-xsolla",
    "giftable": true
   },
@@ -6116,6 +6354,7 @@
     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Prop_AP14Guitar_02.png"
    },
    "eventName": null,
+   "npcName": "tgc_paul",
    "platforms": "*,-xsolla",
    "giftable": true
   },
@@ -6143,6 +6382,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "*",
    "giftable": true
   },
@@ -6170,6 +6410,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "funtap",
    "giftable": false
   },
@@ -6197,6 +6438,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "funtap",
    "giftable": false
   },
@@ -6224,6 +6466,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "funtap",
    "giftable": false
   },
@@ -6251,6 +6494,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "funtap",
    "giftable": false
   },
@@ -6278,6 +6522,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "funtap",
    "giftable": false
   },
@@ -6305,6 +6550,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "funtap",
    "giftable": false
   },
@@ -6332,6 +6578,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "funtap",
    "giftable": false
   },
@@ -6359,6 +6606,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "funtap",
    "giftable": false
   },
@@ -6386,6 +6634,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "funtap",
    "giftable": false
   },
@@ -6413,6 +6662,7 @@
     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/heart/UiMenuHeartCandle.png"
    },
    "eventName": null,
+   "npcName": null,
    "platforms": "funtap",
    "giftable": false
   }
