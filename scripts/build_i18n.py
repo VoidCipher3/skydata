@@ -13,8 +13,9 @@ items 涵蓋兩區：
     commerce —— iaplist 的 commerce_item_name_* / commerce_item_desc_*
                 語言包裡有現成的，直接撈（約 399 條）
     items    —— generic 的 item_name（資產名）
-                語言包**沒有**對應 key（localized_name 843 筆全空就是證據），
-                所以這裡只產骨架，值先留空，由你手動補。
+                魔法與祝福類在語言包裡有正式名稱，key 要加前綴才查得到
+                （dnd → consumable_name_dnd）；裝扮與道具類沒有，
+                先留空，由你手動補。
 
 前端遇到空值或缺 key 會自動退回顯示原始名稱，不會留白，
 所以骨架不完整也不會讓站壞掉 —— 只是那些商品顯示成資產名。
@@ -41,6 +42,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from shop_common import dump_json, load_json  # noqa: E402
 
 QUEST_PREFIX = "daily_quest_"
+ITEM_PREFIXES = ("consumable_name_", "lootbox_name_", "")
 
 # "key" = "value";   —— value 裡可能有跳脫的引號
 LINE_RE = re.compile(r'^\s*"((?:[^"\\]|\\.)*)"\s*=\s*"((?:[^"\\]|\\.)*)"\s*;\s*$')
@@ -147,8 +149,7 @@ def main() -> None:
 
         items = dict(old_items)
         for key in want_items:
-            # 語言包裡通常沒有，但還是試一下 —— 有就省一條手工
-            raw_val = table.get(key)
+            raw_val = next((table[p + key] for p in ITEM_PREFIXES if table.get(p + key)), None)
             items[key] = old_items.get(key) or (clean(raw_val) if raw_val else "")
 
         outputs[out_path] = {
@@ -170,6 +171,13 @@ def main() -> None:
         missing = [k for k in want_commerce if k not in commerce]
         if missing:
             print(f"    語言包缺這 {len(missing)} 條 commerce key，例如：{missing[:3]}")
+
+    # 官方語言包漏翻的 commerce（例如蠟燭包）先用英文頂著，總比顯示 key 好。
+    # 之後官方補上翻譯，上面會直接蓋掉。
+    english = outputs.get(os.path.join(args.out, "items.en.json"), {}).get("commerce", {})
+    for path, data in outputs.items():
+        if "commerce" in data:
+            data["commerce"] = dict(sorted({**english, **data["commerce"]}.items()))
 
     for path, data in outputs.items():
         dump_json(path + ".tmp", data)

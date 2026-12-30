@@ -1,106 +1,135 @@
 # skydata
 
-《Sky: Children of the Light》每日任務與商店資訊追蹤站，支援繁中／簡中／English。
+《Sky: Children of the Light（光·遇）》每日任務與商店資訊追蹤站，支援繁中／簡中／English。非官方專案，內容如與遊戲有落差，請以遊戲公告為準。
 
 網址：https://voidcipher3.github.io/skydata
 
-## 主要功能
+## 頁面
 
-- 每日任務自動更新與歷史紀錄
-- IAP／遊戲內商店資訊
-- 活動排程與即時上架狀態
-- 商品圖片與 Manifest 對照
-- 禮包／商店資料變動紀錄與兩時點對照
-- 多語系商品名稱與介面
-- Cloudflare Worker 手動／自動更新
+| 頁面 | 內容 |
+|---|---|
+| `index.html` | 首頁 |
+| `quest.html` | 今日／明日任務、蠟燭位置、歷史查詢 |
+| `iap.html` | 禮包價格、內容物、上架狀態 |
+| `shop.html` | 遊戲內商店價格、限購、重置時間 |
+| `history.html` | 禮包與商店的資料變動，可對照任意兩個時間點 |
+
+## 更新流程
+
+Cloudflare Worker 定時觸發 GitHub Actions（`.github/workflows/daily_quest.yml`），依序執行：
+
+1. `fetch_raw.py`：登入遊戲 API，原始回應存到 `raw/`
+2. 下載圖片站的 `manifest.json`
+3. `fetch_strings.py`、`build_i18n.py`：下載最新語言包，更新 `i18n/`
+4. `build_quest.py`：產生 `data.json` 與 `archive/`
+5. `build_shop.py`：產生 `data/iap.json`、`shop.json`、`events.json`
+6. 檢查輸出的 JSON 與資料時間
+7. `build_diff.py`：和上次比對，累積到 `data/history/`
+8. 部署 Worker，commit 並 push
+
+第 3、7 步失敗不會中斷流程：前者沿用既有翻譯，後者下次執行時補上。但 workflow 仍會顯示成功，要點進去才看得到。
+
+### 排程
+
+每天在遊戲刷新前 30 分與刷新當下各跑一次，也可以在任務頁用密碼手動刷新。
+
+| | 台灣時間 |
+|---|---|
+| 夏令 | 14:30、15:00 |
+| 冬令 | 15:30、16:00 |
+
+`worker/wrangler.toml` 的 `crons` 只認 UTC，所以兩季的時間都排，再由 `worker/src/index.js` 的 `CRON_RUN_AT` 依洛杉磯時間放行。**改排程時兩邊要一起改。**
 
 ## 專案架構
 
 ```text
+.github/workflows/
+└── daily_quest.yml      檔名要和 wrangler.toml 的 GH_WORKFLOW_FILE 一致
+
 scripts/
-├── build_quest.py
-├── build_shop.py
-├── build_diff.py
-├── build_i18n.py
-├── shop_common.py
-├── fetch_raw.py
-├── fetch_strings.py
-└── lang
+├── fetch_raw.py         抓遊戲 API
+├── fetch_strings.py     從 skydownload 下載語言包
+├── build_quest.py       每日任務與歷史
+├── build_shop.py        禮包、商店、活動
+├── build_diff.py        變動紀錄
+├── build_i18n.py        多語系資料
+└── shop_common.py       共用模組
 
 assets/
-├── shop.js
-├── history.js
+├── shop.js              禮包、商店、對照頁共用
+├── history.js           對照頁
 └── shop.css
 
+data.json                每日任務
+archive/                 每月任務歷史
 data/
-├── data.json
 ├── iap.json
 ├── shop.json
-├── events.json
+├── events.json          活動時間、重置時間、幣別
 └── history/
-    ├── changes.json
-    └── baseline.json
+    ├── changes.json     變動紀錄，無法重建
+    └── baseline.json    下次比對的基準
 
-archive/
 i18n/
-config/
-worker/
+├── ui.*.json            介面文字，手動維護
+├── quests.*.json        任務文字，自動產生
+├── shops.json           商店與 NPC 的名稱、順序，手動維護
+└── items.*.json         commerce 自動產生，items 手動翻譯
 
-index.html
-iap.html
-shop.html
-history.html
-
-.github/workflows/deploy.yml
+config/tier_price.json   禮包 tier 對應的各幣別價格
+worker/                  定時觸發、手動刷新、網站伺服
 ```
-
-- `build_quest.py`：產生每日任務與歷史資料
-- `build_shop.py`：產生商店與活動資料
-- `build_diff.py`：比對前後兩次抓取，累積變動紀錄
-- `build_i18n.py`：產生多語系資料（只增不刪，CI 自動執行）
-- `fetch_strings.py`：從 skydownload 下載最新語言包
-- `fetch_raw.py` : 抓取數據
-- `shop.js`：IAP／商店共用前端邏輯
-- `worker/`：手動及 Cron 更新
 
 ## 重要設計
 
 ### 圖片
 
-圖片存在性直接查 `raw/manifest.json`，不逐張探測。
+圖片是否存在直接查圖片站的 `manifest.json`，不逐張探測。`manifest.aliases` 用來對上不同資料來源的圖片名稱，缺了它，商店圖片覆蓋率會大幅下降。
 
-`manifest.aliases` 用來處理不同資料來源的圖片名稱差異。
+染料圖是白色線稿，前端用 SVG `feColorMatrix` 上色，色碼在 `assets/shop.js` 的 `DYE_COLORS`，和 skytrust 相同。
+
+季票與季蠟包的圖示是範本變數，build 會依活動排程的 `season_NN` 換成當季的圖，換季不用手動改。
 
 ### 上架狀態
 
-Build 不寫死商品狀態，只保存 `eventName`。
+Build 不寫死狀態，只保存 `eventName`，由前端依 `events.json` 和目前時間即時判斷：常駐、上架中、即將上架、目前不可購買。活動開始後不必等下一次 build。
 
-前端依 `events.json` + 目前時間即時判斷：
+上游不提供已結束的活動，所以「已結束」和「還沒排檔期」無法分辨，一律顯示「目前不可購買」。
 
-- 常駐
-- 常駐（活動）
-- 上架中
-- 即將上架
-- 目前不可購買
+### 密集版
 
-因此活動開始後不必等下一次 build 才更新狀態。
+`shop.html` 與 `iap.html` 可切換「密集／詳細」，預設密集：一間店一塊，格子順序照 API 原始順序，和遊戲內一致。
+
+- 顯示上架中、常駐，以及已排定時間的（變淡並標開賣日期）；沒有檔期的不顯示
+- 商店頁依 `shopName` 分塊，`NoShop` 的商品（多為家具加購）集中放在最後
+- 酬賓商店的商品（`tier` 0 且限 `xsolla`）遊戲 API 沒有點數，前端直接讀 skyiap 的 `data/loyalty.json`；讀不到只標「酬賓兌換」
+- 限 `funtap` 平台的禮包，密集版不顯示
+- 禮包頁依 `npcName`（上游的 `npc_names`）分塊；沒有 NPC 的放最後，並依平台分開
+- 商店、NPC 的名稱與順序在 `i18n/shops.json`，只手動維護，CI 不會改寫；名稱留空就顯示代碼
+- `itemType` 為 `inventory_unlock` 的是一次性解鎖，玩家買過就會從遊戲商店消失，網站不知道玩家買過什麼，所以一律顯示
 
 ### 資料對照
 
-`history.html` 讀 `data/history/changes.json`，從 2026-12-30 開始累積，不含更早的資料。
+從 2026-12-30 開始累積，不含更早的資料。
 
 - 記的是 API 資料的變動，**不等於上下架**：上游會提前放進還沒開賣的商品
-- 商店商品搬店時 `id` 會變，所以 `id` 對不上的再用內部名稱一對一配對
+- 商店商品搬到另一間商店時 `id` 會變，所以 `id` 對不上的，再用內部名稱一對一配對
 - 圖片網址與換算金額不參與比對
-- 單次移除超過 30% 視為上游回傳不完整，不寫入；確認無誤用 `--force`
-- `changes.json` 無法重建，不要刪；`baseline.json` 要跟它一起還原
+- 單次移除超過 30% 視為上游回傳不完整，不寫入；確認無誤用 `python scripts/build_diff.py --force`
+- `changes.json` 刪掉就沒了；要還原時，和 `baseline.json` 一起從 git 還原
+
+### 翻譯
+
+- `quests` 與 `commerce` 來自遊戲語言包，自動更新
+- 商店商品名（`items`）：魔法、祝福類從語言包自動填；裝扮、道具類語言包沒有，要手動填，空白時前端顯示資產代碼
+- 三區都只增不刪，商品下架後名稱仍會保留
 
 ### 時間
 
-- 內部統一使用 Epoch
+- 內部統一使用 epoch 秒，只在顯示時轉成當地時間
 - 遊戲換日使用 `America/Los_Angeles`
-- Daily／Weekly reset 會自動外推
-- 倒數同時顯示絕對時間
+- 每日、每週重置會自動外推；每月、每年重置不外推，過期顯示「待更新」
+- 倒數旁邊同時顯示絕對時間
 
 ### 資料新鮮度
 
@@ -110,11 +139,38 @@ Build 不寫死商品狀態，只保存 `eventName`。
 | `26–50h` | 黃色警告 |
 | `> 50h` | 紅色警告，停用倒數 |
 
-`meta.fetchedAt` 使用上游 `server_time`，避免 Runner 時鐘影響判斷。
+`meta.fetchedAt` 使用上游 `server_time`，避免 runner 時鐘影響判斷。
+
+## 本機開發
+
+只看頁面，在 repo 根目錄執行後開 http://localhost:8000 ：
+
+```bash
+python -m http.server
+```
+
+要重新抓資料，先 `pip install requests tzdata`，並在 `.env` 放憑證（格式見 `scripts/fetch_raw.py` 開頭）。
+
+提交前注意：
+
+- CI 會自己 commit，push 前先 `git pull --rebase --autostash`
+- `data.json`、`archive/`、`data/` 由 CI 產生，本機重建過就用 `git restore data.json archive data` 還原，不要 commit
+- 改 Worker 要先 push：CI 每次都用 repo 的版本重新部署，只在本機部署的修改會被蓋掉
+
+### Secrets
+
+| 位置 | 名稱 |
+|---|---|
+| GitHub Actions | `B`、`LOGIN_BODY`、`LOGIN_HEADERS`（選用）、`CLOUDFLARE_API_TOKEN`、`CLOUDFLARE_ACCOUNT_ID` |
+| Cloudflare Worker | `REFRESH_PASSWORD`、`GH_TOKEN` |
 
 ## 目前待處理
 
-1. Generic 商品翻譯，優先處理 56 筆無圖片商品
-2. `tier_price.json` 補 TWD／CNY
-3. Worker refresh endpoint 加入失敗節流
+1. 裝扮、道具類的商店商品名翻譯
+2. 商店資料抓取失敗時，不要連累每日任務
+3. 超過一天沒更新時主動通知
 4. 決定 GitHub Pages／Cloudflare 的正式資料入口
+
+## 授權
+
+見 [LICENSE](LICENSE)。

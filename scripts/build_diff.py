@@ -3,7 +3,7 @@
 輸入：
     data/iap.json、data/shop.json   build_shop.py 的產物（要排在它與 Verify 之後）
     data/history/baseline.json      上次比對完的狀態
-    raw/manifest.json               只拿圖片網址前綴，沒有也能跑
+    raw/manifest.json               圖片網址前綴與最新路徑，沒有也能跑
 
 輸出（data/history/）：
     changes.json    變動紀錄（累積，刪掉就無法重建），history.html 讀這份
@@ -37,7 +37,7 @@ from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_shop import _resolve_image_base  # noqa: E402
-from shop_common import load_json  # noqa: E402
+from shop_common import Manifest, load_json  # noqa: E402
 
 FORMAT = 1
 
@@ -87,6 +87,24 @@ def shop_record(item: dict, base: str) -> dict:
 def content(rec: dict) -> dict:
     """實際參與比對的部分。id 另外處理：只有 id 變、內容沒變不算變動。"""
     return {k: v for k, v in rec.items() if k != "id" and not k.startswith("_")}
+
+
+def refresh_images(log: dict, mf: Manifest) -> int:
+    """舊紀錄的圖片路徑換成目前的位置，回傳更新了幾筆。
+
+    圖片站會調整分類（nonoutfit/ → nonoutfit/menu/currency/），檔名不變、路徑會變。
+    查不到的保留原樣，不清掉。
+    """
+    changed = 0
+    for entry in log["changes"]:
+        for kind in ("iap", "shop"):
+            for rec in (r for op in entry[kind] for r in op if r):
+                img = rec.get("_image")
+                path = mf.path_of(img["name"]) if img else None
+                if path and path != img["url"]:
+                    img["url"] = path
+                    changed += 1
+    return changed
 
 
 def index(records: list[dict], label: str) -> dict:
@@ -190,6 +208,9 @@ def main() -> None:
         if entry["iap"] or entry["shop"]:
             log["changes"].append(entry)
 
+    moved = refresh_images(log, Manifest.load(args.manifest))
+    if moved:
+        print(f"更新舊紀錄的圖片路徑：{moved} 筆")
     log["meta"].update(fetchedAt=now, imageBase=base)
     write_all({log_path: log, base_path: current})
 

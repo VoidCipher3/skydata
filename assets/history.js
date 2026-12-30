@@ -106,7 +106,7 @@
   /* ---------- 繪製 ---------- */
 
   function price(rec, kind) {
-    if (kind === 'iap') return C.formatMoney(rec._prices) || t('tierLabel', { n: rec.tier });
+    if (kind === 'iap') return C.iapPrice(rec, rec._prices);
     return rec.cost === 0 ? t('freeTag') : rec.cost + ' ' + rec.currency;
   }
 

@@ -105,5 +105,16 @@
  "field_shopName": "商店",
  "field_maxPerCycle": "每周期限购",
  "field_resetEvent": "重置周期",
- "field_unlockRequires": "需先解锁"
+ "field_unlockRequires": "需先解锁",
+ "viewCompact": "密集",
+ "viewDetail": "详细",
+ "close": "关闭",
+ "shopOther": "其他（家具加购等）",
+ "hiddenCount": "另有 {n} 项没有档期，可用状态筛选或切到详细查看",
+ "ownOnce": "一次性解锁，买过就会从游戏商店消失",
+ "noNpc": "没有 NPC（商店菜单）",
+ "noNpcPlatform": "没有 NPC（{p} 限定）",
+ "loyalty": "酬宾兑换",
+ "loyaltyPoints": "{n} 点",
+ "loyaltyShop": "酬宾商店（官网点数兑换）"
 }

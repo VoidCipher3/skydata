@@ -34,11 +34,14 @@ from shop_common import (  # noqa: E402
     Manifest,
     build_event_index,
     consumable_icon_map,
+    currency_asset,
+    current_season,
     dump_json,
     extract_resets,
     iap_candidates,
     load_json,
     requirement_candidates,
+    season_candidates,
     shop_candidates,
 )
 
@@ -72,7 +75,22 @@ def _price_table(path: str) -> dict:
     return {"default": "USD", "currencies": {}, "tiers": {}}
 
 
-def build_iap(iap_list: list[dict], mf: Manifest, tiers: dict) -> list[dict]:
+def _unlock(name: str, mf: Manifest, season_art: list[str]) -> dict | None:
+    """內容物的圖。name 一律保留上游原文 —— build_diff.py 靠它比對，
+    換成解析後的名稱會在每次換季時記成一筆假變動。"""
+    if name.startswith("{{"):
+        hit = mf.resolve_first(season_art)
+    else:
+        hit = mf.resolve_first([name.rstrip("$")])   # 上游有一筆尾巴多了 $
+    if not hit:
+        return {"name": name, "url": None}
+    out = {"name": name, "url": hit["url"]}
+    if hit["url"] and hit["name"] != name:
+        out["label"] = hit["name"]
+    return out
+
+
+def build_iap(iap_list: list[dict], mf: Manifest, tiers: dict, season: str | None) -> list[dict]:
     out = []
     for item in iap_list:
         # iaplist 的常駐品是「完全沒有 event_name 這個 key」，不是空字串 ——
@@ -90,9 +108,8 @@ def build_iap(iap_list: list[dict], mf: Manifest, tiers: dict) -> list[dict]:
             if ctype and ccount:
                 bonus.append({"currency": ctype, "count": ccount})
 
-        unlocks = [
-            mf.resolve_first([a]) for a in item.get("unlocks", []) if a
-        ]
+        season_art = season_candidates(item["id"], season)
+        unlocks = [_unlock(a, mf, season_art) for a in item.get("unlocks", []) if a]
 
         out.append({
             "id": item["id"],
@@ -104,8 +121,10 @@ def build_iap(iap_list: list[dict], mf: Manifest, tiers: dict) -> list[dict]:
             "prices": tiers.get(str(item.get("tier")), {}),
             "bonus": bonus,
             "unlocks": [u for u in unlocks if u],
-            "image": mf.resolve_first(iap_candidates(item)),
+            "image": mf.resolve_first(iap_candidates(item) + season_art),
             "eventName": event_name,
+            # 在哪個 NPC 那裡買。實測最多一個；蠟燭包、季票等沒有這個欄位
+            "npcName": next(iter(item.get("npc_names") or []), None),
             "platforms": item.get("platforms", "*"),
             "giftable": bool(item.get("giftable")),
         })
@@ -115,7 +134,7 @@ def build_iap(iap_list: list[dict], mf: Manifest, tiers: dict) -> list[dict]:
 def build_shop(shop_defs: list[dict], mf: Manifest, icon_map: dict[str, str]) -> list[dict]:
     out = []
     for row in shop_defs:
-        candidates = shop_candidates(row, icon_map)
+        candidates = shop_candidates(row, icon_map, mf)
         out.append({
             "id": row["id"],
             "name": row.get("name"),            # 內部 ID，不是顯示用
@@ -177,7 +196,9 @@ def main() -> None:
     tier_cfg = _price_table(args.tiers)
     events = build_event_index(schedule)
 
-    iap = build_iap(iap_raw["iap_list"], mf, tier_cfg.get("tiers", {}))
+    season = current_season(events, int(schedule["server_time"]))
+    print(f"當季：{season or '無（季與季之間）'}")
+    iap = build_iap(iap_raw["iap_list"], mf, tier_cfg.get("tiers", {}), season)
     shop = build_shop(shop_defs, mf, icon_map)
 
     # 資料時點以上游 server_time 為準，不用 runner 的本地時鐘 ——
@@ -196,6 +217,9 @@ def main() -> None:
 
     dump_json(os.path.join(args.outdir, "iap.json"), {"meta": meta, "items": iap})
     dump_json(os.path.join(args.outdir, "shop.json"), {"meta": meta, "items": shop})
+    icons = {c: mf.url_of(currency_asset(mf, c) or "")
+             for c in sorted({r["currency"] for r in shop if r["currency"]})}
+
     dump_json(os.path.join(args.outdir, "events.json"), {
         "meta": meta,
         "resets": extract_resets(events),
@@ -203,6 +227,7 @@ def main() -> None:
                    for n, s in sorted(events.items())},
         "priceCurrencies": tier_cfg.get("currencies", {}),
         "defaultCurrency": tier_cfg.get("default", "USD"),
+        "currencyIcons": {c: url for c, url in icons.items() if url},
     })
 
     def covered(rows):

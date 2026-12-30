@@ -52,6 +52,11 @@
   <div id="loading" data-i18n="loading">載入中…</div>
 
   <div id="content" hidden>
+    <div class="view-switch">
+      <button class="lang-btn" type="button" data-view="compact" data-i18n="viewCompact">密集</button>
+      <button class="lang-btn" type="button" data-view="detail" data-i18n="viewDetail">詳細</button>
+    </div>
+
     <div class="controls">
       <label class="field">
         <span data-i18n="search">搜尋名稱或代號</span>
@@ -89,6 +94,13 @@
     <div id="list" class="list"></div>
     <p class="footer" data-i18n="footerSource"></p>
   </div>
+
+  <dialog id="detail" class="detail">
+    <form method="dialog" class="detail-inner">
+      <div id="detail-body"></div>
+      <button class="lang-btn" data-i18n="close">關閉</button>
+    </form>
+  </dialog>
 
 </div>
 

@@ -105,5 +105,16 @@
  "field_shopName": "商店",
  "field_maxPerCycle": "每週期限購",
  "field_resetEvent": "重置週期",
- "field_unlockRequires": "需先解鎖"
+ "field_unlockRequires": "需先解鎖",
+ "viewCompact": "密集",
+ "viewDetail": "詳細",
+ "close": "關閉",
+ "shopOther": "其他（家具加購等）",
+ "hiddenCount": "另有 {n} 項沒有檔期，可用狀態篩選或切到詳細查看",
+ "ownOnce": "一次性解鎖，買過就會從遊戲商店消失",
+ "noNpc": "沒有 NPC（商店選單）",
+ "noNpcPlatform": "沒有 NPC（{p} 限定）",
+ "loyalty": "酬賓兌換",
+ "loyaltyPoints": "{n} 點",
+ "loyaltyShop": "酬賓商店（官網點數兌換）"
 }

@@ -118,6 +118,7 @@ class Manifest:
         # base 優先用呼叫端指定的，其次用 manifest 自己記的
         self.base = base or data.get("base", "")
         self.generated = data.get("generated")
+        self._by_lower = {k.lower(): k for k in self.files}
 
     @classmethod
     def load(cls, path: str, base: str = "") -> "Manifest":
@@ -127,6 +128,10 @@ class Manifest:
 
     def __bool__(self) -> bool:
         return bool(self.files)
+
+    def find(self, name: str) -> str | None:
+        """忽略大小寫找檔名，回傳正確寫法。"""
+        return self._by_lower.get(name.lower())
 
     def path_of(self, name: str) -> str | None:
         if not name or not _ASSET_SAFE.match(name):
@@ -178,6 +183,64 @@ def consumable_icon_map(consumable_defs: list[dict] | None) -> dict[str, str]:
             if r.get("name") and r.get("icon")}
 
 
+# 商店代碼和資產名對不起來、又沒有 icon 可查的，逐筆人工確認後列在這裡。
+# 不要改用模糊比對：FortuneSheep 會配到 FortuneSnake，顯示錯圖比沒圖更糟。
+ASSET_OVERRIDES = {
+    "color_random": "UiMenuLootBoxDye",
+    "sheetHappyBirthday": "UiMenuSheetMusic001",      # 其他樂譜也共用這張
+    "outfit_hat_birthdayhat07": "CharSkyKid_Hat_BirthdayHat_07",
+    "outfit_prop_laptop": "CharSkyKid_Prop_ClosedAnnivLaptop",
+    "outfit_prop_skykidplush": "CharSkyKid_Prop_SkykidPlushie",
+    "outfit_prop_starryumbrella": "CharSkyKid_Prop_AP31StarryUmbrella",
+    "outfit_wing_blackhoodie": "CharSkyKid_Wing_TGCBlackHoodie",
+    "outfit_wing_wheat": "CharSkyKid_Wing_AP31Wheat",
+}
+
+
+def currency_asset(mf: Manifest, currency: str) -> str | None:
+    """貨幣代碼 → 遊戲圖示的資產名，沒有圖就回傳 None。"""
+    fixed = {
+        "candles": "UiMenuHeartCandle",      # 遊戲商店用的是有愛心的這張，不是 UiMenuCandle
+        "heart": "UiMenuCurrencyHeart",
+        "prestige": "UiMenuPrestigeCandle",
+        "event_candle_days_of_pastrycafe": "UiMenuEventCurrencyCafe",
+    }
+    if currency in fixed:
+        return mf.find(fixed[currency])
+    for prefix, asset in (("event_candle_days_of_", "UiMenuEventCurrency"),
+                          ("color_", "UiMenuSystemCurrencyColor")):
+        if currency.startswith(prefix):
+            return mf.find(asset + currency[len(prefix):])
+    return None
+
+
+_SEASON = re.compile(r"^season_(\d+)$")
+
+
+def current_season(index: dict[str, dict], now: int) -> str | None:
+    """從活動排程找當季編號（"32"）。季與季之間的空檔回傳 None。"""
+    live = [m.group(1) for name, slot in index.items() if (m := _SEASON.match(name))
+            and any(s <= now < e for s, e in slot["windows"])]
+    return max(live, key=int).zfill(2) if live else None
+
+
+def season_candidates(iap_id: str, season: str | None) -> list[str]:
+    """季票與季蠟包的 icon 是 {{Seasons::iap_icon_...}} 範本，遊戲執行時才換成當季的圖。
+
+    規則來自遊戲的 SeasonTemplate.json。季票本身用的宣傳圖（UISeasonPassPromoAPnn）
+    圖片站沒有，改用它必附的當季項鍊。沒有當季時退回不分季的圖示。
+    """
+    if iap_id.startswith("SCDL"):
+        named, generic = "UiMenuSeasonCandleAP{}", "UiMenuSeasonCandle"
+    elif iap_id == "SPASSG":
+        named, generic = "UiMenuSeasonGiftAP{}", "UiSocialSeasonGift"
+    elif iap_id.startswith("SPASS"):
+        named, generic = "CharSkyKid_Neck_AP{}Pendant", "UiMenuSeasonCandle"
+    else:
+        return []
+    return ([named.format(season)] if season else []) + [generic]
+
+
 def iap_candidates(item: dict) -> list[str]:
     """iaplist 的圖片候選：內容物優先，icon 墊底。
 
@@ -190,12 +253,15 @@ def iap_candidates(item: dict) -> list[str]:
     return out
 
 
-def shop_candidates(row: dict, icon_map: dict[str, str]) -> list[str]:
+def shop_candidates(row: dict, icon_map: dict[str, str], mf: Manifest) -> list[str]:
     """generic 的圖片候選，依可靠度排序：
 
     1. item_name 本身 —— CharSkyKid_* 直接命中（339 筆）
     2. consumable_defs 查到的 icon —— 補小寫命名空間（332 筆）
-    3. generic 自帶的 icon 欄位 —— 只有 344 筆有值，當最後備援
+    3. generic 自帶的 icon 欄位 —— 只有 344 筆有值
+    4. 依名稱推出的資產名 —— 新裝扮剛上線時 consumable_defs 常常還沒收，
+       outfit_hat_feastsnowflake 就靠這條接到 CharSkyKid_Hat_FeastSnowflake；
+       染料與活動票券則接到貨幣圖示；名稱對不上的查 ASSET_OVERRIDES
     """
     out = []
     item_name = row.get("item_name", "")
@@ -207,6 +273,11 @@ def shop_candidates(row: dict, icon_map: dict[str, str]) -> list[str]:
     icon = row.get("icon", "")
     if icon and _ASSET_SAFE.match(icon):
         out.append(icon)
+    guess = ASSET_OVERRIDES.get(item_name) or currency_asset(mf, item_name)
+    if not guess and item_name.startswith("outfit_"):
+        guess = mf.find("CharSkyKid_" + item_name[len("outfit_"):])
+    if guess:
+        out.append(guess)
     seen: set[str] = set()
     return [n for n in out if not (n in seen or seen.add(n))]
 

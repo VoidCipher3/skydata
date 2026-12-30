@@ -233,12 +233,84 @@ body {
   width: 44px; height: 44px; object-fit: contain;
   background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px;
 }
+/* 染料：圖是染色過的，底板固定深色，白色和黃色才看得清楚 */
+.asset-dye { display: inline-block; background: #2b3a47; }
+.asset-dye img { display: block; width: 100%; height: 100%; object-fit: contain; }
+
 /* 沒有圖片時顯示原始資產名 —— 不放破圖，也不留空白。 */
 .asset-text {
   font-size: .74rem; padding: 3px 8px; border-radius: 8px;
   background: var(--surface-2); border: 1px solid var(--line);
   color: var(--muted); word-break: break-all;
 }
+
+/* --- 商店密集版 --- */
+
+.view-switch { display: flex; justify-content: center; gap: 10px; margin-bottom: 16px; }
+
+.shops { columns: 266px; column-gap: 14px; }
+.shop-box {
+  break-inside: avoid; margin: 0 0 14px; padding: 12px;
+  background: var(--card-bg); border-radius: 16px; box-shadow: var(--shadow);
+}
+.shop-wide { column-span: all; margin-top: 14px; }
+.shop-name {
+  margin: 0 0 10px; font-size: .82rem; font-weight: 600; color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.shop-count { margin-left: 6px; font-weight: 400; }
+
+/* 三欄、最後一列置中，和遊戲內的商店一樣；商品多的店改靠左排滿整列 */
+.tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.shop-wide .tiles { justify-content: flex-start; }
+
+/* 禮包頁：一個 NPC 一列，左邊名稱、右邊商品橫排 */
+.shop-rows { background: var(--card-bg); border-radius: 16px; box-shadow: var(--shadow); }
+.shop-rows .shop-box {
+  display: grid; grid-template-columns: 190px 1fr; gap: 14px; align-items: center;
+  margin: 0; padding: 10px 16px; background: none; border-radius: 0; box-shadow: none;
+}
+.shop-rows .shop-box + .shop-box { border-top: 1px solid var(--line); }
+.shop-rows .shop-name { margin: 0; }
+.shop-rows .tiles { justify-content: flex-start; }
+@media (max-width: 560px) {
+  .shop-rows .shop-box { grid-template-columns: 1fr; gap: 8px; padding: 12px; }
+}
+
+/* 遊戲圖示大多是白色，格子在淺色主題也要用深底才看得到，所以不跟主題變數走 */
+.tile {
+  position: relative; width: 74px; height: 84px; padding: 0;
+  border: 2px solid transparent; border-radius: 14px;
+  background: #2b3a47; color: #f4efe2; font: inherit; cursor: pointer;
+}
+.tile:hover { border-color: var(--primary); }
+.tile:focus-visible { outline: 3px solid var(--btn-active); outline-offset: 2px; }
+.tile-img { position: absolute; left: 13px; top: 12px; width: 44px; height: 44px; object-fit: contain; }
+.tile-text {
+  position: absolute; left: 4px; right: 4px; top: 17px; max-height: 40px; overflow: hidden;
+  font-size: .62rem; line-height: 1.25; overflow-wrap: anywhere;
+}
+.tile-count { position: absolute; right: 6px; top: 2px; font-size: .72rem; }
+.tile-price {
+  position: absolute; left: 2px; right: 2px; bottom: 4px; font-size: .76rem; line-height: 16px;
+  display: flex; justify-content: center; align-items: center; gap: 3px; white-space: nowrap;
+}
+.tile-coin { width: 16px; height: 16px; object-fit: contain; }
+.tile-off .tile-img, .tile-off .tile-coin { filter: grayscale(1); opacity: .4; }
+.tile-off .tile-text, .tile-off .tile-count { opacity: .55; }
+.tile-date {
+  position: absolute; left: 4px; top: 4px; padding: 0 5px; border-radius: 8px;
+  background: #a85208; color: #fff; font-size: .66rem; line-height: 15px;
+}
+
+.detail {
+  width: min(400px, calc(100vw - 32px)); padding: 0; border: 0; border-radius: 16px;
+  background: var(--card-bg); color: var(--text);
+}
+.detail::backdrop { background: rgba(0, 0, 0, .5); }
+.detail-inner { display: flex; flex-direction: column; gap: 12px; padding: 14px; }
+.detail .item { box-shadow: none; }
+.detail .asset-img { background: #2b3a47; }
 
 /* --- 資料對照（history.html） --- */
 

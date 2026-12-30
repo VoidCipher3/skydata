@@ -105,5 +105,16 @@
  "field_shopName": "Shop",
  "field_maxPerCycle": "Limit per cycle",
  "field_resetEvent": "Reset",
- "field_unlockRequires": "Requires"
+ "field_unlockRequires": "Requires",
+ "viewCompact": "Compact",
+ "viewDetail": "Detailed",
+ "close": "Close",
+ "shopOther": "Other (extra furniture etc.)",
+ "hiddenCount": "{n} more not scheduled; use the status filter or Detailed view",
+ "ownOnce": "One-time unlock; leaves the in-game shop once bought",
+ "noNpc": "No NPC (store menu)",
+ "noNpcPlatform": "No NPC ({p} only)",
+ "loyalty": "Loyalty reward",
+ "loyaltyPoints": "{n} pts",
+ "loyaltyShop": "Loyalty shop (web store points)"
 }
