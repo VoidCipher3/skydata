@@ -156,8 +156,9 @@
 
   /* ---------- 名稱與價格 ---------- */
 
-  function displayName(row) {
-    if (state.config.kind === 'iap') {
+  // kind 省略時用頁面自己的；history.html 同時有兩種商品，要逐筆指定
+  function displayName(row, kind) {
+    if ((kind || state.config.kind) === 'iap') {
       return state.names.commerce[row.nameKey] || row.nameKey || row.id;
     }
     return state.names.items[row.itemName] || row.itemName || row.name;
@@ -388,6 +389,7 @@
   }
 
   function render() {
+    if (state.config.page) { state.config.page.render(); return; }
     recomputeStatus();
     var list = $('#list');
     var rows = sortRows(state.data.items.filter(matches));
@@ -441,6 +443,7 @@
   }
 
   function buildFilters() {
+    if (state.config.page) { state.config.page.buildFilters(); return; }
     var items = state.data.items;
 
     var seen = {};
@@ -463,7 +466,7 @@
   function applyStaticText() {
     document.documentElement.lang =
       state.lang === 'en' ? 'en' : (state.lang === 'cn' ? 'zh-Hans' : 'zh-Hant');
-    document.title = t(state.config.kind === 'iap' ? 'iapTitle' : 'shopTitle')
+    document.title = t(state.config.titleKey || (state.config.kind === 'iap' ? 'iapTitle' : 'shopTitle'))
       + ' · ' + t('site');
     Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (n) {
       n.textContent = t(n.getAttribute('data-i18n'));
@@ -531,6 +534,7 @@
   /* ---------- 啟動 ---------- */
 
   function bind() {
+    if (state.config.page) state.config.page.bind();
     ['f-event', 'f-status', 'f-currency', 'f-shop', 'f-type'].forEach(function (id) {
       var node = document.getElementById(id);
       if (!node) return;
@@ -609,5 +613,13 @@
     });
   }
 
-  global.SkyShop = { init: init, setLang: setLang, setTheme: setTheme };
+  // core 給 assets/history.js 用：同一套語言、時間與狀態判斷，不要另外抄一份
+  global.SkyShop = {
+    init: init, setLang: setLang, setTheme: setTheme,
+    core: {
+      state: state, el: el, t: t, cap: cap, thumb: thumb,
+      displayName: displayName, formatMoney: formatMoney, formatAbsolute: formatAbsolute,
+      resolveStatus: resolveStatus, RESET_KIND: RESET_KIND
+    }
+  };
 })(window);

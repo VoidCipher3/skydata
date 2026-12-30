@@ -48,6 +48,15 @@ jobs:
           retry_wait_seconds: 15
           command: "curl -fsS --max-time 60 -o raw/manifest.json https://skyinfo-image.pages.dev/image/manifest.json"
       
+      # 語言包來自 skydownload（遊戲改版時它會自動抽取）。要排在 Build quest data 之前，
+      # 新任務當天就有文字。失敗不擋後面：沿用 repo 裡既有的 i18n/。
+      - name: Update i18n
+        continue-on-error: true
+        run: |
+          python scripts/fetch_strings.py
+          python scripts/build_i18n.py --strings \
+            tw=raw/strings/tw.strings cn=raw/strings/cn.strings en=raw/strings/en.strings
+
       # 任務文字改讀 repo 裡的 i18n/quests.{tw,cn,en}.json，不再需要 QUEST_TW / QUEST_EN_1 / QUEST_EN_2 / QUEST_CN 四個 secret。
       - name: Build quest data
         run: python scripts/build_quest.py
@@ -69,7 +78,18 @@ jobs:
                   age = time.time() - meta["fetchedAt"]
                   if age > 6 * 3600:
                       sys.exit(f"{p} 的 fetchedAt 已經 {age/3600:.1f} 小時前，抓取可能沒成功")
+          for lang in ("tw", "cn", "en"):
+              for kind in ("quests", "items"):
+                  with open(f"i18n/{kind}.{lang}.json", encoding="utf-8") as f:
+                      json.load(f)
+          print("i18n: OK")
           PY
+
+      # 排在 Verify 之後，壞掉或過期的資料才不會被記成變動。
+      # 失敗不擋每日任務：baseline 沒更新，下次執行會把這次的變動一起補上。
+      - name: Record shop changes
+        continue-on-error: true
+        run: python scripts/build_diff.py
 
       - name: Deploy Worker (site + API)
         if: github.ref == 'refs/heads/main'
@@ -87,7 +107,7 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add data.json archive/ data/
+          git add data.json archive/ data/ i18n/
           git commit -m "Update data & archive $(TZ='Asia/Taipei' date +%Y-%m-%d)" || exit 0
           git pull --rebase --autostash
           git push

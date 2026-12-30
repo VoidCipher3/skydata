@@ -240,6 +240,25 @@ body {
   color: var(--muted); word-break: break-all;
 }
 
+/* --- 資料對照（history.html） --- */
+
+.field[hidden] { display: none; }
+.chip-added { background: #27ae60; }
+.chip-changed { background: #e67e22; }
+.chip-removed { background: #95a5a6; }
+.item-added { border-left-color: var(--active); }
+.item-changed { border-left-color: var(--upcoming); }
+
+.hist-section { margin-bottom: 28px; }
+.hist-title { margin: 0 0 2px; font-size: 1.05rem; color: var(--btn-active); }
+.hist-note { margin: 0 0 12px; font-size: .82rem; color: var(--muted); }
+
+.diff { margin: 0; font-size: .85rem; display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; }
+.diff dt { color: var(--muted); }
+.diff dd { margin: 0; overflow-wrap: anywhere; }
+.diff del { color: var(--muted); }
+.diff ins { font-weight: 600; text-decoration: none; }
+
 /* --- 時間 --- */
 
 .timing { display: flex; gap: 8px; flex-wrap: wrap; align-items: baseline; font-size: .8rem; }

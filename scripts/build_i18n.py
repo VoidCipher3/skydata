@@ -19,9 +19,15 @@ items 涵蓋兩區：
 前端遇到空值或缺 key 會自動退回顯示原始名稱，不會留白，
 所以骨架不完整也不會讓站壞掉 —— 只是那些商品顯示成資產名。
 
+三區都**只增不刪**：語言包或 API 裡消失的 key 會留著舊值。
+商品下架後名稱仍有用（history.html 要顯示已移除的商品），
+手動翻譯更不能因為商品暫時從 API 消失就不見。
+
+CI 每次抓完資料會自動跑（語言包由 fetch_strings.py 下載），平常不用手動執行。
+
 用法：
-    python scripts/build_i18n.py --strings tw=lang/tw.strings en=lang/en.strings
-    python scripts/build_i18n.py --strings tw=... --raw raw --out i18n
+    python scripts/fetch_strings.py
+    python scripts/build_i18n.py --strings tw=raw/strings/tw.strings cn=raw/strings/cn.strings en=raw/strings/en.strings
 """
 
 from __future__ import annotations
@@ -33,6 +39,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from shop_common import dump_json, load_json  # noqa: E402
+
+QUEST_PREFIX = "daily_quest_"
 
 # "key" = "value";   —— value 裡可能有跳脫的引號
 LINE_RE = re.compile(r'^\s*"((?:[^"\\]|\\.)*)"\s*=\s*"((?:[^"\\]|\\.)*)"\s*;\s*$')
@@ -87,14 +95,15 @@ def main() -> None:
     p.add_argument("--out", default="i18n")
     args = p.parse_args()
 
-    QUEST_PREFIX = "daily_quest_"
-
     iap = load_json(os.path.join(args.raw, "iaplist.json"))["iap_list"]
     shop = load_json(os.path.join(args.raw, "generic.json"))["generic_shop_defs"]
 
     want_commerce = sorted({k for d in iap for k in (d.get("name"), d.get("desc")) if k})
     want_items = sorted({r["item_name"] for r in shop if r.get("item_name")})
     print(f"需要 commerce key {len(want_commerce)} 條、generic item {len(want_items)} 條")
+
+    # 全部語系都處理完才寫檔，中途出錯時 i18n/ 維持原樣
+    outputs: dict[str, dict] = {}
 
     for spec in args.strings:
         if "=" not in spec:
@@ -120,44 +129,52 @@ def main() -> None:
             # 所以後到的不覆蓋先到的，除非先到的是空的。
             if not quests.get(qid):
                 quests[qid] = clean(raw_val)
-        dump_json(os.path.join(args.out, f"quests.{lang}.json"), quests)
-        print(f"    quests   {len(quests)} 條 → {os.path.join(args.out, f'quests.{lang}.json')}")
+        quest_path = os.path.join(args.out, f"quests.{lang}.json")
+        old_quests = load_json(quest_path) if os.path.exists(quest_path) else {}
+        outputs[quest_path] = {**old_quests, **{k: v for k, v in quests.items() if v}}
+        print(f"    quests   {len(quests)} 條 → {quest_path}")
 
         out_path = os.path.join(args.out, f"items.{lang}.json")
         # 保留既有的人工翻譯：只補新的，不覆蓋已經填過的值
         existing = load_json(out_path) if os.path.exists(out_path) else {}
         old_items = existing.get("items", {})
 
-        commerce = {}
+        commerce = dict(existing.get("commerce", {}))
         for key in want_commerce:
             raw_val = table.get(key)
             if raw_val is not None:
                 commerce[key] = clean(raw_val)
 
-        items = {}
+        items = dict(old_items)
         for key in want_items:
             # 語言包裡通常沒有，但還是試一下 —— 有就省一條手工
             raw_val = table.get(key)
             items[key] = old_items.get(key) or (clean(raw_val) if raw_val else "")
 
-        dump_json(out_path, {
-            "_comment": "commerce 區來自遊戲語言包，重跑本腳本會覆蓋；"
+        outputs[out_path] = {
+            "_comment": "commerce 區來自遊戲語言包，重跑本腳本會更新；"
                         "items 區是手動翻譯，重跑只會補新 key、不會蓋掉已填的值。"
                         "值為空字串時前端會退回顯示原始名稱。",
-            "commerce": commerce,
-            "items": items,
-        })
+            "commerce": dict(sorted(commerce.items())),
+            "items": dict(sorted(items.items())),
+        }
 
-        c_pct = len(commerce) / len(want_commerce) * 100 if want_commerce else 0
-        filled = sum(1 for v in items.values() if v)
+        found = sum(1 for k in want_commerce if k in commerce)
+        c_pct = found / len(want_commerce) * 100 if want_commerce else 0
+        filled = sum(1 for k in want_items if items.get(k))
         i_pct = filled / len(want_items) * 100 if want_items else 0
-        print(f"    commerce {len(commerce)}/{len(want_commerce)} ({c_pct:.1f}%)")
+        print(f"    commerce {found}/{len(want_commerce)} ({c_pct:.1f}%)")
         print(f"    items    {filled}/{len(want_items)} ({i_pct:.1f}%)")
         print(f"    → {out_path}")
 
         missing = [k for k in want_commerce if k not in commerce]
         if missing:
             print(f"    語言包缺這 {len(missing)} 條 commerce key，例如：{missing[:3]}")
+
+    for path, data in outputs.items():
+        dump_json(path + ".tmp", data)
+    for path in outputs:
+        os.replace(path + ".tmp", path)
 
 
 if __name__ == "__main__":

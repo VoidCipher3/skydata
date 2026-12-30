@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<title>資料對照 · Sky 每日任務追蹤</title>
+<meta name="description" content="非官方《Sky: Children of the Light（光·遇）》禮包與商店的資料變動紀錄，可對照任意兩個時間點的新增、移除與價格變更。">
+<meta property="og:title" content="Sky 禮包／商店資料對照">
+<meta property="og:description" content="《光·遇》禮包與商店資料的新增、移除與變更紀錄。">
+<meta property="og:type" content="website">
+<script>
+  // 在 CSS 套用前先決定主題，避免深色模式使用者先看到一閃白底。
+  // 只認 light / dark 兩個值；沒存過就不設，交給 prefers-color-scheme。
+  (function () {
+    try {
+      var t = localStorage.getItem('sky_theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) { /* 無痕模式或儲存被封鎖：跟隨系統 */ }
+  })();
+</script>
+<link rel="stylesheet" href="assets/shop.css">
+</head>
+<body>
+<div class="container">
+
+  <div class="intro-card">
+    <h1 data-i18n="historyTitle">資料對照</h1>
+    <p data-i18n="historyIntro"></p>
+    <p class="intro-meta">Powered by GitHub Actions + Cloudflare Worker ·
+      <a href="https://github.com/voidcipher3/skydata" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </div>
+
+  <div class="top-actions">
+    <nav class="nav">
+      <a href="index.html" data-i18n="navHome">首頁</a>
+      <a href="quest.html" data-i18n="navQuest">每日任務</a>
+      <a href="iap.html" data-i18n="navIap">禮包</a>
+      <a href="shop.html" data-i18n="navShop">商店</a>
+      <a href="history.html" aria-current="page" data-i18n="navHistory">對照</a>
+    </nav>
+    <div class="lang-switch">
+      <button class="lang-btn" type="button" data-lang="tw">繁體</button>
+      <button class="lang-btn" type="button" data-lang="cn">简体</button>
+      <button class="lang-btn" type="button" data-lang="en">English</button>
+      <button id="theme-btn" class="lang-btn theme-btn" type="button" aria-label="Dark mode"></button>
+    </div>
+  </div>
+
+  <div id="stale" class="stale" hidden></div>
+  <div id="loading" data-i18n="loading">載入中…</div>
+
+  <div id="content" hidden>
+    <div class="controls">
+      <label class="field">
+        <span data-i18n="histView">檢視方式</span>
+        <select id="h-view"></select>
+      </label>
+      <label class="field" id="h-from-field">
+        <span data-i18n="histFrom">從</span>
+        <select id="h-from"></select>
+      </label>
+      <label class="field" id="h-to-field">
+        <span data-i18n="histTo">到</span>
+        <select id="h-to"></select>
+      </label>
+      <label class="field">
+        <span data-i18n="histKind">範圍</span>
+        <select id="h-kind"></select>
+      </label>
+      <label class="field">
+        <span data-i18n="histChange">變動</span>
+        <select id="h-change"></select>
+      </label>
+      <label class="field">
+        <span data-i18n="search">搜尋名稱或代號</span>
+        <input id="h-q" type="search" data-i18n-ph="search">
+      </label>
+    </div>
+
+    <div class="status-row">
+      <span id="count"></span>
+      <span id="updated"></span>
+    </div>
+
+    <div id="list"></div>
+    <p class="footer" data-i18n="footerSource"></p>
+  </div>
+
+</div>
+
+<script src="assets/shop.js"></script>
+<script src="assets/history.js"></script>
+</body>
+</html>
