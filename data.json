@@ -1,78 +1,69 @@
 {
-    "updated_at": "2026-12-30 15:31:20 (GMT+8)",
+    "updated_at": "2026-12-30 16:00:51 (GMT+8)",
     "tw": {
         "title": "繁體中文",
-        "date_today": "2026-12-29",
-        "date_tomorrow": "2026-12-30",
+        "date_today": "2026-12-30",
+        "date_tomorrow": "2026-12-31",
         "quests_today": [
-            "重溫一位雲野先靈的記憶",
-            "收集 30 道燭光",
-            "在聖域群島乘坐一隻大光鰩",
-            "拜訪聖域群島上遭受汙染的間歇泉"
-        ],
-        "quests_tomorrow": [
             "和朋友擁抱",
             "找到雨林的彩虹蠟燭",
             "欣賞一下雨林小樹苗",
             "淨化 10 處黑暗腐植"
         ],
-        "candles_today": [
-            "雨林大蠟燭-3",
-            "雲野季蠟a組-1"
+        "quests_tomorrow": [
+            "和朋友擊掌",
+            "用燭光凝聚成一根蠟燭",
+            "沿著霞谷下層賽道捕捉四散的光",
+            "重溫鞠躬季軍在霞谷的記憶"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "雨林季蠟a組-1",
             "霞谷大蠟燭-2"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "cn": {
         "title": "简体中文",
-        "date_today": "2026-12-29",
-        "date_tomorrow": "2026-12-30",
+        "date_today": "2026-12-30",
+        "date_tomorrow": "2026-12-31",
         "quests_today": [
-            "在云野中重温一位先灵的记忆",
-            "收集 30 道烛光",
-            "在圣域群岛乘坐一只大光鳐",
-            "拜访圣域群岛上遭受污染的间歇泉"
-        ],
-        "quests_tomorrow": [
             "和朋友拥抱",
             "在雨林找到彩虹蜡烛",
             "坐赏雨林小树苗",
             "净化 10 处黑暗腐植"
         ],
-        "candles_today": [
-            "雨林大蜡烛-3",
-            "云野季蜡a组-1"
+        "quests_tomorrow": [
+            "和朋友击掌",
+            "用烛光凝聚成一根蜡烛",
+            "在下层霞谷赛道捕捉漫游之光",
+            "在霞谷重温鞠躬季军的记忆"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "雨林季蜡a组-1",
             "霞谷大蜡烛-2"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "en": {
         "title": "English",
-        "date_today": "2026-12-29",
-        "date_tomorrow": "2026-12-30",
+        "date_today": "2026-12-30",
+        "date_tomorrow": "2026-12-31",
         "quests_today": [
-            "Relive a Spirit's memories in Daylight Prairie",
-            "Collect 30 pieces of light",
-            "Ride a giant manta in Sanctuary Islands",
-            "Visit the polluted geyser in Sanctuary Islands"
-        ],
-        "quests_tomorrow": [
             "Hug a friend",
             "Find the candles at the end of the rainbow in the Hidden Forest",
             "Admire the sapling in the Hidden Forest for a short while",
             "Melt 10 darkness"
         ],
-        "candles_today": [
-            "Hidden Forest Treasure Candle-3",
-            "Daylight Prairie Season Candle group:a-1"
+        "quests_tomorrow": [
+            "High-Five a friend",
+            "Forge a candle",
+            "Catch the wandering lights along the Lower Valley Track",
+            "Relive Bowing Medalist's memory from Valley of Triumph"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "Hidden Forest Season Candle group:a-1",
             "Valley of Triumph Treasure Candle-2"
-        ]
+        ],
+        "candles_tomorrow": []
     }
 }
