@@ -9,7 +9,7 @@
 | 頁面 | 內容 |
 |---|---|
 | `index.html` | 首頁 |
-| `quest.html` | 今日／明日任務、蠟燭位置、歷史查詢 |
+| `quest.html` | 今日／明日任務、蠟燭位置、歷史查詢、任務查詢與頻率 |
 | `iap.html` | 禮包價格、內容物、上架狀態 |
 | `shop.html` | 遊戲內商店價格、限購、重置時間 |
 | `history.html` | 禮包與商店的資料變動，可對照任意兩個時間點 |
@@ -21,7 +21,7 @@ Cloudflare Worker 定時觸發 GitHub Actions（`.github/workflows/daily_quest.y
 1. `fetch_raw.py`：登入遊戲 API，原始回應存到 `raw/`
 2. 下載圖片站的 `manifest.json`
 3. `fetch_strings.py`、`build_i18n.py`：下載最新語言包，更新 `i18n/`
-4. `build_quest.py`：產生 `data.json` 與 `archive/`
+4. `build_quest.py`：產生 `data.json` 與 `archive/`，並呼叫 `build_quest_stats.py` 更新 `data/quest_stats.json`
 5. `build_shop.py`：產生 `data/iap.json`、`shop.json`、`events.json`
 6. 檢查輸出的 JSON 與資料時間
 7. `build_diff.py`：和上次比對，累積到 `data/history/`
@@ -50,6 +50,7 @@ scripts/
 ├── fetch_raw.py         抓遊戲 API
 ├── fetch_strings.py     從 skydownload 下載語言包
 ├── build_quest.py       每日任務與歷史
+├── build_quest_stats.py 任務出現日期與間隔統計
 ├── build_shop.py        禮包、商店、活動
 ├── build_diff.py        變動紀錄
 ├── build_i18n.py        多語系資料
@@ -58,6 +59,7 @@ scripts/
 assets/
 ├── shop.js              禮包、商店、對照頁共用
 ├── history.js           對照頁
+├── quest-stats.js       任務查詢與頻率
 └── shop.css
 
 data.json                每日任務
@@ -66,6 +68,7 @@ data/
 ├── iap.json
 ├── shop.json
 ├── events.json          活動時間、重置時間、幣別
+├── quest_stats.json     任務統計，由 archive/ 重建
 └── history/
     ├── changes.json     變動紀錄，無法重建
     └── baseline.json    下次比對的基準
@@ -76,7 +79,9 @@ i18n/
 ├── shops.json           商店與 NPC 的名稱、順序，手動維護
 └── items.*.json         commerce 自動產生，items 手動翻譯
 
-config/tier_price.json   禮包 tier 對應的各幣別價格
+config/
+├── tier_price.json      禮包 tier 對應的各幣別價格
+└── quest_ids_backfill.json  2026-12-30 以前的任務 key，不要重新產生
 worker/                  定時觸發、手動刷新、網站伺服
 ```
 
@@ -117,6 +122,14 @@ Build 不寫死狀態，只保存 `eventName`，由前端依 `events.json` 和�
 - 圖片網址與換算金額不參與比對
 - 單次移除超過 30% 視為上游回傳不完整，不寫入；確認無誤用 `python scripts/build_diff.py --force`
 - `changes.json` 刪掉就沒了；要還原時，和 `baseline.json` 一起從 git 還原
+
+### 任務統計
+
+- 認 `quest_id` 不認文字：官方會改譯文，key 不會變。`archive/` 從 2026-12-31 起直接存 `ids`
+- 更早的紀錄只有文字，反推出的 key 固定在 `config/quest_ids_backfill.json`；分不出是哪個 key 時寫成 `a|b`
+- 三語文字都相同的 key 合併成同一種任務
+- 頻率以有紀錄的天數為分母，跨過缺漏日期的間隔不列入
+- 只陳述紀錄，不預測下次出現時間
 
 ### 翻譯
 

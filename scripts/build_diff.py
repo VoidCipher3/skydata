@@ -158,7 +158,7 @@ def write_all(files: dict[str, dict]) -> None:
     for path, data in files.items():
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path + ".tmp", "w", encoding="utf-8", newline="\n") as fh:
-            json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
+            json.dump(data, fh, ensure_ascii=False, indent=4)
             fh.write("\n")
     for path in files:
         os.replace(path + ".tmp", path)

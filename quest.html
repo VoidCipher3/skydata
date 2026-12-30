@@ -190,6 +190,57 @@
         input[type="date"] { padding: 8px; border-radius: 8px; border: 1px solid var(--input-border); flex-grow: 1; background: var(--input-bg); color: var(--text); font: inherit; }
         button.search-btn { padding: 8px 15px; background: var(--history); color: var(--on-primary); border: none; border-radius: 8px; cursor: pointer; white-space: nowrap;}
         
+        /* 任務查詢與頻率（assets/quest-stats.js） */
+        .card.stats { flex: 1 1 100%; border-left-color: var(--btn-active); }
+        .qs-controls { display: flex; gap: 10px; flex-wrap: wrap; }
+        .qs-controls input, .qs-controls select {
+            padding: 8px 10px; border-radius: 8px; border: 1px solid var(--input-border);
+            background: var(--input-bg); color: var(--text); font: inherit; font-size: .9rem;
+        }
+        .qs-controls input { flex: 1 1 240px; min-width: 0; }
+        .qs-muted { font-size: .8rem; color: var(--muted); margin: 10px 0; overflow-wrap: anywhere; }
+        .qs-item { border-bottom: 1px solid var(--line); }
+        .qs-row {
+            display: grid; grid-template-columns: minmax(0, 1fr) 190px 80px 120px; gap: 14px; align-items: center;
+            width: 100%; padding: 10px 4px; border: 0; background: none; color: var(--text);
+            font: inherit; font-size: .92rem; text-align: left; cursor: pointer;
+        }
+        .qs-row:hover { background: var(--badge-bg); }
+        .qs-row:focus-visible, .qs-day:focus-visible { outline: 3px solid var(--btn-active); outline-offset: -2px; }
+        .qs-count { display: flex; align-items: center; gap: 8px; }
+        .qs-track { flex: 1; height: 10px; }
+        .qs-bar { display: block; height: 100%; min-width: 3px; background: var(--btn-active); border-radius: 0 4px 4px 0; }
+        .qs-num { flex: 0 0 44px; }
+        .qs-ago, .qs-gap { font-size: .82rem; color: var(--muted); }
+        .qs-more { display: block; margin: 14px auto 0; }
+        .qs-detail { padding: 2px 4px 14px; font-size: .88rem; }
+        .qs-detail > p { margin: 6px 0; }
+        .qs-label { font-weight: 600; }
+        .qs-chart { margin: 12px 0; max-width: 560px; }
+        .qs-chart figcaption { font-size: .82rem; color: var(--muted); margin-bottom: 26px; }
+        .qs-plot { display: flex; gap: 2px; height: 90px; border-bottom: 1px solid var(--dash); }
+        .qs-col { position: relative; flex: 1; display: flex; align-items: flex-end; }
+        .qs-bin { width: 100%; background: var(--btn-active); border-radius: 4px 4px 0 0; }
+        .qs-col:hover { background: var(--badge-bg); }
+        .qs-col:hover::after {
+            content: attr(data-tip); position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%);
+            padding: 2px 8px; border-radius: 6px; background: var(--text); color: var(--card-bg);
+            font-size: .75rem; white-space: nowrap; pointer-events: none; z-index: 1;
+        }
+        .qs-axis { display: flex; justify-content: space-between; font-size: .75rem; color: var(--muted); }
+        .qs-months { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; align-items: center; }
+        .qs-month { color: var(--muted); font-size: .82rem; }
+        .qs-days { display: flex; flex-wrap: wrap; gap: 4px; }
+        .qs-day {
+            min-width: 30px; padding: 4px 6px; border: 0; border-radius: 8px; cursor: pointer;
+            background: var(--badge-bg); color: var(--text); font: inherit; font-size: .8rem;
+        }
+        .qs-day:hover { background: var(--primary); color: var(--on-primary); }
+        @media (max-width: 640px) {
+            .qs-row { grid-template-columns: 1fr 1fr; gap: 4px 12px; }
+            .qs-name, .qs-count { grid-column: 1 / -1; }
+        }
+
         .footer { text-align:center; color: var(--footer); font-size:0.8rem; margin-top:20px; width: 100%; }
         .nav, .lang-switch { display: flex; gap: 10px; flex-wrap: wrap; }
 
@@ -271,10 +322,23 @@
                     <div id="history-error" style="color: var(--danger); display:none; font-size: 0.9rem;"></div>
                 </div>
 
+                <section class="card stats">
+                    <h2><span id="qs-title">任務查詢與頻率</span> <span class="date-badge" id="qs-badge"></span></h2>
+                    <div class="qs-controls">
+                        <input type="search" id="qs-search">
+                        <select id="qs-type"></select>
+                        <select id="qs-sort"></select>
+                    </div>
+                    <p id="qs-found" class="qs-muted" aria-live="polite"></p>
+                    <div id="qs-list"></div>
+                    <p id="qs-missing" class="qs-muted"></p>
+                </section>
+
             </div> <div class="footer">Updated: <span id="update-time"></span></div>
         </div>
     </div>
 
+    <script src="assets/quest-stats.js"></script>
     <script>
         let fullData = null;
         let currentLang = localStorage.getItem('sky_lang') || 'tw';
@@ -373,6 +437,7 @@
                 
                 checkAbnormal(data); // 執行異常檢查
                 setLang(currentLang);
+                QuestStats.init(currentLang);
             })
             .catch(err => document.getElementById('loading').innerText = "Load Failed");
 
@@ -531,6 +596,7 @@
             if(document.getElementById('history-result').style.display === 'block') {
                 searchHistory(); 
             }
+            QuestStats.setLang(lang);
         }
 
         // fillList

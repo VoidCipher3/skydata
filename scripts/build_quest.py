@@ -32,6 +32,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_quest_stats  # noqa: E402
 from shop_common import dump_json, load_json  # noqa: E402
 
 # 遊戲換日錨在美西當地時間。原本寫死 timezone(timedelta(hours=-7))，
@@ -211,6 +212,8 @@ def main() -> None:
             # 然後安靜地覆蓋整個月的歷史。至少要印出來。
             print(f"警告：{archive_path} 讀取失敗（{e}），本月歷史會被重建")
     archive[day] = {
+        # 順序和下面三語的任務一致。譯文會改、key 不會，查詢與統計都靠它
+        "ids": [x["quest_id"] for x in quest_schedule if ep_today <= x["epoch"] < ep_tomorrow],
         "tw": q["tw"]["today"], "candles_tw": c_today["tw"],
         "cn": q["cn"]["today"], "candles_cn": c_today["cn"],
         "en": q["en"]["today"], "candles_en": c_today["en"],
@@ -220,6 +223,13 @@ def main() -> None:
     print(f"data.json 完成（{day}，今日 {len(q['tw']['today'])} 個任務、"
           f"{len(c_today['tw'])} 個蠟燭事件）")
     print(f"archive 更新：{archive_path}（累計 {len(archive)} 天）")
+
+    # 統計只是附加功能，失敗不能連累每日任務。放在這裡而不是獨立的 workflow 步驟，
+    # 本機跑 build_quest.py 時也會一起更新。
+    try:
+        build_quest_stats.write(args.archive, args.i18n)
+    except (Exception, SystemExit) as e:
+        print(f"::warning::任務統計沒有更新：{type(e).__name__}: {e}")
 
 
 if __name__ == "__main__":
