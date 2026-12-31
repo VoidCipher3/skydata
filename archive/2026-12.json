@@ -1015,6 +1015,12 @@
         ]
     },
     "2026-12-30": {
+        "ids": [
+            "hug_someone",
+            "visit_rainbow_rain",
+            "cherry_sappling_rain_01",
+            "melt_10_darkstones"
+        ],
         "tw": [
             "和朋友擁抱",
             "找到雨林的彩虹蠟燭",
