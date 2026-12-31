@@ -1,8 +1,8 @@
 {
     "meta": {
         "first": "2026-01-27",
-        "last": "2026-12-30",
-        "recorded": 303,
+        "last": "2026-12-31",
+        "recorded": 304,
         "missing": [
             [
                 "2026-02-28",
@@ -325,7 +325,8 @@
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
-        "2026-12-30"
+        "2026-12-30",
+        "2026-12-31"
     ],
     "quests": [
         {
@@ -385,7 +386,8 @@
                 278,
                 284,
                 290,
-                296
+                296,
+                303
             ],
             "gaps": [
                 7,
@@ -427,7 +429,8 @@
                 6,
                 6,
                 6,
-                6
+                6,
+                7
             ]
         },
         {
@@ -1823,6 +1826,40 @@
         },
         {
             "ids": [
+                "domusic_location1_2",
+                "high_five_someone"
+            ],
+            "name": {
+                "tw": "和朋友擊掌",
+                "cn": "和朋友击掌",
+                "en": "High-Five a friend"
+            },
+            "event": false,
+            "days": [
+                18,
+                24,
+                62,
+                82,
+                143,
+                174,
+                213,
+                257,
+                279,
+                292,
+                303
+            ],
+            "gaps": [
+                6,
+                61,
+                31,
+                39,
+                44,
+                13,
+                11
+            ]
+        },
+        {
+            "ids": [
                 "hug_someone"
             ],
             "name": {
@@ -1852,6 +1889,39 @@
                 12,
                 27,
                 9
+            ]
+        },
+        {
+            "ids": [
+                "lightseeker3_sunset_race"
+            ],
+            "name": {
+                "tw": "沿著霞谷下層賽道捕捉四散的光",
+                "cn": "在下层霞谷赛道捕捉漫游之光",
+                "en": "Catch the wandering lights along the Lower Valley Track"
+            },
+            "event": false,
+            "days": [
+                3,
+                48,
+                87,
+                112,
+                137,
+                157,
+                177,
+                207,
+                247,
+                283,
+                303
+            ],
+            "gaps": [
+                25,
+                25,
+                20,
+                20,
+                30,
+                40,
+                20
             ]
         },
         {
@@ -2115,38 +2185,6 @@
         },
         {
             "ids": [
-                "domusic_location1_2",
-                "high_five_someone"
-            ],
-            "name": {
-                "tw": "和朋友擊掌",
-                "cn": "和朋友击掌",
-                "en": "High-Five a friend"
-            },
-            "event": false,
-            "days": [
-                18,
-                24,
-                62,
-                82,
-                143,
-                174,
-                213,
-                257,
-                279,
-                292
-            ],
-            "gaps": [
-                6,
-                61,
-                31,
-                39,
-                44,
-                13
-            ]
-        },
-        {
-            "ids": [
                 "lightseeker3_night_shelter"
             ],
             "name": {
@@ -2175,37 +2213,6 @@
                 20,
                 30,
                 25
-            ]
-        },
-        {
-            "ids": [
-                "lightseeker3_sunset_race"
-            ],
-            "name": {
-                "tw": "沿著霞谷下層賽道捕捉四散的光",
-                "cn": "在下层霞谷赛道捕捉漫游之光",
-                "en": "Catch the wandering lights along the Lower Valley Track"
-            },
-            "event": false,
-            "days": [
-                3,
-                48,
-                87,
-                112,
-                137,
-                157,
-                177,
-                207,
-                247,
-                283
-            ],
-            "gaps": [
-                25,
-                25,
-                20,
-                20,
-                30,
-                40
             ]
         },
         {
@@ -3573,6 +3580,25 @@
         },
         {
             "ids": [
+                "world_quest_sunset_bow"
+            ],
+            "name": {
+                "tw": "重溫鞠躬季軍在霞谷的記憶",
+                "cn": "在霞谷重温鞠躬季军的记忆",
+                "en": "Relive Bowing Medalist's memory from Valley of Triumph"
+            },
+            "event": false,
+            "days": [
+                87,
+                207,
+                303
+            ],
+            "gaps": [
+                120
+            ]
+        },
+        {
+            "ids": [
                 "world_quest_sunset_juggle"
             ],
             "name": {
@@ -4083,24 +4109,6 @@
                 191
             ],
             "gaps": []
-        },
-        {
-            "ids": [
-                "world_quest_sunset_bow"
-            ],
-            "name": {
-                "tw": "重溫鞠躬季軍在霞谷的記憶",
-                "cn": "在霞谷重温鞠躬季军的记忆",
-                "en": "Relive Bowing Medalist's memory from Valley of Triumph"
-            },
-            "event": false,
-            "days": [
-                87,
-                207
-            ],
-            "gaps": [
-                120
-            ]
         },
         {
             "ids": [

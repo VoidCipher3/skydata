@@ -1051,5 +1051,43 @@
             "Hidden Forest Season Candle group:a-1",
             "Valley of Triumph Treasure Candle-2"
         ]
+    },
+    "2026-12-31": {
+        "ids": [
+            "high_five_someone",
+            "forge_a_candle",
+            "lightseeker3_sunset_race",
+            "world_quest_sunset_bow"
+        ],
+        "tw": [
+            "和朋友擊掌",
+            "用燭光凝聚成一根蠟燭",
+            "沿著霞谷下層賽道捕捉四散的光",
+            "重溫鞠躬季軍在霞谷的記憶"
+        ],
+        "candles_tw": [
+            "霞谷季蠟a組-1",
+            "暮土大蠟燭-1"
+        ],
+        "cn": [
+            "和朋友击掌",
+            "用烛光凝聚成一根蜡烛",
+            "在下层霞谷赛道捕捉漫游之光",
+            "在霞谷重温鞠躬季军的记忆"
+        ],
+        "candles_cn": [
+            "霞谷季蜡a组-1",
+            "暮土大蜡烛-1"
+        ],
+        "en": [
+            "High-Five a friend",
+            "Forge a candle",
+            "Catch the wandering lights along the Lower Valley Track",
+            "Relive Bowing Medalist's memory from Valley of Triumph"
+        ],
+        "candles_en": [
+            "Valley of Triumph Season Candle group:a-1",
+            "Golden Wasteland Treasure Candle-1"
+        ]
     }
 }
