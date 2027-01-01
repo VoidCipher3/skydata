@@ -25,8 +25,8 @@
                 "CNY": 60
             },
             "_image": {
-                "name": "CharSkyKid_Neck_AP32Pendant",
-                "url": "items/CharSkyKid_Neck_AP32Pendant.png"
+                "name": "UiMenuSeasonCandle",
+                "url": "nonoutfit/menu/season/UiMenuSeasonCandle.png"
             }
         },
         {
@@ -58,8 +58,8 @@
                 "CNY": 120
             },
             "_image": {
-                "name": "CharSkyKid_Neck_AP32Pendant",
-                "url": "items/CharSkyKid_Neck_AP32Pendant.png"
+                "name": "UiMenuSeasonCandle",
+                "url": "nonoutfit/menu/season/UiMenuSeasonCandle.png"
             }
         },
         {
@@ -85,8 +85,8 @@
                 "CNY": 60
             },
             "_image": {
-                "name": "UiMenuSeasonGiftAP32",
-                "url": "nonoutfit/menu/season/UiMenuSeasonGiftAP32.png"
+                "name": "UiSocialSeasonGift",
+                "url": "nonoutfit/social/other/UiSocialSeasonGift.png"
             }
         },
         {
@@ -112,8 +112,8 @@
                 "CNY": 30
             },
             "_image": {
-                "name": "UiMenuSeasonCandleAP32",
-                "url": "nonoutfit/menu/season/UiMenuSeasonCandleAP32.png"
+                "name": "UiMenuSeasonCandle",
+                "url": "nonoutfit/menu/season/UiMenuSeasonCandle.png"
             }
         },
         {
@@ -139,8 +139,8 @@
                 "CNY": 60
             },
             "_image": {
-                "name": "UiMenuSeasonCandleAP32",
-                "url": "nonoutfit/menu/season/UiMenuSeasonCandleAP32.png"
+                "name": "UiMenuSeasonCandle",
+                "url": "nonoutfit/menu/season/UiMenuSeasonCandle.png"
             }
         },
         {
@@ -166,8 +166,8 @@
                 "CNY": 120
             },
             "_image": {
-                "name": "UiMenuSeasonCandleAP32",
-                "url": "nonoutfit/menu/season/UiMenuSeasonCandleAP32.png"
+                "name": "UiMenuSeasonCandle",
+                "url": "nonoutfit/menu/season/UiMenuSeasonCandle.png"
             }
         },
         {
@@ -193,8 +193,8 @@
                 "CNY": 300
             },
             "_image": {
-                "name": "UiMenuSeasonCandleAP32",
-                "url": "nonoutfit/menu/season/UiMenuSeasonCandleAP32.png"
+                "name": "UiMenuSeasonCandle",
+                "url": "nonoutfit/menu/season/UiMenuSeasonCandle.png"
             }
         },
         {

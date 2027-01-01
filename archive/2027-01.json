@@ -1,0 +1,73 @@
+{
+    "2027-01-01": {
+        "ids": [
+            "honk_at_players",
+            "emote_with_players",
+            "wave_at_a_player",
+            "make_a_new_acquaintance"
+        ],
+        "tw": [
+            "對 5 位不同玩家發出叫聲",
+            "對其他玩家使用表情",
+            "向一位玩家揮手",
+            "點亮一位陌生玩家"
+        ],
+        "candles_tw": [
+            "禁閣大蠟燭-1",
+            "雲野大蠟燭-2",
+            "雨林大蠟燭-2",
+            "暮土大蠟燭-2",
+            "雨林大蠟燭-3",
+            "禁閣大蠟燭-2",
+            "暮土大蠟燭-3",
+            "雲野大蠟燭-3",
+            "霞谷大蠟燭-1",
+            "雨林大蠟燭-1",
+            "雲野大蠟燭-1",
+            "暮土大蠟燭-1",
+            "霞谷大蠟燭-2"
+        ],
+        "cn": [
+            "呼唤5位不同玩家",
+            "对玩家使用表情",
+            "向一位玩家挥手",
+            "交一个新朋友"
+        ],
+        "candles_cn": [
+            "禁阁大蜡烛-1",
+            "云野大蜡烛-2",
+            "雨林大蜡烛-2",
+            "暮土大蜡烛-2",
+            "雨林大蜡烛-3",
+            "禁阁大蜡烛-2",
+            "暮土大蜡烛-3",
+            "云野大蜡烛-3",
+            "霞谷大蜡烛-1",
+            "雨林大蜡烛-1",
+            "云野大蜡烛-1",
+            "暮土大蜡烛-1",
+            "霞谷大蜡烛-2"
+        ],
+        "en": [
+            "Call to 5 different players",
+            "Use expressions with players",
+            "Wave to a player",
+            "Make a new acquaintance"
+        ],
+        "candles_en": [
+            "Vault of Knowledge Treasure Candle-1",
+            "Daylight Prairie Treasure Candle-2",
+            "Hidden Forest Treasure Candle-2",
+            "Golden Wasteland Treasure Candle-2",
+            "Hidden Forest Treasure Candle-3",
+            "Vault of Knowledge Treasure Candle-2",
+            "Golden Wasteland Treasure Candle-3",
+            "Daylight Prairie Treasure Candle-3",
+            "Valley of Triumph Treasure Candle-1",
+            "Hidden Forest Treasure Candle-1",
+            "Daylight Prairie Treasure Candle-1",
+            "Golden Wasteland Treasure Candle-1",
+            "Valley of Triumph Treasure Candle-2"
+        ]
+    }
+}

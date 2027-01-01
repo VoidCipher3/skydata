@@ -1,8 +1,8 @@
 {
  "meta": {
-  "fetchedAt": 1798788666,
-  "builtAt": 1798788680,
-  "validUntil": 1798790472,
+  "fetchedAt": 1798790471,
+  "builtAt": 1798790475,
+  "validUntil": 1798792266,
   "baseTime": 1587366000
  },
  "items": [
@@ -27,13 +27,13 @@
    "unlocks": [
     {
      "name": "{{Seasons::iap_unlocks_SPASSR}}",
-     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP32Pendant.png",
-     "label": "CharSkyKid_Neck_AP32Pendant"
+     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandle.png",
+     "label": "UiMenuSeasonCandle"
     }
    ],
    "image": {
-    "name": "CharSkyKid_Neck_AP32Pendant",
-    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP32Pendant.png"
+    "name": "UiMenuSeasonCandle",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandle.png"
    },
    "eventName": null,
    "npcName": null,
@@ -65,13 +65,13 @@
    "unlocks": [
     {
      "name": "{{Seasons::iap_unlocks_SPASSP3}}",
-     "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP32Pendant.png",
-     "label": "CharSkyKid_Neck_AP32Pendant"
+     "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandle.png",
+     "label": "UiMenuSeasonCandle"
     }
    ],
    "image": {
-    "name": "CharSkyKid_Neck_AP32Pendant",
-    "url": "https://skyinfo-image.pages.dev/image/items/CharSkyKid_Neck_AP32Pendant.png"
+    "name": "UiMenuSeasonCandle",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandle.png"
    },
    "eventName": null,
    "npcName": null,
@@ -98,8 +98,8 @@
    ],
    "unlocks": [],
    "image": {
-    "name": "UiMenuSeasonGiftAP32",
-    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonGiftAP32.png"
+    "name": "UiSocialSeasonGift",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/social/other/UiSocialSeasonGift.png"
    },
    "eventName": null,
    "npcName": null,
@@ -126,8 +126,8 @@
    ],
    "unlocks": [],
    "image": {
-    "name": "UiMenuSeasonCandleAP32",
-    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandleAP32.png"
+    "name": "UiMenuSeasonCandle",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandle.png"
    },
    "eventName": null,
    "npcName": null,
@@ -154,8 +154,8 @@
    ],
    "unlocks": [],
    "image": {
-    "name": "UiMenuSeasonCandleAP32",
-    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandleAP32.png"
+    "name": "UiMenuSeasonCandle",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandle.png"
    },
    "eventName": null,
    "npcName": null,
@@ -182,8 +182,8 @@
    ],
    "unlocks": [],
    "image": {
-    "name": "UiMenuSeasonCandleAP32",
-    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandleAP32.png"
+    "name": "UiMenuSeasonCandle",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandle.png"
    },
    "eventName": null,
    "npcName": null,
@@ -210,8 +210,8 @@
    ],
    "unlocks": [],
    "image": {
-    "name": "UiMenuSeasonCandleAP32",
-    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandleAP32.png"
+    "name": "UiMenuSeasonCandle",
+    "url": "https://skyinfo-image.pages.dev/image/nonoutfit/menu/season/UiMenuSeasonCandle.png"
    },
    "eventName": null,
    "npcName": null,

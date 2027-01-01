@@ -1,26 +1,22 @@
 {
-    "updated_at": "2027-01-01 15:31:20 (GMT+8)",
+    "updated_at": "2027-01-01 16:01:15 (GMT+8)",
     "tw": {
         "title": "繁體中文",
-        "date_today": "2026-12-31",
-        "date_tomorrow": "2027-01-01",
+        "date_today": "2027-01-01",
+        "date_tomorrow": "2027-01-02",
         "quests_today": [
-            "和朋友擊掌",
-            "用燭光凝聚成一根蠟燭",
-            "沿著霞谷下層賽道捕捉四散的光",
-            "重溫鞠躬季軍在霞谷的記憶"
-        ],
-        "quests_tomorrow": [
             "對 5 位不同玩家發出叫聲",
             "對其他玩家使用表情",
             "向一位玩家揮手",
             "點亮一位陌生玩家"
         ],
-        "candles_today": [
-            "霞谷季蠟a組-1",
-            "暮土大蠟燭-1"
+        "quests_tomorrow": [
+            "點亮 20 根蠟燭",
+            "收集 紫色光芒",
+            "重溫智慧長者在禁閣的記憶",
+            "向一位玩家鞠躬"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "禁閣大蠟燭-1",
             "雲野大蠟燭-2",
             "雨林大蠟燭-2",
@@ -34,29 +30,26 @@
             "雲野大蠟燭-1",
             "暮土大蠟燭-1",
             "霞谷大蠟燭-2"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "cn": {
         "title": "简体中文",
-        "date_today": "2026-12-31",
-        "date_tomorrow": "2027-01-01",
+        "date_today": "2027-01-01",
+        "date_tomorrow": "2027-01-02",
         "quests_today": [
-            "和朋友击掌",
-            "用烛光凝聚成一根蜡烛",
-            "在下层霞谷赛道捕捉漫游之光",
-            "在霞谷重温鞠躬季军的记忆"
-        ],
-        "quests_tomorrow": [
             "呼唤5位不同玩家",
             "对玩家使用表情",
             "向一位玩家挥手",
             "交一个新朋友"
         ],
-        "candles_today": [
-            "霞谷季蜡a组-1",
-            "暮土大蜡烛-1"
+        "quests_tomorrow": [
+            "点亮 20 根蜡烛",
+            "收集 紫色光芒",
+            "在禁阁重温智慧长者的记忆",
+            "向一位玩家鞠躬"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "禁阁大蜡烛-1",
             "云野大蜡烛-2",
             "雨林大蜡烛-2",
@@ -70,29 +63,26 @@
             "云野大蜡烛-1",
             "暮土大蜡烛-1",
             "霞谷大蜡烛-2"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "en": {
         "title": "English",
-        "date_today": "2026-12-31",
-        "date_tomorrow": "2027-01-01",
+        "date_today": "2027-01-01",
+        "date_tomorrow": "2027-01-02",
         "quests_today": [
-            "High-Five a friend",
-            "Forge a candle",
-            "Catch the wandering lights along the Lower Valley Track",
-            "Relive Bowing Medalist's memory from Valley of Triumph"
-        ],
-        "quests_tomorrow": [
             "Call to 5 different players",
             "Use expressions with players",
             "Wave to a player",
             "Make a new acquaintance"
         ],
-        "candles_today": [
-            "Valley of Triumph Season Candle group:a-1",
-            "Golden Wasteland Treasure Candle-1"
+        "quests_tomorrow": [
+            "Light 20 candles",
+            "Collect Purple Light",
+            "Relive Wise Grandparent's memory from Vault of Knowledge",
+            "Bow at a player"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "Vault of Knowledge Treasure Candle-1",
             "Daylight Prairie Treasure Candle-2",
             "Hidden Forest Treasure Candle-2",
@@ -106,6 +96,7 @@
             "Daylight Prairie Treasure Candle-1",
             "Golden Wasteland Treasure Candle-1",
             "Valley of Triumph Treasure Candle-2"
-        ]
+        ],
+        "candles_tomorrow": []
     }
 }
