@@ -66,6 +66,7 @@ jobs:
       - name: Fetch level pickups
         if: steps.check.outputs.need == 'true'
         id: fetch
+        timeout-minutes: 20
         run: python scripts/fetch_level_pickups.py ${{ env.MODE == 'force' && '--force' || '' }}
         env:
           B: ${{ secrets.B }}
@@ -118,3 +119,14 @@ jobs:
         with:
           path: raw/level_pickups
           key: level-pickups-${{ steps.check.outputs.version }}-${{ github.run_id }}
+
+      - name: Notify Discord on failure
+        if: failure()
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: |
+          jq -n --arg msg "❌ $GITHUB_REPOSITORY / $GITHUB_WORKFLOW 失敗
+          $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            '{content: $msg, allowed_mentions: {parse: []}}' |
+          curl -fsS -H "Content-Type: application/json" \
+            --data-binary @- "$DISCORD_WEBHOOK"
