@@ -379,14 +379,14 @@
  },
  "pools": {
   "anylevel_social_feed_challenge": {
-   "tw": "創意挑戰、鏟子",
-   "cn": "创意挑战、铲子",
+   "tw": "創意挑戰&鏟子",
+   "cn": "创意挑战&铲子",
    "en": "Creative challenge & shovel"
   },
   "awardshow_unsupported_device": {
-   "tw": "頒獎典禮（不支援的裝置）",
-   "cn": "颁奖典礼（不支持的设备）",
-   "en": "Award show (unsupported devices)"
+   "tw": "頒獎典禮",
+   "cn": "颁奖典礼",
+   "en": "Award show"
   },
   "bloom_ec_pool": {
    "tw": "花憩節活動燭光",
@@ -429,8 +429,8 @@
    "en": "Summer Camping bonfire"
   },
   "global_carousel_wax_pool": {
-   "tw": "幸運節旋轉木馬、龍蛇活動",
-   "cn": "幸运节旋转木马、龙蛇活动",
+   "tw": "幸運節旋轉木馬&龍蛇活動",
+   "cn": "幸运节旋转木马&龙蛇活动",
    "en": "Days of Fortune carousel, dragon & snake"
   },
   "global_competition": {
@@ -439,8 +439,8 @@
    "en": "Tournament of Triumph"
   },
   "global_feast": {
-   "tw": "盛宴節茶會、營火",
-   "cn": "盛宴节茶会、篝火",
+   "tw": "盛宴節茶會&營火",
+   "cn": "盛宴节茶会&篝火",
    "en": "Days of Feast tea & campfire"
   },
   "global_feast_ec": {
@@ -514,8 +514,8 @@
    "en": "Wasteland spit roast"
   },
   "global_social_tables": {
-   "tw": "奶奶餐桌、海龜、茶會",
-   "cn": "奶奶餐桌、海龟、茶会",
+   "tw": "奶奶餐桌&海龜&茶會",
+   "cn": "奶奶餐桌&海龟&茶会",
    "en": "Grandma's table, turtle & tea"
   },
   "global_spring": {
@@ -524,8 +524,8 @@
    "en": "Prairie spring canopy"
   },
   "global_summer_fire": {
-   "tw": "夏日營火、貝殼",
-   "cn": "夏日篝火、贝壳",
+   "tw": "夏日營火&貝殼",
+   "cn": "夏日篝火&贝壳",
    "en": "Summer bonfire & seashells"
   },
   "global_twinribbon": {
@@ -574,8 +574,8 @@
    "en": "Days of Nature ocean clean-up"
   },
   "social_blizzard": {
-   "tw": "暴風雪、雪屋、音樂節",
-   "cn": "暴风雪、雪屋、音乐节",
+   "tw": "暴風雪&雪屋&音樂節",
+   "cn": "暴风雪&雪屋&音乐节",
    "en": "Blizzard, snow hut & music"
   },
   "social_lunardragon": {
