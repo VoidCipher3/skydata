@@ -1,108 +1,66 @@
 {
-    "updated_at": "2027-01-02 15:31:18 (GMT+8)",
+    "updated_at": "2027-01-02 16:00:48 (GMT+8)",
     "tw": {
         "title": "繁體中文",
-        "date_today": "2027-01-01",
-        "date_tomorrow": "2027-01-02",
+        "date_today": "2027-01-02",
+        "date_tomorrow": "2027-01-03",
         "quests_today": [
-            "對 5 位不同玩家發出叫聲",
-            "對其他玩家使用表情",
-            "向一位玩家揮手",
-            "點亮一位陌生玩家"
-        ],
-        "quests_tomorrow": [
             "點亮 20 根蠟燭",
             "收集 紫色光芒",
             "重溫智慧長者在禁閣的記憶",
             "向一位玩家鞠躬"
         ],
-        "candles_today": [
-            "禁閣大蠟燭-1",
-            "雲野大蠟燭-2",
-            "雨林大蠟燭-2",
-            "暮土大蠟燭-2",
-            "雨林大蠟燭-3",
-            "禁閣大蠟燭-2",
-            "暮土大蠟燭-3",
-            "雲野大蠟燭-3",
-            "霞谷大蠟燭-1",
-            "雨林大蠟燭-1",
-            "雲野大蠟燭-1",
-            "暮土大蠟燭-1",
-            "霞谷大蠟燭-2"
+        "quests_tomorrow": [
+            "和朋友牽手",
+            "在浮石鳥巢捕捉四散的光",
+            "和活力導航員一起搭乘漂浮小船，環繞鳥巢航行",
+            "在浮石鳥巢旁冥想"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "雲野大蠟燭-1"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "cn": {
         "title": "简体中文",
-        "date_today": "2027-01-01",
-        "date_tomorrow": "2027-01-02",
+        "date_today": "2027-01-02",
+        "date_tomorrow": "2027-01-03",
         "quests_today": [
-            "呼唤5位不同玩家",
-            "对玩家使用表情",
-            "向一位玩家挥手",
-            "交一个新朋友"
-        ],
-        "quests_tomorrow": [
             "点亮 20 根蜡烛",
             "收集 紫色光芒",
             "在禁阁重温智慧长者的记忆",
             "向一位玩家鞠躬"
         ],
-        "candles_today": [
-            "禁阁大蜡烛-1",
-            "云野大蜡烛-2",
-            "雨林大蜡烛-2",
-            "暮土大蜡烛-2",
-            "雨林大蜡烛-3",
-            "禁阁大蜡烛-2",
-            "暮土大蜡烛-3",
-            "云野大蜡烛-3",
-            "霞谷大蜡烛-1",
-            "雨林大蜡烛-1",
-            "云野大蜡烛-1",
-            "暮土大蜡烛-1",
-            "霞谷大蜡烛-2"
+        "quests_tomorrow": [
+            "和朋友牵手",
+            "在浮石鸟巢周围捕捉四散的光",
+            "和活力导航员一起搭乘漂浮小船，环绕鸟巢航行",
+            "在浮石鸟巢旁冥想"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "云野大蜡烛-1"
-        ]
+        ],
+        "candles_tomorrow": []
     },
     "en": {
         "title": "English",
-        "date_today": "2027-01-01",
-        "date_tomorrow": "2027-01-02",
+        "date_today": "2027-01-02",
+        "date_tomorrow": "2027-01-03",
         "quests_today": [
-            "Call to 5 different players",
-            "Use expressions with players",
-            "Wave to a player",
-            "Make a new acquaintance"
-        ],
-        "quests_tomorrow": [
             "Light 20 candles",
             "Collect Purple Light",
             "Relive Wise Grandparent's memory from Vault of Knowledge",
             "Bow at a player"
         ],
-        "candles_today": [
-            "Vault of Knowledge Treasure Candle-1",
-            "Daylight Prairie Treasure Candle-2",
-            "Hidden Forest Treasure Candle-2",
-            "Golden Wasteland Treasure Candle-2",
-            "Hidden Forest Treasure Candle-3",
-            "Vault of Knowledge Treasure Candle-2",
-            "Golden Wasteland Treasure Candle-3",
-            "Daylight Prairie Treasure Candle-3",
-            "Valley of Triumph Treasure Candle-1",
-            "Hidden Forest Treasure Candle-1",
-            "Daylight Prairie Treasure Candle-1",
-            "Golden Wasteland Treasure Candle-1",
-            "Valley of Triumph Treasure Candle-2"
+        "quests_tomorrow": [
+            "Hold a friend's hand",
+            "Catch the wandering lights around the Bird Nest",
+            "Go on a floating boat ride around the Bird Nest with Lively Navigator",
+            "Meditate by the Bird Nest"
         ],
-        "candles_tomorrow": [
+        "candles_today": [
             "Daylight Prairie Treasure Candle-1"
-        ]
+        ],
+        "candles_tomorrow": []
     }
 }
