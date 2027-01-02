@@ -12,6 +12,7 @@
 | `quest.html` | 今日／明日任務、蠟燭位置、歷史查詢、任務查詢與頻率 |
 | `iap.html` | 禮包價格、內容物、上架狀態 |
 | `shop.html` | 遊戲內商店價格、限購、重置時間 |
+| `pickups.html` | 各地圖的燭光發放點、每日上限、進行狀態、版本變動 |
 | `history.html` | 禮包與商店的資料變動，可對照任意兩個時間點 |
 
 ## 更新流程
@@ -44,7 +45,8 @@ Cloudflare Worker 定時觸發 GitHub Actions（`.github/workflows/daily_quest.y
 
 ```text
 .github/workflows/
-└── daily_quest.yml      檔名要和 wrangler.toml 的 GH_WORKFLOW_FILE 一致
+├── daily_quest.yml      檔名要和 wrangler.toml 的 GH_WORKFLOW_FILE 一致
+└── level_pickups.yml    燭光發放設定，遊戲改版才抓
 
 scripts/
 ├── fetch_raw.py         抓遊戲 API
@@ -54,11 +56,15 @@ scripts/
 ├── build_shop.py        禮包、商店、活動
 ├── build_diff.py        變動紀錄
 ├── build_i18n.py        多語系資料
+├── fetch_level_pickups.py   抓各地圖的燭光發放設定
+├── build_level_pickups.py   整理並和上一版比對
+├── build_event_seen.py      發放活動最近一次出現在排程的日期
 └── shop_common.py       共用模組
 
 assets/
 ├── shop.js              禮包、商店、對照頁共用
 ├── history.js           對照頁
+├── pickups.js           地圖燭光頁
 ├── quest-stats.js       任務查詢與頻率
 └── shop.css
 
@@ -69,6 +75,10 @@ data/
 ├── shop.json
 ├── events.json          活動時間、重置時間、幣別
 ├── quest_stats.json     任務統計，由 archive/ 重建
+├── event_seen.json      發放活動最近出現日期，由 skyevent 封存重建
+├── level_pickups/
+│   ├── current.json     燭光發放設定，也是下次比對的基準
+│   └── changes.json     各版本變動，無法重建
 └── history/
     ├── changes.json     變動紀錄，無法重建
     └── baseline.json    下次比對的基準
@@ -77,6 +87,7 @@ i18n/
 ├── ui.*.json            介面文字，手動維護
 ├── quests.*.json        任務文字，自動產生
 ├── shops.json           商店與 NPC 的名稱、順序，手動維護
+├── pickups.json         地圖與額度池的名稱，手動維護
 └── items.*.json         commerce 自動產生，items 手動翻譯
 
 config/
@@ -122,6 +133,24 @@ Build 不寫死狀態，只保存 `eventName`，由前端依 `events.json` 和�
 - 圖片網址與換算金額不參與比對
 - 單次移除超過 30% 視為上游回傳不完整，不寫入；確認無誤用 `python scripts/build_diff.py --force`
 - `changes.json` 刪掉就沒了；要還原時，和 `baseline.json` 一起從 git 還原
+
+### 地圖燭光
+
+`pickups.html` 在瀏覽器端合併兩份資料：
+
+| 資料 | 來源 | 更新 |
+|---|---|---|
+| 發放設定 | 遊戲 API `get_level_pickups` | 遊戲改版時抓一次 |
+| 活動時間 | skyevent 的 `schedule.json` | 每 30 分鐘；讀不到就退回 `data/events.json` |
+
+- 發放設定要每張地圖各打一次（約 117 次），所以只在 skydownload 的版本號改變後才抓，中斷時只補缺的
+- `level_pickups.yml` 每天 16:40（台灣）檢查版本。版本沒變就不登入，只更新 `event_seen.json`
+- 版本號看 skydownload 的 `md/index.json`，不看 `history.json`：後者在解包前就更新，會拿到舊的地圖清單
+- 每張地圖都有的發放點只存一份，是否共通由程式判斷
+- 同名 `pool_name` 共用額度、`pool_amount` 是每日上限：2027-01-02 用實際帳號測過部分地圖，相符（未逐池測完）；同名但額度不一致時 build 會停下
+- `collected` 等個人欄位在存檔前就拿掉
+- `changes.json` 刪掉就沒了；要還原時，和 `current.json` 一起從 git 還原
+- 手動執行選 `probe`，會查一個不存在的地圖，確認「全部地圖都有」的發放點是不是伺服器預設附加的
 
 ### 任務統計
 

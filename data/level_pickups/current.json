@@ -1,0 +1,2527 @@
+{
+    "meta": {
+        "format": 1,
+        "server": "global",
+        "version": "0.35.6 (433304)",
+        "capturedAt": 1798869468
+    },
+    "common": [
+        {
+            "emitter_name": "SocialFeedChallenge",
+            "events": [
+                {
+                    "active_duration": 1440,
+                    "chunk_size_amount": [
+                        5,
+                        0,
+                        0
+                    ],
+                    "chunk_size_likelihood": [
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    "chunks_per_emit": 1,
+                    "currency_type": "wax",
+                    "emit_interval": 1,
+                    "event_name": "global_daily_reset_time",
+                    "pool_amount": 2000,
+                    "pool_name": "anylevel_social_feed_challenge",
+                    "preactive_duration": 0
+                }
+            ],
+            "except": []
+        },
+        {
+            "emitter_name": "TreasureShovel",
+            "events": [
+                {
+                    "active_duration": 1440,
+                    "chunk_size_amount": [
+                        5,
+                        0,
+                        0
+                    ],
+                    "chunk_size_likelihood": [
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    "chunks_per_emit": 1,
+                    "currency_type": "wax",
+                    "emit_interval": 1,
+                    "event_name": "global_daily_reset_time",
+                    "pool_amount": 2000,
+                    "pool_name": "anylevel_social_feed_challenge",
+                    "preactive_duration": 0
+                }
+            ],
+            "except": []
+        }
+    ],
+    "maps": {
+        "AR_Bedroom": [],
+        "AR_TestLevel": [],
+        "AR_WheatField": [],
+        "CandleSpace": [
+            {
+                "emitter_name": "CandlespaceBlizz",
+                "events": [
+                    {
+                        "event_name": "social_blizz_sm",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 6,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "social_blizzard",
+                        "pool_amount": 1000
+                    },
+                    {
+                        "event_name": "social_blizz_lg",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 4,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "social_blizzard",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "CandlespaceSnowHutFire",
+                "events": [
+                    {
+                        "event_name": "social_snowhutfire_sm",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 6,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "social_blizzard",
+                        "pool_amount": 1000
+                    },
+                    {
+                        "event_name": "social_snowhutfire_lg",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 4,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "social_blizzard",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "RainbowEvent",
+                "events": [
+                    {
+                        "event_name": "social_rainbow_on",
+                        "preactive_duration": 0,
+                        "active_duration": 20160,
+                        "emit_interval": 6,
+                        "chunks_per_emit": 2,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_rainbow",
+                        "pool_amount": 500
+                    }
+                ]
+            },
+            {
+                "emitter_name": "SakuraEmitterBlooming",
+                "events": [
+                    {
+                        "event_name": "global_bloom_sakura_bloom_wax02",
+                        "preactive_duration": 0,
+                        "active_duration": 4320,
+                        "emit_interval": 12,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    },
+                    {
+                        "event_name": "global_bloom_sakura_bloom_wax01",
+                        "preactive_duration": 0,
+                        "active_duration": 4320,
+                        "emit_interval": 36,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "SakuraEmitterFalling",
+                "events": [
+                    {
+                        "event_name": "global_bloom_sakura_fall_wax02",
+                        "preactive_duration": 0,
+                        "active_duration": 8640,
+                        "emit_interval": 6,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    },
+                    {
+                        "event_name": "global_bloom_sakura_fall_wax01",
+                        "preactive_duration": 0,
+                        "active_duration": 4320,
+                        "emit_interval": 9,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "CandleSpaceEnd": [],
+        "Credits": [],
+        "Dawn": [],
+        "DawnCave": [],
+        "Dawn_TrialsAir": [],
+        "Dawn_TrialsEarth": [],
+        "Dawn_TrialsFire": [],
+        "Dawn_TrialsWater": [],
+        "DayEnd": [],
+        "DayHubCave": [
+            {
+                "emitter_name": "RainbowEvent",
+                "events": [
+                    {
+                        "event_name": "social_rainbow_on",
+                        "preactive_duration": 0,
+                        "active_duration": 20160,
+                        "emit_interval": 6,
+                        "chunks_per_emit": 2,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_rainbow",
+                        "pool_amount": 500
+                    }
+                ]
+            },
+            {
+                "emitter_name": "RainbowRoad",
+                "events": [
+                    {
+                        "event_name": "social_rainbowroad",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 6,
+                        "chunks_per_emit": 3,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_rainbowroad",
+                        "pool_amount": 750
+                    }
+                ]
+            },
+            {
+                "emitter_name": "SpringCanopyTent",
+                "events": [
+                    {
+                        "event_name": "global_spring_wax",
+                        "preactive_duration": 0,
+                        "active_duration": 10080,
+                        "emit_interval": 20,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            2,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_spring",
+                        "pool_amount": 500
+                    }
+                ]
+            }
+        ],
+        "Dusk": [],
+        "DuskEnd": [],
+        "DuskEnd_Past": [],
+        "DuskGraveyard": [
+            {
+                "emitter_name": "DuskSpitRoastPassive",
+                "events": [
+                    {
+                        "event_name": "social_dusk_spitroastpassive",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            0.6,
+                            0.3,
+                            0.1
+                        ],
+                        "chunk_size_amount": [
+                            4,
+                            8,
+                            18
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_social_spitroast",
+                        "pool_amount": 250
+                    }
+                ]
+            }
+        ],
+        "DuskMid": [],
+        "DuskMid_Past": [],
+        "DuskMid_PastMarket": [],
+        "DuskOasis": [
+            {
+                "emitter_name": "BloomOasis",
+                "events": [
+                    {
+                        "event_name": "bloom_2023_waxp2",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 5,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    },
+                    {
+                        "event_name": "bloom_2023_waxp1",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 7,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "BloomOasisButterfly",
+                "events": [
+                    {
+                        "event_name": "bloom_2023_waxbutterfly",
+                        "preactive_duration": 0,
+                        "active_duration": 30,
+                        "emit_interval": 3,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "DuskStart": [],
+        "Dusk_CrabField": [],
+        "Dusk_HiddenTemple": [
+            {
+                "emitter_name": "HealingSpa",
+                "events": [
+                    {
+                        "event_name": "AP27CapeHealingSpa",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 18,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "healingspa",
+                        "pool_amount": 200
+                    }
+                ]
+            }
+        ],
+        "Dusk_PearlIsland": [],
+        "Dusk_PearlSea": [],
+        "Dusk_Triangle": [
+            {
+                "emitter_name": "EelWaterCreature",
+                "events": [
+                    {
+                        "event_name": "social_eelwatercreature",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            2,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "eelcreature",
+                        "pool_amount": 500
+                    }
+                ]
+            }
+        ],
+        "Dusk_TriangleEnd": [],
+        "Event_Arr_ExhaleInhale": [],
+        "Event_Arr_EyesOfAChild": [],
+        "Event_Arr_Runaway": [],
+        "Event_Arr_SoftInside": [],
+        "Event_Arr_TheSeed": [],
+        "Event_Arr_Warrior": [],
+        "Event_Cinema": [
+            {
+                "emitter_name": "AwardUnsupported",
+                "events": [
+                    {
+                        "event_name": "awardshow_active",
+                        "preactive_duration": 0,
+                        "active_duration": 60,
+                        "emit_interval": 30,
+                        "chunks_per_emit": 35,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "awardshow_unsupported_device",
+                        "pool_amount": 2055
+                    }
+                ]
+            },
+            {
+                "emitter_name": "TwinRibbon",
+                "events": [
+                    {
+                        "event_name": "global_twinribbon",
+                        "preactive_duration": 0,
+                        "active_duration": 20160,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 5,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_twinribbon",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "Event_DaysOfMischief": [
+            {
+                "emitter_name": "HalloweenCauldron",
+                "events": [
+                    {
+                        "event_name": "halloween_cauldron",
+                        "preactive_duration": 0,
+                        "active_duration": 1440,
+                        "emit_interval": 8,
+                        "chunks_per_emit": 4,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_halloween",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "HalloweenCauldron2",
+                "events": [
+                    {
+                        "event_name": "halloween_cauldron",
+                        "preactive_duration": 0,
+                        "active_duration": 1440,
+                        "emit_interval": 8,
+                        "chunks_per_emit": 4,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_halloween",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "HalloweenCauldronSpell",
+                "events": [
+                    {
+                        "event_name": "halloween_cauldron_spell",
+                        "preactive_duration": 0,
+                        "active_duration": 1440,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 5,
+                        "chunk_size_likelihood": [
+                            0.15,
+                            0.7,
+                            0.15
+                        ],
+                        "chunk_size_amount": [
+                            3,
+                            9,
+                            12
+                        ],
+                        "currency_type": "event_candle_days_of_mischief_wax",
+                        "pool_name": "halloween_ec_cauldron",
+                        "pool_amount": 100
+                    }
+                ]
+            },
+            {
+                "emitter_name": "HalloweenECMonsters",
+                "events": [
+                    {
+                        "event_name": "halloween_ec_monsters",
+                        "preactive_duration": 0,
+                        "active_duration": 1440,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_mischief_wax",
+                        "pool_name": "halloween_ec_monsters",
+                        "pool_amount": 100
+                    }
+                ]
+            },
+            {
+                "emitter_name": "HalloweenZombie",
+                "events": [
+                    {
+                        "event_name": "halloween_day_zombie",
+                        "preactive_duration": 0,
+                        "active_duration": 1440,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_mischief_wax",
+                        "pool_name": "halloween_ec_zombie",
+                        "pool_amount": 100
+                    }
+                ]
+            },
+            {
+                "emitter_name": "PostRitualHalloweenCauldron",
+                "events": [
+                    {
+                        "event_name": "halloween_ritual_active",
+                        "preactive_duration": 0,
+                        "active_duration": 1440,
+                        "emit_interval": 8,
+                        "chunks_per_emit": 2,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_halloween",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "PostRitualHalloweenCauldron2",
+                "events": [
+                    {
+                        "event_name": "halloween_ritual_active",
+                        "preactive_duration": 0,
+                        "active_duration": 1440,
+                        "emit_interval": 8,
+                        "chunks_per_emit": 2,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_halloween",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "Event_DaysOfMischief_Escape": [
+            {
+                "emitter_name": "HalloweenECEscape",
+                "events": [
+                    {
+                        "event_name": "global_halloween",
+                        "preactive_duration": 0,
+                        "active_duration": 1440,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 10,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_mischief_wax",
+                        "pool_name": "halloween_ec_escape",
+                        "pool_amount": 100
+                    }
+                ]
+            },
+            {
+                "emitter_name": "HalloweenEscape",
+                "events": [
+                    {
+                        "event_name": "global_halloween",
+                        "preactive_duration": 0,
+                        "active_duration": 1440,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 60,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_halloween",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "Event_DaysOfMoonlight_HugeMoon": [],
+        "Event_Personality": [],
+        "MainStreet": [
+            {
+                "emitter_name": "SkyFestEel",
+                "events": [
+                    {
+                        "event_name": "global_skyfest",
+                        "preactive_duration": 0,
+                        "active_duration": 60480,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            2,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_sky_anniversary3",
+                        "pool_amount": 600
+                    }
+                ]
+            },
+            {
+                "emitter_name": "SkyTower",
+                "events": [
+                    {
+                        "event_name": "global_skyfest",
+                        "preactive_duration": 0,
+                        "active_duration": 60480,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 5,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_sky_anniversary3",
+                        "pool_amount": 600
+                    }
+                ]
+            }
+        ],
+        "MainStreetFlyingIntro": [],
+        "MainStreet_Apartment": [],
+        "MainStreet_Cafe": [
+            {
+                "emitter_name": "CafeOven",
+                "events": [
+                    {
+                        "event_name": "cafe_oven",
+                        "preactive_duration": 1,
+                        "active_duration": 14,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 4,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            10,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "social_lunardragon",
+                        "pool_amount": 800
+                    }
+                ]
+            }
+        ],
+        "MainStreet_Cafe_Wonderland": [
+            {
+                "emitter_name": "FeastTeaFast",
+                "events": [
+                    {
+                        "event_name": "global_feast",
+                        "preactive_duration": 0,
+                        "active_duration": 20160,
+                        "emit_interval": 4,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            8,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_feast",
+                        "pool_amount": 500
+                    }
+                ]
+            },
+            {
+                "emitter_name": "FeastTeaMid",
+                "events": [
+                    {
+                        "event_name": "global_feast",
+                        "preactive_duration": 0,
+                        "active_duration": 20160,
+                        "emit_interval": 4,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            4,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_feast",
+                        "pool_amount": 500
+                    }
+                ]
+            },
+            {
+                "emitter_name": "FeastTeaSlow",
+                "events": [
+                    {
+                        "event_name": "global_feast",
+                        "preactive_duration": 0,
+                        "active_duration": 20160,
+                        "emit_interval": 8,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_feast",
+                        "pool_amount": 500
+                    }
+                ]
+            },
+            {
+                "emitter_name": "PostFeastTeaFast",
+                "events": [
+                    {
+                        "event_name": "global_daily_reset_time",
+                        "preactive_duration": 0,
+                        "active_duration": 20160,
+                        "emit_interval": 10,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_social_tables",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "PostFeastTeaMid",
+                "events": [
+                    {
+                        "event_name": "global_daily_reset_time",
+                        "preactive_duration": 0,
+                        "active_duration": 20160,
+                        "emit_interval": 20,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_social_tables",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "PostFeastTeaSlow",
+                "events": [
+                    {
+                        "event_name": "global_daily_reset_time",
+                        "preactive_duration": 0,
+                        "active_duration": 20160,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_social_tables",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "MainStreet_ConcertHall": [
+            {
+                "emitter_name": "DoMusicBlizz",
+                "events": [
+                    {
+                        "event_name": "global_music",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 6,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "social_blizzard",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "MainStreet_FunArmada": [],
+        "MainStreet_ShopOutfits": [],
+        "MainStreet_ShopProps": [
+            {
+                "emitter_name": "UGCEvent_SharedMemory",
+                "events": [
+                    {
+                        "event_name": "global_ugc_shop_prop",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 5,
+                        "chunks_per_emit": 7,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "ugcevent_pool",
+                        "pool_amount": 500
+                    }
+                ]
+            }
+        ],
+        "MainStreet_ShopSpells": [],
+        "MainStreet_Soundbath": [],
+        "MainStreet_StorySpace": [],
+        "Nest_Night_GO_Town": [],
+        "Night": [],
+        "Night2": [],
+        "NightArchive": [
+            {
+                "emitter_name": "SummerBonfireLg",
+                "events": [
+                    {
+                        "event_name": "global_summer",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 7,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_summer_fire",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "NightDesert": [
+            {
+                "emitter_name": "DoBloom2025",
+                "events": [
+                    {
+                        "event_name": "global_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 2,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "DoBloom_MessageBoat",
+                "events": [
+                    {
+                        "event_name": "global_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "DoMusicBlizz",
+                "events": [
+                    {
+                        "event_name": "global_music",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 6,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "social_blizzard",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "NightDesert_Beach": [
+            {
+                "emitter_name": "LoveBlizz",
+                "events": [
+                    {
+                        "event_name": "global_daysofloveblizz",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 4,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_love",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "LoveMeteor",
+                "events": [
+                    {
+                        "event_name": "global_daysoflove",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 30,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            0.4,
+                            0.4,
+                            0.2
+                        ],
+                        "chunk_size_amount": [
+                            3,
+                            4,
+                            7
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_love",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "NightDesert_Planets": [],
+        "NightEnd": [],
+        "Night_GO_City": [],
+        "Night_GO_Farm": [],
+        "Night_GO_Field": [],
+        "Night_GO_Gallery": [],
+        "Night_GO_Island": [],
+        "Night_GO_Town": [],
+        "Night_GO_Tree": [],
+        "Night_IPHallway": [],
+        "Night_InfiniteDesert": [
+            {
+                "emitter_name": "DoBloom2025",
+                "events": [
+                    {
+                        "event_name": "global_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 2,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "DoBloom_MessageBoat",
+                "events": [
+                    {
+                        "event_name": "global_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "Night_JarCave": [],
+        "Night_Jumble": [],
+        "Night_PaintedWorld": [
+            {
+                "emitter_name": "MoonLight_MessageLantern",
+                "events": [
+                    {
+                        "event_name": "global_moonlight",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_moonlight",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "MoonLight_Region",
+                "events": [
+                    {
+                        "event_name": "global_moonlight",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 9,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            2,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_moonlight_wax",
+                        "pool_name": "moonlight_ec_pool",
+                        "pool_amount": 60
+                    }
+                ]
+            },
+            {
+                "emitter_name": "MoonLight_SharedSpaceMural",
+                "events": [
+                    {
+                        "event_name": "global_moonlight",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_moonlight_wax",
+                        "pool_name": "moonlight_ec_pool",
+                        "pool_amount": 60
+                    }
+                ]
+            },
+            {
+                "emitter_name": "MoonLight_SharedSpaceMural_create",
+                "events": [
+                    {
+                        "event_name": "global_moonlight",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 6,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_moonlight_wax",
+                        "pool_name": "moonlight_ec_pool",
+                        "pool_amount": 60
+                    }
+                ]
+            },
+            {
+                "emitter_name": "ShareMoonCake",
+                "events": [
+                    {
+                        "event_name": "global_moonlight_mooncake",
+                        "preactive_duration": 5,
+                        "active_duration": 20160,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 3,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            20,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_moonlight",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "Night_Shelter": [],
+        "Night_StoryBook": [],
+        "Night_ValleyForest": [],
+        "Night_ValleyHouse": [],
+        "Night_ValleyHouseSky": [],
+        "Night_Workshop": [],
+        "Nintendo_CandleSpace": [],
+        "OrbitEnd": [],
+        "OrbitMid": [],
+        "Prairie_ButterflyFields": [],
+        "Prairie_Cave": [
+            {
+                "emitter_name": "PrairieCozyCave",
+                "events": [
+                    {
+                        "event_name": "social_prairie_cozycave",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            0.6,
+                            0.3,
+                            0.1
+                        ],
+                        "chunk_size_amount": [
+                            4,
+                            8,
+                            18
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_social_cave",
+                        "pool_amount": 250
+                    }
+                ]
+            }
+        ],
+        "Prairie_Island": [
+            {
+                "emitter_name": "DoBloom2025",
+                "events": [
+                    {
+                        "event_name": "global_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 2,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "DoBloom_MessageBoat",
+                "events": [
+                    {
+                        "event_name": "global_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "NatureGeyser",
+                "events": [
+                    {
+                        "event_name": "global_nature_geyser",
+                        "preactive_duration": 5,
+                        "active_duration": 10,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 4,
+                        "chunk_size_likelihood": [
+                            0.5,
+                            0.3,
+                            0.2
+                        ],
+                        "chunk_size_amount": [
+                            5,
+                            10,
+                            15
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_nature",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "NatureMicrodarkness",
+                "events": [
+                    {
+                        "event_name": "global_nature_2026",
+                        "preactive_duration": 0,
+                        "active_duration": 30240,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_nature_wax",
+                        "pool_name": "nature_ec",
+                        "pool_amount": 100
+                    }
+                ]
+            },
+            {
+                "emitter_name": "NatureOceanClear",
+                "events": [
+                    {
+                        "event_name": "global_nature_2026",
+                        "preactive_duration": 0,
+                        "active_duration": 30240,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 3,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "nature_ocean_clear",
+                        "pool_amount": 600
+                    }
+                ]
+            },
+            {
+                "emitter_name": "NatureTurtle",
+                "events": [
+                    {
+                        "event_name": "social_nature2022turtle",
+                        "preactive_duration": 0,
+                        "active_duration": 600,
+                        "emit_interval": 3,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_social_tables",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "Prairie_NestAndKeeper": [],
+        "Prairie_Village": [
+            {
+                "emitter_name": "DoBloom2026",
+                "events": [
+                    {
+                        "event_name": "global_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 2,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_bloom_wax",
+                        "pool_name": "bloom_ec_pool",
+                        "pool_amount": 80
+                    }
+                ]
+            },
+            {
+                "emitter_name": "DoBloom_MessageSunflower",
+                "events": [
+                    {
+                        "event_name": "global_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_bloom_wax",
+                        "pool_name": "bloom_ec_pool",
+                        "pool_amount": 80
+                    }
+                ]
+            }
+        ],
+        "Prairie_WildLifePark": [
+            {
+                "emitter_name": "BloomWildRainbow",
+                "events": [
+                    {
+                        "event_name": "bloom_2024_fluttermedium",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 8,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    },
+                    {
+                        "event_name": "bloom_2024_fluttermax",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 5,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "BloomWildSlow",
+                "events": [
+                    {
+                        "event_name": "bloom_2024_flutterslow",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 12,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "CampingBonfire",
+                "events": [
+                    {
+                        "event_name": "global_camping",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 10,
+                        "chunks_per_emit": 2,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_camping_fire",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "CampingEC",
+                "events": [
+                    {
+                        "event_name": "global_camping",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 10,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_camping_wax",
+                        "pool_name": "global_camping_ec",
+                        "pool_amount": 50
+                    }
+                ]
+            },
+            {
+                "emitter_name": "MuseumGiantWax",
+                "events": [
+                    {
+                        "event_name": "global_museum",
+                        "preactive_duration": 0,
+                        "active_duration": 600,
+                        "emit_interval": 7,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_museum",
+                        "pool_amount": 500
+                    }
+                ]
+            }
+        ],
+        "Rain": [
+            {
+                "emitter_name": "BloomShower",
+                "events": [
+                    {
+                        "event_name": "bloom_2022_fall",
+                        "preactive_duration": 0,
+                        "active_duration": 8640,
+                        "emit_interval": 6,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    },
+                    {
+                        "event_name": "bloom_2022_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 4320,
+                        "emit_interval": 9,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "RainEnd": [],
+        "RainForest": [
+            {
+                "emitter_name": "RainBonfireCamp",
+                "events": [
+                    {
+                        "event_name": "social_rain_bonfirecamp",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            0.6,
+                            0.3,
+                            0.1
+                        ],
+                        "chunk_size_amount": [
+                            4,
+                            8,
+                            18
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_social_bonfire",
+                        "pool_amount": 250
+                    }
+                ]
+            }
+        ],
+        "RainMid": [],
+        "RainShelter": [
+            {
+                "emitter_name": "RainGrandmaTable",
+                "events": [
+                    {
+                        "event_name": "social_rain_grandmatable",
+                        "preactive_duration": 5,
+                        "active_duration": 10,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 6,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            9,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_social_tables",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "SummerSeashells",
+                "events": [
+                    {
+                        "event_name": "global_summer_shellsLG",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 150,
+                        "chunks_per_emit": 6,
+                        "chunk_size_likelihood": [
+                            0.65,
+                            0.3,
+                            0.05
+                        ],
+                        "chunk_size_amount": [
+                            2,
+                            5,
+                            28
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_summer_fire",
+                        "pool_amount": 1000
+                    },
+                    {
+                        "event_name": "global_summer_shells",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 300,
+                        "chunks_per_emit": 6,
+                        "chunk_size_likelihood": [
+                            0.65,
+                            0.3,
+                            0.05
+                        ],
+                        "chunk_size_amount": [
+                            2,
+                            5,
+                            28
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_summer_fire",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "Rain_BaseCamp": [],
+        "Rain_BlueBirdTheater": [],
+        "Rain_Cave": [
+            {
+                "emitter_name": "DoBloom2025",
+                "events": [
+                    {
+                        "event_name": "global_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 2,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "DoBloom_MessageBoat",
+                "events": [
+                    {
+                        "event_name": "global_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "Season24Void1": [],
+        "Skyway": [
+            {
+                "emitter_name": "SkywaySpeedTube",
+                "events": [
+                    {
+                        "event_name": "social_skyway_speedtube",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 18,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            2,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_social_speedtube",
+                        "pool_amount": 250
+                    }
+                ]
+            }
+        ],
+        "Storm": [],
+        "StormEnd": [],
+        "StormEvent_VoidSpace": [],
+        "StormStart": [],
+        "Sunset": [
+            {
+                "emitter_name": "LunarDragonPop",
+                "events": [
+                    {
+                        "event_name": "social_lunardragonpop_sunset",
+                        "preactive_duration": 1,
+                        "active_duration": 30240,
+                        "emit_interval": 8,
+                        "chunks_per_emit": 2,
+                        "chunk_size_likelihood": [
+                            0.0,
+                            0.8,
+                            0.2
+                        ],
+                        "chunk_size_amount": [
+                            5,
+                            15,
+                            25
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_carousel_wax_pool",
+                        "pool_amount": 1800
+                    }
+                ]
+            },
+            {
+                "emitter_name": "LunarSnakeCoin",
+                "events": [
+                    {
+                        "event_name": "global_daysoffortune_snakegame",
+                        "preactive_duration": 0,
+                        "active_duration": 30240,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 5,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_carousel_wax_pool",
+                        "pool_amount": 1800
+                    }
+                ]
+            }
+        ],
+        "SunsetColosseum": [
+            {
+                "emitter_name": "DoMusicBlizz",
+                "events": [
+                    {
+                        "event_name": "global_music",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 6,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "social_blizzard",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "ScorePillar",
+                "events": [
+                    {
+                        "event_name": "global_competition_wax",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 5,
+                        "chunks_per_emit": 5,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_competition",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "SunsetEnd": [],
+        "SunsetEnd2": [
+            {
+                "emitter_name": "SunsetLabyrinth",
+                "events": [
+                    {
+                        "event_name": "social_sunset_labyrinth",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            0.6,
+                            0.3,
+                            0.1
+                        ],
+                        "chunk_size_amount": [
+                            4,
+                            8,
+                            18
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_social_labyrinth",
+                        "pool_amount": 250
+                    }
+                ]
+            }
+        ],
+        "SunsetRace": [],
+        "SunsetVillage": [
+            {
+                "emitter_name": "DoFortuneCarouselWax",
+                "events": [
+                    {
+                        "event_name": "global_daysoffortune_carousel",
+                        "preactive_duration": 0,
+                        "active_duration": 1440,
+                        "emit_interval": 2,
+                        "chunks_per_emit": 2,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_carousel_wax_pool",
+                        "pool_amount": 1800
+                    }
+                ]
+            },
+            {
+                "emitter_name": "FeastSkyBall",
+                "events": [
+                    {
+                        "event_name": "global_feast",
+                        "preactive_duration": 0,
+                        "active_duration": 20160,
+                        "emit_interval": 16,
+                        "chunks_per_emit": 4,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_feast_wax",
+                        "pool_name": "global_feast_ec",
+                        "pool_amount": 100
+                    }
+                ]
+            },
+            {
+                "emitter_name": "LunarCarouselECWax",
+                "events": [
+                    {
+                        "event_name": "global_daysoffortune",
+                        "preactive_duration": 0,
+                        "active_duration": 1440,
+                        "emit_interval": 2,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_fortune_wax",
+                        "pool_name": "fortune_ec",
+                        "pool_amount": 100
+                    }
+                ]
+            },
+            {
+                "emitter_name": "SunsetSkater",
+                "events": [
+                    {
+                        "event_name": "social_sunsetskater",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 6,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "sunsetskater",
+                        "pool_amount": 400
+                    }
+                ]
+            }
+        ],
+        "SunsetVillage_Feast": [
+            {
+                "emitter_name": "FeastPyramid",
+                "events": [
+                    {
+                        "event_name": "global_feast",
+                        "preactive_duration": 0,
+                        "active_duration": 30240,
+                        "emit_interval": 3,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "event_candle_days_of_feast_wax",
+                        "pool_name": "global_feast_ec",
+                        "pool_amount": 100
+                    }
+                ]
+            },
+            {
+                "emitter_name": "FeastPyramidWax",
+                "events": [
+                    {
+                        "event_name": "global_feast",
+                        "preactive_duration": 0,
+                        "active_duration": 30240,
+                        "emit_interval": 3,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "social_blizzard",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "FeastVillageCampfire",
+                "events": [
+                    {
+                        "event_name": "global_feast",
+                        "preactive_duration": 0,
+                        "active_duration": 30240,
+                        "emit_interval": 3,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_feast",
+                        "pool_amount": 500
+                    }
+                ]
+            }
+        ],
+        "SunsetVillage_MusicShop": [],
+        "Sunset_Citadel": [],
+        "Sunset_FlyRace": [],
+        "Sunset_Theater": [
+            {
+                "emitter_name": "DoMusicBlizz",
+                "events": [
+                    {
+                        "event_name": "global_music",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 6,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "social_blizzard",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "Sunset_YetiPark": [
+            {
+                "emitter_name": "DoBloom2025",
+                "events": [
+                    {
+                        "event_name": "global_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 2,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            },
+            {
+                "emitter_name": "DoBloom_MessageBoat",
+                "events": [
+                    {
+                        "event_name": "global_bloom",
+                        "preactive_duration": 0,
+                        "active_duration": 1439,
+                        "emit_interval": 1,
+                        "chunks_per_emit": 1,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "event_bloom_2022",
+                        "pool_amount": 1000
+                    }
+                ]
+            }
+        ],
+        "TGCOffice": [
+            {
+                "emitter_name": "BirthdayCake2023",
+                "events": [
+                    {
+                        "event_name": "global_sky_anniversary",
+                        "preactive_duration": 0,
+                        "active_duration": 20160,
+                        "emit_interval": 60,
+                        "chunks_per_emit": 2,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            9,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_sky_anniversary2",
+                        "pool_amount": 600
+                    }
+                ]
+            },
+            {
+                "emitter_name": "GroundLight",
+                "events": [
+                    {
+                        "event_name": "tgc_concert_lighting_wax",
+                        "preactive_duration": 0,
+                        "active_duration": 1,
+                        "emit_interval": 65,
+                        "chunks_per_emit": 20,
+                        "chunk_size_likelihood": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ],
+                        "chunk_size_amount": [
+                            1,
+                            0,
+                            0
+                        ],
+                        "currency_type": "wax",
+                        "pool_name": "global_sky_anniversary",
+                        "pool_amount": 800
+                    }
+                ]
+            }
+        ],
+        "UndergroundOffice": [],
+        "VoidSharedSpace": [],
+        "WorldEmpty": []
+    }
+}

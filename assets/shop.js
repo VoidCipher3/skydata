@@ -890,7 +890,7 @@
     init: init, setLang: setLang, setTheme: setTheme,
     core: {
       state: state, el: el, t: t, cap: cap, thumb: thumb,
-      displayName: displayName, iapPrice: iapPrice, formatAbsolute: formatAbsolute,
+      displayName: displayName, iapPrice: iapPrice, formatAbsolute: formatAbsolute, formatDuration: formatDuration,
       resolveStatus: resolveStatus, RESET_KIND: RESET_KIND
     }
   };

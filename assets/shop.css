@@ -331,6 +331,25 @@ body {
 .diff del { color: var(--muted); }
 .diff ins { font-weight: 600; text-decoration: none; }
 
+/* --- 地圖燭光（pickups.html） --- */
+
+.pk-how {
+  background: var(--card-bg); border-radius: 16px; padding: 12px 18px;
+  box-shadow: var(--shadow); margin-bottom: 16px; font-size: .9rem;
+}
+.pk-how summary, .pk-more summary { cursor: pointer; color: var(--btn-active); font-weight: 600; }
+.pk-how ul { margin: 8px 0 0; padding-left: 20px; }
+
+.pk-list { align-items: start; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+.pk-wide { grid-column: 1 / -1; }
+.pk-src { border-top: 1px solid var(--line); padding-top: 8px; font-size: .85rem; }
+.pk-src p { margin: 2px 0 0; }
+.pk-maps { font-weight: 600; overflow-wrap: anywhere; }
+.pk-more { font-size: .85rem; }
+.pk-more > .pk-src, .pk-more > .pk-codes { margin-top: 8px; }
+.pk-codes { margin: 0 0 12px; color: var(--muted); font-size: .8rem; overflow-wrap: anywhere; }
+@media (max-width: 560px) { .pk-list { grid-template-columns: 1fr; } }
+
 /* --- 時間 --- */
 
 .timing { display: flex; gap: 8px; flex-wrap: wrap; align-items: baseline; font-size: .8rem; }

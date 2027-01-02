@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<title>地圖燭光 · Sky 每日任務追蹤</title>
+<meta name="description" content="非官方《Sky: Children of the Light（光·遇）》各地圖的燭光發放點、每日上限與進行狀態，含版本變動紀錄。">
+<meta property="og:title" content="Sky 地圖燭光">
+<meta property="og:description" content="《光·遇》各地圖的燭光發放點、每日上限與進行狀態。">
+<meta property="og:type" content="website">
+<script>
+  // 在 CSS 套用前先決定主題，避免深色模式使用者先看到一閃白底。
+  // 只認 light / dark 兩個值；沒存過就不設，交給 prefers-color-scheme。
+  (function () {
+    try {
+      var t = localStorage.getItem('sky_theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) { /* 無痕模式或儲存被封鎖：跟隨系統 */ }
+  })();
+</script>
+<link rel="stylesheet" href="assets/shop.css">
+</head>
+<body>
+<div class="container">
+
+  <div class="intro-card">
+    <h1 data-i18n="pickupsTitle">地圖燭光</h1>
+    <p data-i18n="pickupsIntro"></p>
+    <p class="intro-meta">Powered by GitHub Actions + Cloudflare Worker ·
+      <a href="https://github.com/voidcipher3/skydata" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </div>
+
+  <div class="top-actions">
+    <nav class="nav">
+      <a href="index.html" data-i18n="navHome">首頁</a>
+      <a href="quest.html" data-i18n="navQuest">每日任務</a>
+      <a href="iap.html" data-i18n="navIap">禮包</a>
+      <a href="shop.html" data-i18n="navShop">商店</a>
+      <a href="pickups.html" aria-current="page" data-i18n="navPickups">燭光</a>
+      <a href="history.html" data-i18n="navHistory">對照</a>
+    </nav>
+    <div class="lang-switch">
+      <button class="lang-btn" type="button" data-lang="tw">繁體</button>
+      <button class="lang-btn" type="button" data-lang="cn">简体</button>
+      <button class="lang-btn" type="button" data-lang="en">English</button>
+      <button id="theme-btn" class="lang-btn theme-btn" type="button" aria-label="Dark mode"></button>
+    </div>
+  </div>
+
+  <div id="stale" class="stale" hidden></div>
+  <div id="loading" data-i18n="loading">載入中…</div>
+
+  <div id="content" hidden>
+    <details class="pk-how">
+      <summary data-i18n="pkHowTitle">怎麼看這一頁</summary>
+      <ul>
+        <li data-i18n="pkHow1"></li>
+        <li data-i18n="pkHow3"></li>
+        <li data-i18n="pkHow4"></li>
+        <li data-i18n="pkHow5"></li>
+      </ul>
+    </details>
+
+    <div class="controls">
+      <label class="field">
+        <span data-i18n="pkView">檢視方式</span>
+        <select id="p-view"></select>
+      </label>
+      <label class="field" id="p-status-field">
+        <span data-i18n="pkStatus">狀態</span>
+        <select id="p-status"></select>
+      </label>
+      <label class="field">
+        <span data-i18n="pkCurrency">種類</span>
+        <select id="p-currency"></select>
+      </label>
+      <label class="field">
+        <span data-i18n="pkMap">地圖</span>
+        <select id="p-map"></select>
+      </label>
+      <label class="field">
+        <span data-i18n="search">搜尋名稱或代號</span>
+        <input id="p-q" type="search" data-i18n-ph="search">
+      </label>
+    </div>
+
+    <div class="status-row">
+      <span id="count"></span>
+      <span id="updated"></span>
+    </div>
+    <div class="status-row"><span id="sched"></span></div>
+
+    <div id="list"></div>
+    <p class="footer" data-i18n="footerSource"></p>
+  </div>
+
+</div>
+
+<script src="assets/shop.js"></script>
+<script src="assets/pickups.js"></script>
+</body>
+</html>

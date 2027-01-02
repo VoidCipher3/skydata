@@ -1,0 +1,120 @@
+name: Level pickups (per game version)
+
+# 燭光發放設定：只在遊戲改版時抓，一版一次（每張地圖 1 次請求，約 117 次）。
+# 每天的排程只讀 GitHub 上的 skydownload 版本號與 skyevent 封存；
+# 版本沒變就不登入、不連遊戲伺服器。
+on:
+  schedule:
+    # 08:40 UTC = 台灣 16:40。三個條件一起決定的，要改請一起考慮：
+    #   1. 在 skydownload（每天 04:00 UTC 檢查新版）之後
+    #   2. 在遊戲每日重置（夏令 07:00、冬令 08:00 UTC）之後，讓伺服器設定先換好
+    #   3. 避開整點與半點，skyevent 和每日任務在那時用同一個帳號登入
+    - cron: "40 8 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "auto：有新版才抓／force：版本相同也重抓（約 117 次請求）／probe：對照測試（1 次查詢）"
+        type: choice
+        options: [auto, force, probe]
+        default: auto
+
+# 和 daily_quest.yml 同一組，避免同時登入與同時 push
+concurrency:
+  group: skydata
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  level-pickups:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      MODE: ${{ inputs.mode || 'auto' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Probe
+        if: env.MODE == 'probe'
+        run: python scripts/fetch_level_pickups.py --probe
+        env:
+          B: ${{ secrets.B }}
+          LOGIN_BODY: ${{ secrets.LOGIN_BODY }}
+          LOGIN_HEADERS: ${{ secrets.LOGIN_HEADERS }}
+
+      - name: Check version
+        if: env.MODE != 'probe'
+        id: check
+        run: python scripts/fetch_level_pickups.py --check ${{ env.MODE == 'force' && '--force' || '' }}
+
+      # 抓到一半中斷時，下次只補缺的地圖。force 是要重抓，所以不讀舊的。
+      - name: Restore partial download
+        if: steps.check.outputs.need == 'true' && env.MODE == 'auto'
+        uses: actions/cache/restore@v4
+        with:
+          path: raw/level_pickups
+          key: level-pickups-${{ steps.check.outputs.version }}-${{ github.run_id }}
+          restore-keys: level-pickups-${{ steps.check.outputs.version }}-
+
+      # 不套 nick-fields/retry：那會整支重跑。腳本自己會補抓失敗的，該停就停。
+      - name: Fetch level pickups
+        if: steps.check.outputs.need == 'true'
+        id: fetch
+        run: python scripts/fetch_level_pickups.py ${{ env.MODE == 'force' && '--force' || '' }}
+        env:
+          B: ${{ secrets.B }}
+          LOGIN_BODY: ${{ secrets.LOGIN_BODY }}
+          LOGIN_HEADERS: ${{ secrets.LOGIN_HEADERS }}
+
+      - name: Build data and diff
+        if: steps.fetch.outcome == 'success'
+        run: python scripts/build_level_pickups.py --raw "$RAW"
+        env:
+          RAW: ${{ steps.fetch.outputs.raw }}
+
+      # 失敗不擋：頁面只是少了「最近一次出現」的日期
+      - name: Update event last-seen dates
+        if: env.MODE != 'probe'
+        continue-on-error: true
+        run: python scripts/build_event_seen.py
+
+      # Cloudflare 那份網站要重新部署才會更新；沒有新設定時，跟著每日任務一起部署即可
+      - uses: actions/setup-node@v4
+        if: steps.fetch.outcome == 'success' && github.ref == 'refs/heads/main'
+        with:
+          node-version: "22"
+      - name: Deploy Worker (site + API)
+        if: steps.fetch.outcome == 'success' && github.ref == 'refs/heads/main'
+        uses: nick-fields/retry@ce71cc2ab81d554ebbe88c79ab5975992d79ba08 # v3.0.2
+        with:
+          timeout_minutes: 5
+          max_attempts: 3
+          retry_wait_seconds: 20
+          command: cd worker && npx --yes wrangler@4.171.1 deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      - name: Commit and Push
+        if: env.MODE != 'probe'
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/level_pickups data/event_seen.json
+          git commit -m "Update level pickups $(TZ='Asia/Taipei' date +%Y-%m-%d)" || exit 0
+          git pull --rebase --autostash
+          git push
+
+      # 後面的步驟失敗也要存，否則下次會把 117 張全部重抓
+      - name: Save partial download
+        if: failure() && steps.check.outputs.need == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: raw/level_pickups
+          key: level-pickups-${{ steps.check.outputs.version }}-${{ github.run_id }}

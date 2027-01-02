@@ -1,0 +1,597 @@
+{
+ "_note": "手動維護，CI 不會改寫。maps 取自遊戲語言包的 title_<地圖>_01、title_<地圖> 或 name_<地圖>；Event_Cinema、MainStreet_ConcertHall、MainStreet_Cafe、MainStreet_Cafe_Wonderland、Dusk_HiddenTemple、Event_DaysOfMischief 沒有直接對應的 key，是從語言包其他文字取的。SunsetVillage_Feast、Event_DaysOfMischief_Escape、MainStreet_ShopProps 是人工取名。pools 是依代號人工取名，不是官方名稱。名稱留空時頁面顯示代號。",
+ "maps": {
+  "CandleSpace": {
+   "tw": "遇境",
+   "cn": "遇境",
+   "en": "Home"
+  },
+  "CandleSpaceEnd": {
+   "tw": "星光淨土",
+   "cn": "夜行",
+   "en": "The Passage"
+  },
+  "Dawn": {
+   "tw": "黎明之環",
+   "cn": "黎明之环",
+   "en": "Dawn Circle"
+  },
+  "DawnCave": {
+   "tw": "預言山谷",
+   "cn": "预言山谷",
+   "en": "Cave of Prophecies"
+  },
+  "Dawn_TrialsAir": {
+   "tw": "風之試煉",
+   "cn": "风之试炼",
+   "en": "Trial of Air"
+  },
+  "Dawn_TrialsEarth": {
+   "tw": "土之試煉",
+   "cn": "土之试炼",
+   "en": "Trial of Earth"
+  },
+  "Dawn_TrialsFire": {
+   "tw": "火之試煉",
+   "cn": "火之试炼",
+   "en": "Trial of Fire"
+  },
+  "Dawn_TrialsWater": {
+   "tw": "水之試煉",
+   "cn": "水之试炼",
+   "en": "Trial of Water"
+  },
+  "DayEnd": {
+   "tw": "雲野神廟",
+   "cn": "云野神庙",
+   "en": "Temple of the Prairie"
+  },
+  "DayHubCave": {
+   "tw": "雲野高地",
+   "cn": "云野高地",
+   "en": "Prairie Heights"
+  },
+  "Dusk": {
+   "tw": "堡壘邊陲",
+   "cn": "外堡",
+   "en": "The Outer Bailey"
+  },
+  "DuskEnd": {
+   "tw": "暮土神廟",
+   "cn": "暮土神庙",
+   "en": "Temple of the Wasteland"
+  },
+  "DuskGraveyard": {
+   "tw": "暮土墓園",
+   "cn": "暮土墓园",
+   "en": "The Graveyard"
+  },
+  "DuskMid": {
+   "tw": "戰場",
+   "cn": "战场",
+   "en": "The Battlefield"
+  },
+  "DuskMid_Past": {
+   "tw": "最後的王都",
+   "cn": "最终之城",
+   "en": "The Last City"
+  },
+  "DuskOasis": {
+   "tw": "失落方舟",
+   "cn": "失落方舟",
+   "en": "Forgotten Ark"
+  },
+  "DuskStart": {
+   "tw": "暮土小驛",
+   "cn": "暮土休憩地",
+   "en": "Wasteland Rest"
+  },
+  "Dusk_CrabField": {
+   "tw": "暗蟹沙原",
+   "cn": "暗蟹沙原",
+   "en": "Crab Fields"
+  },
+  "Dusk_HiddenTemple": {
+   "tw": "荒廢神殿",
+   "cn": "荒废神庙",
+   "en": "Abandoned Temple"
+  },
+  "Dusk_PearlIsland": {
+   "tw": "珍珠村",
+   "cn": "珍珠村",
+   "en": "Pearl Village"
+  },
+  "Dusk_Triangle": {
+   "tw": "寶礁",
+   "cn": "宝藏暗礁",
+   "en": "Treasure Reef"
+  },
+  "Event_Cinema": {
+   "tw": "光遇影院",
+   "cn": "光遇影院",
+   "en": "Cinema"
+  },
+  "Event_DaysOfMischief": {
+   "tw": "嘎吱嘎吱的螃蟹",
+   "cn": "嘎吱嘎吱的螃蟹",
+   "en": "The Cackling Crab"
+  },
+  "Event_DaysOfMischief_Escape": {
+   "tw": "2025 搗蛋節地圖",
+   "cn": "2025 捣蛋节地图",
+   "en": "Days of Mischief 2025 map"
+  },
+  "MainStreet": {
+   "tw": "雲巢",
+   "cn": "云巢",
+   "en": "Aviary Village"
+  },
+  "MainStreet_Cafe": {
+   "tw": "咖啡廳",
+   "cn": "咖啡厅",
+   "en": "Cafe"
+  },
+  "MainStreet_Cafe_Wonderland": {
+   "tw": "仙境咖啡廳",
+   "cn": "仙境咖啡厅",
+   "en": "Wonderland Cafe"
+  },
+  "MainStreet_ConcertHall": {
+   "tw": "音樂廳",
+   "cn": "音乐厅",
+   "en": "Concert Hall"
+  },
+  "MainStreet_FunArmada": {
+   "tw": "漫遊狂歡號",
+   "cn": "漫游狂欢号",
+   "en": "Wandering Carnival"
+  },
+  "MainStreet_ShopProps": {
+   "tw": "雲巢道具商店",
+   "cn": "云巢道具商店",
+   "en": "Aviary Village prop shop"
+  },
+  "MainStreet_Soundbath": {
+   "tw": "寧靜花園",
+   "cn": "宁静花园",
+   "en": "Tranquil Garden"
+  },
+  "MainStreet_StorySpace": {
+   "tw": "故事空間",
+   "cn": "故事空间",
+   "en": "Story Space"
+  },
+  "Nest_Night_GO_Town": {
+   "tw": "法國亞爾的巢穴",
+   "cn": "法国阿尔勒的小窝",
+   "en": "Arles, France Nest"
+  },
+  "Night": {
+   "tw": "禁閣休憩所",
+   "cn": "禁阁休憩地",
+   "en": "Vault Rest"
+  },
+  "Night2": {
+   "tw": "禁閣上層",
+   "cn": "上层禁阁",
+   "en": "Upper Vault"
+  },
+  "NightArchive": {
+   "tw": "禁閣書庫",
+   "cn": "禁阁档案馆",
+   "en": "Vault Archive"
+  },
+  "NightDesert": {
+   "tw": "星漠",
+   "cn": "星漠",
+   "en": "Starlight Desert"
+  },
+  "NightDesert_Beach": {
+   "tw": "水母灣",
+   "cn": "水母湾",
+   "en": "Jellyfish Cove"
+  },
+  "Night_GO_Gallery": {
+   "tw": "星空畫廊",
+   "cn": "星空画廊",
+   "en": "Starry Gallery"
+  },
+  "Night_IPHallway": {
+   "tw": "故事大廳",
+   "cn": "故事大厅",
+   "en": "Hall of Stories"
+  },
+  "Night_InfiniteDesert": {
+   "tw": "淚水的世界",
+   "cn": "泪水的世界",
+   "en": "Land of Tears"
+  },
+  "Night_Jumble": {
+   "tw": "破裂燈籠",
+   "cn": "破裂灯笼",
+   "en": "Fractured Lantern"
+  },
+  "Night_PaintedWorld": {
+   "tw": "新月綠洲",
+   "cn": "月牙绿洲",
+   "en": "Crescent Oasis"
+  },
+  "Night_Shelter": {
+   "tw": "知識庫避難所",
+   "cn": "难民贮藏室",
+   "en": "Repository of Refuge"
+  },
+  "Night_StoryBook": {
+   "tw": "姆明谷",
+   "cn": "姆明谷",
+   "en": "Moominvalley"
+  },
+  "Night_Workshop": {
+   "tw": "破裂燈籠存放所",
+   "cn": "破裂灯笼仓库",
+   "en": "Fractured Lantern Storage"
+  },
+  "Prairie_ButterflyFields": {
+   "tw": "蝴蝶原野",
+   "cn": "蝴蝶原野",
+   "en": "Butterfly Fields"
+  },
+  "Prairie_Cave": {
+   "tw": "雲野山洞",
+   "cn": "云野山洞",
+   "en": "Prairie Cave"
+  },
+  "Prairie_Island": {
+   "tw": "聖域群島",
+   "cn": "圣域群岛",
+   "en": "Sanctuary Islands"
+  },
+  "Prairie_NestAndKeeper": {
+   "tw": "浮石鳥巢",
+   "cn": "浮石鸟巢",
+   "en": "Bird Nest"
+  },
+  "Prairie_Village": {
+   "tw": "雲野村落",
+   "cn": "云野村庄",
+   "en": "Prairie Village"
+  },
+  "Prairie_WildLifePark": {
+   "tw": "雲野峻嶺",
+   "cn": "云野峻岭",
+   "en": "Prairie Peaks"
+  },
+  "Rain": {
+   "tw": "雨林庭院",
+   "cn": "雨林庭院",
+   "en": "Forest Courtyard"
+  },
+  "RainEnd": {
+   "tw": "雨林神廟",
+   "cn": "雨林神庙",
+   "en": "Temple of the Forest"
+  },
+  "RainForest": {
+   "tw": "雨林小溪",
+   "cn": "雨林小溪",
+   "en": "Forest Brook"
+  },
+  "RainMid": {
+   "tw": "埋骨之地",
+   "cn": "埋骨之地",
+   "en": "Boneyard"
+  },
+  "RainShelter": {
+   "tw": "樹林高處",
+   "cn": "树林高处",
+   "en": "Elevated Clearing"
+  },
+  "Rain_BaseCamp": {
+   "tw": "大樹屋",
+   "cn": "大树屋",
+   "en": "The Treehouse"
+  },
+  "Rain_BlueBirdTheater": {
+   "tw": "青羽劇場",
+   "cn": "蓝鸟戏院",
+   "en": "Blue Bird Theater"
+  },
+  "Rain_Cave": {
+   "tw": "雨林地穴",
+   "cn": "雨林洞穴",
+   "en": "Forest Cavern"
+  },
+  "Skyway": {
+   "tw": "風之大道",
+   "cn": "风之大道",
+   "en": "The Wind Paths"
+  },
+  "Storm": {
+   "tw": "暴風之路",
+   "cn": "暴风之路",
+   "en": "Path of Eden"
+  },
+  "StormStart": {
+   "tw": "暴風之門",
+   "cn": "暴风之门",
+   "en": "Gate of Eden"
+  },
+  "Sunset": {
+   "tw": "冰封湖",
+   "cn": "冰封湖",
+   "en": "Frozen Lake"
+  },
+  "SunsetColosseum": {
+   "tw": "霞谷神廟",
+   "cn": "霞谷神庙",
+   "en": "Temple of the Valley"
+  },
+  "SunsetEnd2": {
+   "tw": "霞谷神廟",
+   "cn": "霞谷神庙",
+   "en": "Valley Temple"
+  },
+  "SunsetRace": {
+   "tw": "霞谷下層賽道",
+   "cn": "下层霞谷赛道",
+   "en": "Lower Valley Track"
+  },
+  "SunsetVillage": {
+   "tw": "圓夢村",
+   "cn": "圆梦村",
+   "en": "Village of Dreams"
+  },
+  "SunsetVillage_Feast": {
+   "tw": "2026 盛宴節地圖",
+   "cn": "2026 盛宴节地图",
+   "en": "Days of Feast 2026 map"
+  },
+  "SunsetVillage_MusicShop": {
+   "tw": "和聲大廳",
+   "cn": "和声大厅",
+   "en": "Harmony Hall"
+  },
+  "Sunset_Citadel": {
+   "tw": "霞谷城堡",
+   "cn": "霞谷城堡",
+   "en": "The Citadel"
+  },
+  "Sunset_FlyRace": {
+   "tw": "霞谷上層賽道",
+   "cn": "上层霞谷赛道",
+   "en": "Upper Valley Track"
+  },
+  "Sunset_Theater": {
+   "tw": "鄉村劇院",
+   "cn": "乡村剧场",
+   "en": "Village Theater"
+  },
+  "Sunset_YetiPark": {
+   "tw": "隱士山谷",
+   "cn": "隐士山谷",
+   "en": "Hermit Valley"
+  },
+  "TGCOffice": {
+   "tw": "秘密區域",
+   "cn": "秘密区域",
+   "en": "Secret Area"
+  }
+ },
+ "pools": {
+  "anylevel_social_feed_challenge": {
+   "tw": "創意挑戰、鏟子",
+   "cn": "创意挑战、铲子",
+   "en": "Creative challenge & shovel"
+  },
+  "awardshow_unsupported_device": {
+   "tw": "頒獎典禮（不支援的裝置）",
+   "cn": "颁奖典礼（不支持的设备）",
+   "en": "Award show (unsupported devices)"
+  },
+  "bloom_ec_pool": {
+   "tw": "花憩節活動燭光",
+   "cn": "花憩节活动烛光",
+   "en": "Days of Bloom Event Ticket Light"
+  },
+  "eelcreature": {
+   "tw": "寶礁水鰻",
+   "cn": "宝藏暗礁水鳗",
+   "en": "Treasure Reef eel"
+  },
+  "event_bloom_2022": {
+   "tw": "花憩節",
+   "cn": "花憩节",
+   "en": "Days of Bloom"
+  },
+  "event_rainbow": {
+   "tw": "彩虹",
+   "cn": "彩虹",
+   "en": "Rainbow"
+  },
+  "event_rainbowroad": {
+   "tw": "彩虹路",
+   "cn": "彩虹路",
+   "en": "Rainbow road"
+  },
+  "fortune_ec": {
+   "tw": "幸運節活動燭光",
+   "cn": "幸运节活动烛光",
+   "en": "Days of Fortune Event Ticket Light"
+  },
+  "global_camping_ec": {
+   "tw": "夏日露營趣活動燭光",
+   "cn": "夏日露营趣活动烛光",
+   "en": "Summer Camping Event Ticket Light"
+  },
+  "global_camping_fire": {
+   "tw": "夏日露營趣營火",
+   "cn": "夏日露营趣篝火",
+   "en": "Summer Camping bonfire"
+  },
+  "global_carousel_wax_pool": {
+   "tw": "幸運節旋轉木馬、龍蛇活動",
+   "cn": "幸运节旋转木马、龙蛇活动",
+   "en": "Days of Fortune carousel, dragon & snake"
+  },
+  "global_competition": {
+   "tw": "凱旋錦標賽",
+   "cn": "凯旋锦标赛",
+   "en": "Tournament of Triumph"
+  },
+  "global_feast": {
+   "tw": "盛宴節茶會、營火",
+   "cn": "盛宴节茶会、篝火",
+   "en": "Days of Feast tea & campfire"
+  },
+  "global_feast_ec": {
+   "tw": "盛宴節活動燭光",
+   "cn": "盛宴节活动烛光",
+   "en": "Days of Feast Event Ticket Light"
+  },
+  "global_halloween": {
+   "tw": "搗蛋節",
+   "cn": "捣蛋节",
+   "en": "Days of Mischief"
+  },
+  "global_love": {
+   "tw": "愛之慶典",
+   "cn": "爱之庆典",
+   "en": "Days of Love"
+  },
+  "global_moonlight": {
+   "tw": "月華節",
+   "cn": "月华节",
+   "en": "Days of Moonlight"
+  },
+  "global_museum": {
+   "tw": "博物館大蠟燭",
+   "cn": "博物馆大蜡烛",
+   "en": "Museum giant candle"
+  },
+  "global_nature": {
+   "tw": "聖域間歇泉",
+   "cn": "圣域间歇泉",
+   "en": "Sanctuary geyser"
+  },
+  "global_sky_anniversary": {
+   "tw": "週年慶燈光",
+   "cn": "周年庆灯光",
+   "en": "Sky Anniversary lights"
+  },
+  "global_sky_anniversary2": {
+   "tw": "週年慶蛋糕",
+   "cn": "周年庆蛋糕",
+   "en": "Sky Anniversary cake"
+  },
+  "global_sky_anniversary3": {
+   "tw": "週年慶（雲巢）",
+   "cn": "周年庆（云巢）",
+   "en": "Sky Anniversary (Aviary)"
+  },
+  "global_social_bonfire": {
+   "tw": "雨林營火",
+   "cn": "雨林篝火",
+   "en": "Forest bonfire"
+  },
+  "global_social_cave": {
+   "tw": "雲野山洞",
+   "cn": "云野山洞",
+   "en": "Prairie Cave"
+  },
+  "global_social_labyrinth": {
+   "tw": "霞谷迷宮",
+   "cn": "霞谷迷宫",
+   "en": "Valley labyrinth"
+  },
+  "global_social_speedtube": {
+   "tw": "風之大道加速通道",
+   "cn": "风之大道加速通道",
+   "en": "Wind Paths speed tube"
+  },
+  "global_social_spitroast": {
+   "tw": "暮土烤肉",
+   "cn": "暮土烤肉",
+   "en": "Wasteland spit roast"
+  },
+  "global_social_tables": {
+   "tw": "奶奶餐桌、海龜、茶會",
+   "cn": "奶奶餐桌、海龟、茶会",
+   "en": "Grandma's table, turtle & tea"
+  },
+  "global_spring": {
+   "tw": "雲野春季帳篷",
+   "cn": "云野春季帐篷",
+   "en": "Prairie spring canopy"
+  },
+  "global_summer_fire": {
+   "tw": "夏日營火、貝殼",
+   "cn": "夏日篝火、贝壳",
+   "en": "Summer bonfire & seashells"
+  },
+  "global_twinribbon": {
+   "tw": "絆愛 + 愛哥聯動",
+   "cn": "绊爱 + 爱哥联动",
+   "en": "Pyoko-Pyoko 360 Experience"
+  },
+  "halloween_ec_cauldron": {
+   "tw": "搗蛋節活動燭光：大釜",
+   "cn": "捣蛋节活动烛光：大釜",
+   "en": "Days of Mischief Event Ticket Light: cauldron"
+  },
+  "halloween_ec_escape": {
+   "tw": "搗蛋節活動燭光：逃脫",
+   "cn": "捣蛋节活动烛光：逃脱",
+   "en": "Days of Mischief Event Ticket Light: escape"
+  },
+  "halloween_ec_monsters": {
+   "tw": "搗蛋節活動燭光：怪物",
+   "cn": "捣蛋节活动烛光：怪物",
+   "en": "Days of Mischief Event Ticket Light: monsters"
+  },
+  "halloween_ec_zombie": {
+   "tw": "搗蛋節活動燭光：殭屍",
+   "cn": "捣蛋节活动烛光：僵尸",
+   "en": "Days of Mischief Event Ticket Light: zombie"
+  },
+  "healingspa": {
+   "tw": "荒廢神殿溫泉",
+   "cn": "荒废神庙温泉",
+   "en": "Abandoned Temple spa"
+  },
+  "moonlight_ec_pool": {
+   "tw": "月華節活動燭光",
+   "cn": "月华节活动烛光",
+   "en": "Days of Moonlight Event Ticket Light"
+  },
+  "nature_ec": {
+   "tw": "自然節活動燭光",
+   "cn": "自然节活动烛光",
+   "en": "Days of Nature Event Ticket Light"
+  },
+  "nature_ocean_clear": {
+   "tw": "自然節海水淨化",
+   "cn": "自然节海水净化",
+   "en": "Days of Nature ocean clean-up"
+  },
+  "social_blizzard": {
+   "tw": "暴風雪、雪屋、音樂節",
+   "cn": "暴风雪、雪屋、音乐节",
+   "en": "Blizzard, snow hut & music"
+  },
+  "social_lunardragon": {
+   "tw": "咖啡廳烤箱",
+   "cn": "咖啡厅烤箱",
+   "en": "Café oven"
+  },
+  "sunsetskater": {
+   "tw": "圓夢村滑冰",
+   "cn": "圆梦村滑冰",
+   "en": "Village of Dreams skating"
+  },
+  "ugcevent_pool": {
+   "tw": "工作坊成果發表",
+   "cn": "工作坊成果发表",
+   "en": "Workshop Show & Tell"
+  }
+ }
+}
