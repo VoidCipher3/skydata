@@ -1,5 +1,5 @@
 {
-    "updated_at": "2027-01-01 16:01:15 (GMT+8)",
+    "updated_at": "2027-01-02 15:31:18 (GMT+8)",
     "tw": {
         "title": "繁體中文",
         "date_today": "2027-01-01",
@@ -31,7 +31,9 @@
             "暮土大蠟燭-1",
             "霞谷大蠟燭-2"
         ],
-        "candles_tomorrow": []
+        "candles_tomorrow": [
+            "雲野大蠟燭-1"
+        ]
     },
     "cn": {
         "title": "简体中文",
@@ -64,7 +66,9 @@
             "暮土大蜡烛-1",
             "霞谷大蜡烛-2"
         ],
-        "candles_tomorrow": []
+        "candles_tomorrow": [
+            "云野大蜡烛-1"
+        ]
     },
     "en": {
         "title": "English",
@@ -97,6 +101,8 @@
             "Golden Wasteland Treasure Candle-1",
             "Valley of Triumph Treasure Candle-2"
         ],
-        "candles_tomorrow": []
+        "candles_tomorrow": [
+            "Daylight Prairie Treasure Candle-1"
+        ]
     }
 }
